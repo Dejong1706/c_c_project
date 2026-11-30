@@ -70,7 +70,9 @@ export default function MortarCalc() {
   const [heightUnit, setHeightUnit] = useState<UnitLen>("m");
   const [mortarTypeIdx, setMortarTypeIdx] = useState(0);
   const [masonryUnit, setMasonryUnit] = useState<MasonryUnit>("brick");
-  const [waste, setWaste] = useState(10);
+  // BIA TN 10 (Feb 2009): "as a general rule, add 15 to 25 percent to the net
+  // mortar quantities" — default to the low end of that range
+  const [waste, setWaste] = useState(15);
 
   const mortarKey = TYPES_ORDER[mortarTypeIdx];
   const type = MORTAR_TYPES[mortarKey];
@@ -227,7 +229,7 @@ export default function MortarCalc() {
       onTypeChange={setMortarTypeIdx}
       inputs={inputs}
       results={results}
-      notice={`${type.label} mix ratio ${type.ratio[0]}:${type.ratio[1]}:${type.ratio[2]} (cement:lime:sand) — ${type.psi.toLocaleString()} psi lab-tested minimum (ASTM C270 property spec); BIA-recommended for ${type.use}. Includes ${waste}% waste and a 1.3 dry-yield factor. Use builder's (soft) sand, not sharp sand, and use mortar within 2½ hours of mixing (2 hours in hot weather, BIA TN 8).`}
+      notice={`${type.label} mix ratio ${type.ratio[0]}:${type.ratio[1]}:${type.ratio[2]} (cement:lime:sand) — ${type.psi.toLocaleString()} psi lab-tested minimum (ASTM C270 property spec); BIA-recommended for ${type.use}. Includes ${waste}% waste (BIA Technical Note 10 adds 15–25% to the net mortar quantity as a general rule) and a 1.3 dry-yield factor. Use builder's (soft) sand, not sharp sand, and use mortar within 2½ hours of mixing (2 hours in hot weather, BIA TN 8).`}
       related={[
         {
           href: "/brick-calculator",

@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "How much mortar do I need per square metre of brickwork?",
     answer:
-      "The joints alone in a single-leaf wall of 215×65mm bricks with 10mm joints hold about 18 litres of mortar per square metre. Real use is higher — frogged bricks, buttering and droppings add to it — so allow extra. This calculator shows the joint volume plus your waste allowance, and allows extra headroom in the pre-mixed bag count.",
+      "The joints alone in a single-leaf wall of 215×65mm bricks with 10mm joints hold about 18 litres of mortar per square metre. Real use is higher — frogged bricks, buttering and droppings add to it. The Brick Industry Association (Technical Note 10) adds 15 to 25 percent to the net mortar quantity as a general rule, so this calculator defaults to 15% waste; you can raise it. It shows the joint volume plus your waste allowance, and allows extra headroom in the pre-mixed bag count.",
   },
   {
     question: "What's the difference between Type M, S, N, and O mortar?",

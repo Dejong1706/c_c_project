@@ -48,7 +48,7 @@
 - [x] (2026-11-25) 7. **curing 가이드**: "loses 50%+" → 최대 약 50%, "Research confirms … 23%"·"20–30%" 출처 없음, 강도 발현표, "hydration nearly stops", 온도표 공백, ACI 308R "specifies". ★손비빔 가이드(Quikrete 5일/7일, 동결 48시간)와 이 가이드(7일, 72시간) 기준 불일치, CTA "bags, and mix ratios"
 - [x] (2026-11-26) 8. **strength-grades 가이드**: C15–C20 → C16/20–C20/25, 공기연행, 표 구간 겹침(3500–4000/4000–4500), "foundations 4000–4500"과 IRC R402.2 관계, 28일 설명
 - [x] (2026-11-27) 9. **brick-sizes 가이드** (2026-06-16 이후 미검증): 줄눈표 63/58 → 61/57, NF 52 → **49**, King 행이 Queen과 사실상 같음, Imperial은 nominal, ASTM C652(중공)·BS EN 771-1 귀속, ★빠른 참조표 "10 mm 줄눈" 단서와 본문 ⅜″ 불일치, 계산기에 없는 "joint size 설정" 약속. 백링크용 자료 페이지 후보이므로 정확도 우선 → (2026-11-24 줄눈표·NF·Imperial 개수·줄눈 단서·joint size 약속은 수정, 규격 귀속·King·출처는 남음)
-- [ ] 10a. ◆ **모르타르 계산기 낭비율**: 기본 10%. BIA TN10(2009-02)은 일반적으로 순 모르타르량에 **15–25%** 추가("Mortar Waste"). 벽돌은 **최소 5%** → 벽돌 가이드·계산기 낭비율 서술과 함께 정리. TN10 현행 여부 먼저 확인
+- [x] (2026-11-30) 10a. ◆ **모르타르 계산기 낭비율**: 기본 10%. BIA TN10(2009-02)은 일반적으로 순 모르타르량에 **15–25%** 추가("Mortar Waste"). 벽돌은 **최소 5%** → 벽돌 가이드·계산기 낭비율 서술과 함께 정리. TN10 현행 여부 먼저 확인
 - [ ] 11. **lay-tile 가이드**: 평탄도 1/8″는 15″ 이상 타일만, 대형 기준 12″/18″ 혼재 → 15″, back-butter "required", CTA "grout", FAQ "unprofessional and is structurally weak" 단정, 출처 없는 시간·트로웰 수치
 - [ ] 14. **mulch 가이드**: 400 sq ft 3 in + 10% = 4.07 yd³인데 "Order 4", "delivery included"가 표와 모순, 가격($47–81, $30–45)·"most homeowners 2–4 yd³" 출처 없음, 보충 두께 1–2 in vs 0.5–1 in, ★멀치에 "dye-lot". 병합/차별화 결정과 같이
 - [ ] 15. **콘크리트 계산기·포대**: 트럭 "6 m³ (8 yd³)" → 7.85 yd³, 트럭 용량 문구. concrete-bags "bag size 선택"·"post hole" 약속. ★volume 가이드 "most professionals"·"Contractors typically" 전언 정리. cubic-yards title "Converter"(변환기 없음), ★"factor itself is exact"(0.7646은 반올림)
@@ -87,8 +87,17 @@
 
 - [ ] 2024 IRC R318.7.5.1(7¾″)·R318.7.5.2(10″)·R318.7.3(151″): codes.iccsafe.org 403, UpCodes에서 IRC 2024를 찾지 못함. 사이트가 여러 곳에서 인용하므로 **사용자가 브라우저로 ICC 원문을 열어 문구를 전달**해 주는 것이 가장 확실함
 - [ ] 2024 IRC Table R402.2(콘크리트 최소 강도·공기연행 각주): ICC 403. 받으면 strength-grades 가이드에 수치 추가 검토
-- [ ] BIA TN10(2009)의 현행 여부
+- [x] (2026-11-30) BIA TN10(2009)의 현행 여부: BIA Tech Note INDEX Nov 2026에 "10 [Feb. 2009]"로 현행 표시
 - [ ] 실제 휴대폰·다른 브라우저 화면 (375는 Chrome 모바일 모드만 확인)
+
+### 2026-11-30 모르타르 계산기 낭비율 (10a번)
+- 출처(2026-11-30 원문 PDF, pdftotext): BIA TN 10 "Dimensioning and Estimating Brick Masonry"(Feb. 2009) — "Mortar Waste … as a general rule, add 15 to 25 percent to the net mortar quantities", "Brick Breakage and Waste … at least 5 percent is added to the net brick quantities". Table 4 모르타르량은 "not including waste". 현행 여부: BIA "Tech Note INDEX Nov 2026"에 `10 [Feb. 2009]`(괄호 = 현행판 발행일), 기술노트 목록에 "Update In Progress" 표시 없음
+- 모르타르 계산기: 낭비 기본값 10% → **15%**(TN 10 하한), notice에 "BIA TN 10 adds 15–25% to the net mortar quantity" 추가, FAQ 1번 같은 내용. 슬라이더 0–30% 그대로
+- brick-mortar-mix-ratio 가이드: 본문·FAQ의 "waste allowance/margin"에 TN 10 15–25% 추가
+- how-many-bricks-per-square-metre 가이드: 출처 없던 "Recommended waste" 표·FAQ → BIA 최소 5% + 표는 rule of thumb으로 표시(bricks-for-a-wall과 같은 방식). 벽돌 계산기(기본 10%, FAQ에 BIA 5%)·bricks-for-a-wall·brick-sizes는 이미 TN 10 기준이라 변경 없음
+- dateModified 2개, sitemap 3개(mortar-calculator, 두 가이드) 2026-11-30
+- 검증: 1단계 eslint·tsc·build 0, diff 5개 파일 의도대로. 2단계 sitemap 경로 전부 200·없는 경로 404, 3개 페이지 자동 검사(1280/500/375) 통과, 모르타르 375(입력 후)·벽돌/m² 1280 이미지 확인, 나머지 이미지는 자동 검사만. 3단계 TN 10 원문 문구와 대조 PASS. 4단계 화면 입력: 10×1 m 벽돌 Type N → 202.6 L·20포대·시멘트 2·모래 316 kg·석회 0.033, Type S → 시멘트 3·석회 0.022, 107.64 m² → 2180.4 L·208포대 — `node` 독립 계산(17.615 L/m² × 1.15, ÷ 10.5)과 일치. ft 단위·빈 값·음수는 이번에 미확인(로직 변경 없음). 6단계 빌드 HTML·소스 옛 문구 0건
+- 남은 것: 포대 수는 Quikrete 커버리지(현장 손실 포함)로 맞춘 10.5 L/포대에 낭비율을 또 곱함 → 포대 수는 보수적(이중 계산 가능성). 28번(모르타르 94 lb 등) 때 포대 모델 재검토. 계산기 FAQ "about 18 litres" vs 가이드 17.6 L는 20번(표기 통일)
 
 ### 2026-11-27 brick-sizes 가이드 (9번)
 - 미국 표를 BIA TN 10(2009-02) Table 1·2·4 원문으로 교체: Modular 7½–7⅝ × 3½–3⅝ × 2¼ in, nominal 8 × 4 × 2⅔ in(높이 68 mm, 67 → 68), 72.7/m². "Jumbo Modular"(BIA에 없는 이름) → Engineer Modular(nominal 3⅕ in, 60.5). Standard 203 × 95 → 89–92 mm·70.5. Queen 59.2, **King 9⅝–9¾ in 길이·49.0**(Queen과 같던 행 수정). 제조사마다 이름·치수가 다르다는 BIA 문구, 규격 범위 표시

@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "How much mortar do I need per square metre of brickwork?",
     answer:
-      "The joints alone in a single-leaf wall of standard 215×102.5×65mm bricks with 10mm joints hold about 17.6 litres of mortar per square metre (about 0.3 litres per brick at about 60 bricks per m²). That is joint volume only. Mortar used to fill frogs and mortar lost while laying come on top, so add a waste allowance, and for bagged mortar check the manufacturer's stated coverage.",
+      "The joints alone in a single-leaf wall of standard 215×102.5×65mm bricks with 10mm joints hold about 17.6 litres of mortar per square metre (about 0.3 litres per brick at about 60 bricks per m²). That is joint volume only. Mortar used to fill frogs and mortar lost while laying come on top, so add a waste allowance — the Brick Industry Association (Technical Note 10) adds 15 to 25 percent to the net mortar quantity as a general rule — and for bagged mortar check the manufacturer's stated coverage.",
   },
   {
     question: "Can I use concrete mix instead of mortar for bricks?",
@@ -60,7 +60,7 @@ const articleSchema = {
     "Mortar mix ratios for bricklaying. Covers Type N, S, M and O mortar (ASTM C270), UK mortar designations (i) to (iv), cement to lime to sand ratios, which type to use for each job, and how much water to add.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/brick-mortar-mix-ratio" },
   datePublished: "2026-06-16",
-  dateModified: "2026-10-16",
+  dateModified: "2026-11-30",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -375,7 +375,9 @@ export default function BrickMortarMixRatioGuide() {
           joints (horizontal) and perpend joints (vertical) hold about 17.6
           litres of mortar per square metre. That is the joint volume only.
           Mortar used to fill frogs and mortar lost while laying come on top,
-          so allow a waste margin, and for bagged mortar check the
+          so allow a waste margin — as a general rule, BIA Technical Note 10
+          adds 15 to 25 percent to the net mortar quantity — and for bagged
+          mortar check the
           manufacturer&apos;s stated coverage — Quikrete, for example, rates an
           80 lb bag of its Mortar Mix at up to 37 standard US bricks.
         </p>

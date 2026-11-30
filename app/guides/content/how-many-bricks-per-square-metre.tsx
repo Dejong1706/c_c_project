@@ -20,7 +20,7 @@ const faqs = [
   {
     question: "How much waste should I add to my brick estimate?",
     answer:
-      "Add 5–10% for a straightforward rectangular wall. For walls with many openings, cut bricks around corners, or patterned brickwork, allow 10–15%. It is generally better to order slightly more than needed, as colour and batch matching can be difficult if you need to reorder.",
+      "The Brick Industry Association (US, Technical Note 10) gives at least 5 percent on the net brick quantity as a general rule, and more where job conditions warrant it. As a rule of thumb rather than a standard, 5–10% suits a straightforward rectangular wall and 10–15% a wall with many openings, cut bricks around corners, or patterned brickwork. It is generally better to order slightly more than needed, as colour and batch matching can be difficult if you need to reorder.",
   },
 ];
 
@@ -45,7 +45,7 @@ const articleSchema = {
     "Brick quantities per square metre for standard, maxi and jumbo bricks. Includes waste allowance guidance and pallet quantity notes.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-many-bricks-per-square-metre" },
   datePublished: "2026-06-16",
-  dateModified: "2026-11-24",
+  dateModified: "2026-11-30",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -178,14 +178,18 @@ export default function HowManyBricksPerSquareMetreGuide() {
 
         <h2 style={sectionHeading}>Waste allowance</h2>
         <p style={paragraph}>
-          Brick estimates should always include a waste allowance to cover cuts,
-          breakage, and minor measurement variations:
+          Brick estimates should include a waste allowance to cover cuts,
+          breakage, and minor measurement variations. The Brick Industry
+          Association (US, Technical Note 10) says that, as a general rule, at
+          least 5 percent is added to the net brick quantity, and more where
+          job conditions warrant it. The ranges below are rules of thumb, not a
+          standard:
         </p>
         <GuideTable>
           <thead>
             <tr>
               <th style={th}>Wall type</th>
-              <th style={th}>Recommended waste</th>
+              <th style={th}>Rule-of-thumb waste</th>
             </tr>
           </thead>
           <tbody>

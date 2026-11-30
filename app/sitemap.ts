@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/paint-calculator", date: "2026-11-24", priority: 0.9 },
     { route: "/rebar-calculator", date: "2026-11-24", priority: 0.9 },
     { route: "/excavation-calculator", date: "2026-11-24", priority: 0.9 },
-    { route: "/mortar-calculator", date: "2026-11-23", priority: 0.9 },
+    { route: "/mortar-calculator", date: "2026-11-30", priority: 0.9 },
     { route: "/flooring-calculator", date: "2026-11-24", priority: 0.9 },
     { route: "/fence-calculator", date: "2026-11-24", priority: 0.9 },
     { route: "/mulch-calculator", date: "2026-11-24", priority: 0.9 },
@@ -68,12 +68,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       route: "/guides/how-many-bricks-per-square-metre",
-      date: "2026-11-24",
+      date: "2026-11-30",
       priority: 0.7,
     },
     {
       route: "/guides/brick-mortar-mix-ratio",
-      date: "2026-10-16",
+      date: "2026-11-30",
       priority: 0.7,
     },
     {
