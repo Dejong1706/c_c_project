@@ -49,7 +49,7 @@
 - [x] (2026-11-26) 8. **strength-grades 가이드**: C15–C20 → C16/20–C20/25, 공기연행, 표 구간 겹침(3500–4000/4000–4500), "foundations 4000–4500"과 IRC R402.2 관계, 28일 설명
 - [x] (2026-11-27) 9. **brick-sizes 가이드** (2026-06-16 이후 미검증): 줄눈표 63/58 → 61/57, NF 52 → **49**, King 행이 Queen과 사실상 같음, Imperial은 nominal, ASTM C652(중공)·BS EN 771-1 귀속, ★빠른 참조표 "10 mm 줄눈" 단서와 본문 ⅜″ 불일치, 계산기에 없는 "joint size 설정" 약속. 백링크용 자료 페이지 후보이므로 정확도 우선 → (2026-11-24 줄눈표·NF·Imperial 개수·줄눈 단서·joint size 약속은 수정, 규격 귀속·King·출처는 남음)
 - [x] (2026-11-30) 10a. ◆ **모르타르 계산기 낭비율**: 기본 10%. BIA TN10(2009-02)은 일반적으로 순 모르타르량에 **15–25%** 추가("Mortar Waste"). 벽돌은 **최소 5%** → 벽돌 가이드·계산기 낭비율 서술과 함께 정리. TN10 현행 여부 먼저 확인
-- [ ] 11. **lay-tile 가이드**: 평탄도 1/8″는 15″ 이상 타일만, 대형 기준 12″/18″ 혼재 → 15″, back-butter "required", CTA "grout", FAQ "unprofessional and is structurally weak" 단정, 출처 없는 시간·트로웰 수치
+- [x] (2026-12-01) 11. **lay-tile 가이드**: 평탄도 1/8″는 15″ 이상 타일만, 대형 기준 12″/18″ 혼재 → 15″, back-butter "required", CTA "grout", FAQ "unprofessional and is structurally weak" 단정, 출처 없는 시간·트로웰 수치
 - [ ] 14. **mulch 가이드**: 400 sq ft 3 in + 10% = 4.07 yd³인데 "Order 4", "delivery included"가 표와 모순, 가격($47–81, $30–45)·"most homeowners 2–4 yd³" 출처 없음, 보충 두께 1–2 in vs 0.5–1 in, ★멀치에 "dye-lot". 병합/차별화 결정과 같이
 - [ ] 15. **콘크리트 계산기·포대**: 트럭 "6 m³ (8 yd³)" → 7.85 yd³, 트럭 용량 문구. concrete-bags "bag size 선택"·"post hole" 약속. ★volume 가이드 "most professionals"·"Contractors typically" 전언 정리. cubic-yards title "Converter"(변환기 없음), ★"factor itself is exact"(0.7646은 반올림)
 - [ ] 21. 개인정보처리방침: first-party 쿠키 서술(GA4 `_ga`), "개인 식별 불가" vs 맞춤 광고. Google Fonts·jsDelivr 누락 문제는 10-26·11-03 제거로 **해소**. 연락 수단·동의 배너는 결정 필요
@@ -89,6 +89,18 @@
 - [ ] 2024 IRC Table R402.2(콘크리트 최소 강도·공기연행 각주): ICC 403. 받으면 strength-grades 가이드에 수치 추가 검토
 - [x] (2026-11-30) BIA TN10(2009)의 현행 여부: BIA Tech Note INDEX Nov 2026에 "10 [Feb. 2009]"로 현행 표시
 - [ ] 실제 휴대폰·다른 브라우저 화면 (375는 Chrome 모바일 모드만 확인)
+
+### 2026-12-01 lay-tile 가이드 (11번)
+- 평탄도: "1/8″ in 10 ft per ANSI A108" 일괄 적용 → 한 변이라도 15″ 이상인 타일만 1/8″ in 10 ft·1/16″ in 24″(고점 기준). 작은 타일은 "더 느슨한 한도, 접착제 제조사 안내 확인"으로(1/4″ in 10 ft는 2차 자료만 있어 수치 안 씀). "thinset로 낮은 곳 채우지 말 것"(Custom TDS)
+- 목재 하지: "합판 직접 시공 not recommended" 삭제(Custom·MAPEI TDS는 외장 합판을 실내 건조 구역 하지로 허용) → Custom 합판 처짐 L/360, 접착제 제조사가 허용한 하지 사용
+- back-butter "required(12″+)" → ANSI A108.5 접착 면적 80%(외부·샤워 95%), 모서리 지지, 타일 들어 확인. 큰 타일·깊은 뒷면 패턴·자연석은 큰 노치나 back-buttering이 필요할 수 있음(Custom). 대형 기준 12″/18″ 혼재 문구 전부 삭제
+- 출처 없는 수치 삭제: 트로웰 크기표(FAQ), 3–4 sq ft 구획, 오픈타임 20–30분, 스페이서 20–30분, 줄눈 48시간(대형·석재), 그라우트 20–30분 후 청소, 실링 48–72시간, sanded/unsanded 1/8″ 경계·대리석 긁힘(10-20 백로그 포함, Polyblend 페이지 404라 포대 표기 확인으로 변경), "peanut butter", "slight twist" → Custom 문구(paste-like, 리지 수직으로 앞뒤로)
+- 남긴 수치(출처 표기): slake 5–10분(Custom SureBond·PremiumPlus), 줄눈 전 24시간 지침(Custom)·16–24시간(MAPEI), 줄눈 깊이 2/3 확보(MAPEI, ANSI A108.10)
+- FAQ: 중앙 시작 "unprofessional and structurally weak" 삭제 → dry layout으로 결정. 실링 FAQ는 타일·실러 제조사 지침으로. 레이아웃 "반 장 이상"은 rule of thumb 표시
+- CTA "tile count, grout, and waste" → 계산기에 grout 양 없음 → "tile count with waste". Sources 블록 추가
+- 출처(2026-12-01 열람): Custom Building Products TDS-195 SureBond Unsanded·TDS-193 PremiumPlus(2024-05-14, pdftotext), MAPEI Ceramic Tile Mortar(Edition 2018-07-17, buildsite.com PDF), Ceramic Tile Education Foundation 글 2개(A108.02 4.1.4.3.1 인용 2020 갱신, A108.5 3.3.2 2017판 인용 2024 갱신)
+- **미확인**: ANSI A108.02·A108.5 원문(유료)과 현행판 조항 번호(2차 자료에 2023판 4.2.1/4.2.2 언급), 15″ 미만 타일 평탄도(1/4″ in 10 ft·1/16″ in 1 ft는 업계지·협회 슬라이드만), MAPEI 2018판 TDS가 현행인지(mapei.com 403), Custom 그라우트 TDS(404)
+- 검증: 1단계 eslint·tsc·build 0, diff 2개 파일(가이드·sitemap) + history. 2단계 sitemap 44개 경로 200·없는 경로 404, 자동 검사(1280/500/375) 통과, 1280 이미지 확인, 375는 축소 이미지만 봄. 3단계 위 출처와 문구 대조(원문 열람분 PASS, ANSI 원문은 미확인). 4·5단계 해당 없음(계산기·계산 예시 변경 없음). 6단계 옛 문구 13개 소스·빌드 HTML 0건(48–72는 curing 가이드의 다른 내용), 타일 관련 다른 가이드·계산기에 반대 서술 없음. dateModified·sitemap 2026-12-01
 
 ### 2026-11-30 모르타르 계산기 낭비율 (10a번)
 - 출처(2026-11-30 원문 PDF, pdftotext): BIA TN 10 "Dimensioning and Estimating Brick Masonry"(Feb. 2009) — "Mortar Waste … as a general rule, add 15 to 25 percent to the net mortar quantities", "Brick Breakage and Waste … at least 5 percent is added to the net brick quantities". Table 4 모르타르량은 "not including waste". 현행 여부: BIA "Tech Note INDEX Nov 2026"에 `10 [Feb. 2009]`(괄호 = 현행판 발행일), 기술노트 목록에 "Update In Progress" 표시 없음

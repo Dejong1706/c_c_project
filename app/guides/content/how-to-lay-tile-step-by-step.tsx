@@ -1,31 +1,31 @@
 import Link from "next/link";
-import { Breadcrumb, NoteBox, link, paragraph, sectionHeading, RelatedGuides } from "./shared";
+import { Breadcrumb, NoteBox, link, listItem, paragraph, sectionHeading, RelatedGuides } from "./shared";
 
 const faqs = [
   {
     question: "Do I need to seal tiles before grouting?",
     answer:
-      "Porcelain and glazed ceramic tiles don't need sealing before grouting. Natural stone (marble, travertine, slate) should be sealed before grouting to prevent the grout from staining the porous surface.",
+      "It depends on the tile. Porous tile, such as many natural stones, can be stained by grout, so some stone and sealer makers call for a sealer or grout release before grouting. Follow the tile and sealer maker's instructions for your tile.",
   },
   {
     question: "How long after laying tiles can I grout?",
     answer:
-      "Wait at least 24 hours after setting tiles before grouting. In humid conditions or with large-format tiles, wait 48 hours. The thinset must be fully set — tiles should not move at all when pressed.",
+      "Follow the time on your thinset bag. As examples, Custom Building Products gives 24 hours before grouting as a guideline for its SureBond and PremiumPlus thinsets, and MAPEI's Ceramic Tile Mortar data sheet gives 16 to 24 hours. Cure time is longer in cold or humid conditions.",
   },
   {
     question: "What size notched trowel should I use?",
     answer:
-      "For standard floor tiles (12–18 inches), use a 3/8 × 3/8 inch square-notch trowel. For large-format tiles (18 inches+), use a 1/2 × 1/2 inch notch. For wall tiles and mosaics, a 3/16 × 5/32 inch V-notch works well.",
+      "Start with the notch size the thinset maker lists for your tile, then lift a freshly set tile and check the back. ANSI A108.5 calls for at least 80% average mortar contact, or 95% on exterior and shower installations. Larger tiles and tiles with deep back patterns may need a larger notch.",
   },
   {
     question: "Should I start tiling from the center or the wall?",
     answer:
-      "Always start from the center of the room and work outward. Starting from a wall risks ending with a very thin strip of tile on the opposite side, which looks unprofessional and is structurally weak. Find the center, snap chalk lines, and dry-lay first.",
+      "Plan it with a dry layout first. Starting from center lines splits the cut tiles evenly between opposite walls, but you can shift the lines so you don't end with a narrow sliver of tile along a visible wall or doorway. Snap chalk lines once the layout is set.",
   },
   {
     question: "What is back-buttering and when do I need it?",
     answer:
-      "Back-buttering means applying a thin layer of thinset to the back of the tile in addition to the floor. It's required for large-format tiles (12 inches+) and natural stone to ensure full contact and prevent hollow spots that crack over time.",
+      "Back-buttering (now often called back-troweling) means spreading a thin coat of thinset on the back of the tile as well as on the floor. It is not required for every tile. It is a way to reach the mortar contact ANSI A108.5 calls for (at least 80%, or 95% on exterior and shower installations). Custom Building Products notes that larger tiles, tiles with deep back patterns and ungauged natural stone may need it.",
   },
 ];
 
@@ -47,7 +47,7 @@ const articleSchema = {
     "Complete step-by-step guide to laying floor and wall tiles — substrate prep, layout, thinset, setting, grouting, and sealing.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-lay-tile-step-by-step" },
   datePublished: "2026-06-25",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-01",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -175,15 +175,20 @@ export default function HowToLayTileStepByStep() {
             <p style={paragraph}>
               The tile is only as good as what&apos;s underneath. The surface must be
               clean, dry, flat, and structurally sound. For concrete floors,
-              fill any cracks and grind down high spots. For wood subfloors,
-              install cement backer board using thinset and screws — tiling
-              directly onto plywood is not recommended as it flexes and causes
-              grout to crack over time.
+              fill any cracks and grind down high spots. A wood subfloor must
+              be stiff: Custom Building Products, for example, requires plywood
+              floors under its thinset to deflect no more than L/360. Use a
+              substrate your thinset maker lists — such as cement backer
+              board, or exterior-grade plywood for some thinsets in dry
+              interior areas — and fasten it per its maker&apos;s instructions.
             </p>
             <NoteBox>
-              Check flatness with a long straightedge. There should be no more
-              than 3mm variation over a 3m span (or 1/8&quot; over 10 ft per ANSI
-              A108 standards). Any more than this and tiles will rock or crack.
+              Check flatness with a long straightedge, measuring from the high
+              points. For tile with any edge 15&quot; (38 cm) or longer, ANSI
+              A108.02 allows no more than 1/8&quot; in 10 ft (3 mm in 3 m) and
+              1/16&quot; in 24&quot; (1.6 mm in 0.6 m). Smaller tile has a
+              looser limit — check your thinset maker&apos;s instructions.
+              Level low spots before tiling: thinset is not meant to fill them.
             </NoteBox>
           </div>
         </div>
@@ -201,8 +206,9 @@ export default function HowToLayTileStepByStep() {
             <p style={paragraph}>
               Dry-lay a full row of tiles along each chalk line without
               adhesive. This shows you where cuts will fall at the edges. Adjust
-              the starting point so you don&apos;t end with a sliver of tile (less
-              than half a tile width) along any visible wall.
+              the starting point so you don&apos;t end with a narrow sliver of
+              tile along any visible wall (a common rule of thumb is no less
+              than half a tile).
             </p>
           </div>
         </div>
@@ -229,9 +235,9 @@ export default function HowToLayTileStepByStep() {
               explains the rules with examples.
             </p>
             <NoteBox>
-              Use unsanded grout for joints under 1/8&quot; — sanded grout has
-              aggregate too coarse for narrow joints. Never use sanded grout on
-              polished marble or glass tile as it scratches the surface.
+              Choose sanded or unsanded grout by the joint width range printed
+              on the grout bag. Check the grout maker&apos;s instructions before
+              using sanded grout on polished stone or glass tile.
             </NoteBox>
           </div>
         </div>
@@ -241,22 +247,28 @@ export default function HowToLayTileStepByStep() {
           <div style={stepContent}>
             <p style={stepTitle}>Mix and apply thinset</p>
             <p style={paragraph}>
-              Mix thinset to a peanut butter consistency — thick enough to hold
-              ridges when combed, but still spreadable. Let it slake for 5–10
-              minutes after mixing, then mix once more before use.
+              Mix thinset with the amount of water on the bag to a smooth,
+              paste-like consistency — combed ridges should stand without
+              slumping. Let it slake (stand) for the time on the bag, then stir
+              again before use; Custom Building Products&apos; SureBond and
+              PremiumPlus instructions say 5–10 minutes. Don&apos;t add more
+              water later.
             </p>
             <p style={paragraph}>
-              Apply thinset with the flat side of the notched trowel, then comb
-              it at 45° with the notched side. Hold the trowel at a consistent
-              angle to create uniform ridges. Work in sections of 3–4 sq ft —
-              don&apos;t spread more than you can tile before the thinset skins over
-              (usually 20–30 minutes).
+              Skim a coat of thinset onto the floor with the flat side of the
+              notched trowel, then add more and comb it in one direction with
+              the notched side held at 45°. Spread only as much as you can tile
+              before it skins over. Open time varies with the product and
+              conditions; if the thinset is no longer sticky to the touch,
+              recomb it, or scrape it off and replace it if it has dried.
             </p>
             <NoteBox>
-              For tiles 12 inches or larger, back-butter each tile with a thin
-              skim coat of thinset in addition to the floor application. This
-              ensures full contact and prevents hollow spots that fail under
-              load.
+              ANSI A108.5 calls for an average mortar contact of at least 80%
+              under each tile, or 95% on exterior and shower installations,
+              with the corners fully supported. Lift a freshly set tile now and
+              then to check. Larger tiles, tiles with deep back patterns and
+              natural stone may need a larger notch or back-buttering (a thin
+              coat of thinset on the tile back) to get there.
             </NoteBox>
           </div>
         </div>
@@ -266,11 +278,11 @@ export default function HowToLayTileStepByStep() {
           <div style={stepContent}>
             <p style={stepTitle}>Set the tiles</p>
             <p style={paragraph}>
-              Place each tile along your chalk lines and press firmly, giving a
-              slight twist to embed it into the thinset ridges. Insert spacers
-              at each corner. Check level frequently with a spirit level —
-              adjust with a rubber mallet by tapping gently. Never use a metal
-              hammer directly on tile.
+              Place each tile along your chalk lines and press it firmly into
+              the thinset, moving it back and forth across the trowel ridges to
+              collapse them. Insert spacers at the corners. Check level often
+              with a spirit level and tap tiles into place with a rubber mallet
+              and a beating block.
             </p>
             <p style={paragraph}>
               Work outward from the center in quadrants. Save cut tiles for the
@@ -285,16 +297,18 @@ export default function HowToLayTileStepByStep() {
           <div style={stepContent}>
             <p style={stepTitle}>Allow thinset to cure — then grout</p>
             <p style={paragraph}>
-              Wait at least 24 hours before grouting (48 hours for large-format
-              tiles or natural stone). Remove spacers before the thinset fully
-              hardens — usually within 20–30 minutes of setting each tile. Once
-              cured, mix grout to a smooth consistency.
+              While the thinset is still soft, clear it out of the joints so at
+              least 2/3 of the tile depth is left for grout (MAPEI cites ANSI
+              A108.10 for this). Then wait the time on the thinset bag before
+              grouting — for example, 24 hours as a guideline for Custom
+              Building Products&apos; SureBond and PremiumPlus. Allow longer in
+              cold or humid conditions.
             </p>
             <p style={paragraph}>
-              Apply grout with a rubber float held at 45°, pressing it firmly
-              into the joints in diagonal strokes. Work in 3–4 sq ft sections.
-              Remove excess grout from the tile face with the edge of the float
-              before it hardens.
+              Remove the spacers, mix the grout as its bag directs, and press
+              it firmly into the joints with a rubber float held at an angle,
+              working diagonally across the joints. Remove excess grout from
+              the tile face with the edge of the float before it hardens.
             </p>
           </div>
         </div>
@@ -304,14 +318,14 @@ export default function HowToLayTileStepByStep() {
           <div style={stepContent}>
             <p style={stepTitle}>Clean and finish</p>
             <p style={paragraph}>
-              After 20–30 minutes, clean the tile surface with a damp sponge
-              using diagonal strokes. Rinse the sponge frequently — dirty water
-              smears grout haze back onto the tiles. Allow grout to cure 48–72
-              hours before sealing.
+              When the grout has firmed up (the grout bag gives the time),
+              clean the tile surface with a damp sponge using diagonal strokes.
+              Rinse the sponge often — dirty water smears grout haze back onto
+              the tiles.
             </p>
             <p style={paragraph}>
-              Apply grout sealer to protect against staining. Natural stone
-              tiles should be sealed before and after grouting. Leave movement
+              If you seal the grout, wait the curing time on the grout and
+              sealer labels first. Leave movement
               joints (filled with flexible sealant, not grout) at all perimeter
               edges and inside corners, and across large floors about every
               20–25 ft (6.1–7.6 m) indoors or 8–12 ft (2.4–3.7 m) outdoors, per
@@ -347,8 +361,8 @@ export default function HowToLayTileStepByStep() {
               marginBottom: "12px",
             }}
           >
-            Enter your room dimensions and tile size to get tile count, grout,
-            and waste estimate.
+            Enter your room dimensions, tile size and grout joint to get the
+            tile count with waste.
           </p>
           <Link
             href="/tile-calculator"
@@ -398,6 +412,33 @@ export default function HowToLayTileStepByStep() {
             </p>
           </div>
         ))}
+
+        <h2 style={sectionHeading}>Sources</h2>
+        <p style={paragraph}>Checked 1 December 2026.</p>
+        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
+          <li style={listItem}>
+            ANSI A108.02 (substrate flatness for tile with an edge 15&quot; or
+            longer, section 4.1.4.3.1) and ANSI A108.5 (mortar contact, 2017
+            edition), as quoted by the Ceramic Tile Education Foundation:{" "}
+            <em>Is Your Floor or Wall Flat Enough for Large Format Tile?</em>{" "}
+            (updated 2020) and <em>Never Assume You Have Sufficient Mortar
+            Coverage</em> (updated 2024).
+          </li>
+          <li style={listItem}>
+            Custom Building Products, technical data sheets TDS-195 SureBond
+            Unsanded Thin-Set Mortar and TDS-193 PremiumPlus Thin-Set Mortar
+            (published 14 May 2024): mixing, slake time, coverage,
+            back-troweling, L/360 deflection, time before grouting.
+          </li>
+          <li style={listItem}>
+            MAPEI, Ceramic Tile Mortar data sheet (edition 17 July 2018):
+            joint clean-out to 2/3 of tile depth (ANSI A108.10), 16–24 hours
+            before grouting.
+          </li>
+          <li style={listItem}>
+            TCNA Handbook, EJ171 (movement joints).
+          </li>
+        </ul>
       </article>
     </>
   );

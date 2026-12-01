@@ -103,7 +103,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       route: "/guides/how-to-lay-tile-step-by-step",
-      date: "2026-11-05",
+      date: "2026-12-01",
       priority: 0.7,
     },
     {
