@@ -50,7 +50,7 @@
 - [x] (2026-11-27) 9. **brick-sizes 가이드** (2026-06-16 이후 미검증): 줄눈표 63/58 → 61/57, NF 52 → **49**, King 행이 Queen과 사실상 같음, Imperial은 nominal, ASTM C652(중공)·BS EN 771-1 귀속, ★빠른 참조표 "10 mm 줄눈" 단서와 본문 ⅜″ 불일치, 계산기에 없는 "joint size 설정" 약속. 백링크용 자료 페이지 후보이므로 정확도 우선 → (2026-11-24 줄눈표·NF·Imperial 개수·줄눈 단서·joint size 약속은 수정, 규격 귀속·King·출처는 남음)
 - [x] (2026-11-30) 10a. ◆ **모르타르 계산기 낭비율**: 기본 10%. BIA TN10(2009-02)은 일반적으로 순 모르타르량에 **15–25%** 추가("Mortar Waste"). 벽돌은 **최소 5%** → 벽돌 가이드·계산기 낭비율 서술과 함께 정리. TN10 현행 여부 먼저 확인
 - [x] (2026-12-01) 11. **lay-tile 가이드**: 평탄도 1/8″는 15″ 이상 타일만, 대형 기준 12″/18″ 혼재 → 15″, back-butter "required", CTA "grout", FAQ "unprofessional and is structurally weak" 단정, 출처 없는 시간·트로웰 수치
-- [ ] 14. **mulch 가이드**: 400 sq ft 3 in + 10% = 4.07 yd³인데 "Order 4", "delivery included"가 표와 모순, 가격($47–81, $30–45)·"most homeowners 2–4 yd³" 출처 없음, 보충 두께 1–2 in vs 0.5–1 in, ★멀치에 "dye-lot". 병합/차별화 결정과 같이
+- [x] (2026-12-02) 14. **mulch 가이드** (사용자 결정: 병합 + 301): 400 sq ft 3 in + 10% = 4.07 yd³인데 "Order 4", "delivery included"가 표와 모순, 가격($47–81, $30–45)·"most homeowners 2–4 yd³" 출처 없음, 보충 두께 1–2 in vs 0.5–1 in, ★멀치에 "dye-lot". 병합/차별화 결정과 같이
 - [ ] 15. **콘크리트 계산기·포대**: 트럭 "6 m³ (8 yd³)" → 7.85 yd³, 트럭 용량 문구. concrete-bags "bag size 선택"·"post hole" 약속. ★volume 가이드 "most professionals"·"Contractors typically" 전언 정리. cubic-yards title "Converter"(변환기 없음), ★"factor itself is exact"(0.7646은 반올림)
 - [ ] 21. 개인정보처리방침: first-party 쿠키 서술(GA4 `_ga`), "개인 식별 불가" vs 맞춤 광고. Google Fonts·jsDelivr 누락 문제는 10-26·11-03 제거로 **해소**. 연락 수단·동의 배너는 결정 필요
 
@@ -71,7 +71,7 @@
 - [ ] 28. 계산기 기능: 벽돌 US 모듈러(6.75/ft²)와 ft² 출력(홈 QuickCalc는 US·5%, 계산기는 UK·10%로 결과가 다름), 철근 #3–#11 선택 + lb, 페인트 갤런·도포율, 모르타르 94 lb, 콘크리트 ft³ 출력, ★포대 계산기 원형(기둥 구멍), ★계단 디딤판·폭의 cm 입력, 굴착 네 면 경사, 펜스 체인링크 레일
 - [ ] 29. Bing CTR: single-vs-double 내벽 섹션 + title/description ("school brickwork" 9위·클릭 0)
 - [ ] 30. 새 가이드 후보(수요 순, 1차 출처 확보 가능한 것): 80 lb 포대 1개 부피(Bing 손비빔 3–5위) → Type S vs N → 데크 계단 코드 → 철근 무게표 → 굴착 swell
-- [ ] 31. 얇은 가이드 확장: cubic-yards(약 610단어), bricks-m²(680), mulch 2개(690), paint-coverage(750), roof-degrees(760). 분량보다 검색 의도를 채우는 표·예시 위주
+- [ ] 31. 얇은 가이드 확장: cubic-yards(약 610단어), bricks-m²(680), mulch(2026-12-02 병합 후 1개), paint-coverage(750), roof-degrees(760). 분량보다 검색 의도를 채우는 표·예시 위주
 - 낮춤: "FAQ 4개뿐인 가이드에 FAQ 추가"(현재 7개: volume·cubic-yards·grout·strength·tiles·paint·bricks-m²)는 실제 검색어가 확인될 때만. 개수 채우기 목적의 FAQ는 추가하지 않음
 
 ### 날짜가 정해진 일
@@ -81,7 +81,7 @@
 
 ### 사용자 결정 필요
 
-- 지붕 면적(길이 입력 추가 권장 / 결과 삭제), 계단 flush mount 정의, 멀치 2개 병합(301)/차별화, 연락 수단, EEA 동의 배너
+- 지붕 면적(길이 입력 추가 권장 / 결과 삭제), 계단 flush mount 정의, 연락 수단 (멀치 2개는 2026-12-02 병합(308)으로 결정·완료), EEA 동의 배너
 
 ### 원문 확인이 필요한 것 (◆ 2026-11-24 검증에서 미확인)
 
@@ -89,6 +89,17 @@
 - [ ] 2024 IRC Table R402.2(콘크리트 최소 강도·공기연행 각주): ICC 403. 받으면 strength-grades 가이드에 수치 추가 검토
 - [x] (2026-11-30) BIA TN10(2009)의 현행 여부: BIA Tech Note INDEX Nov 2026에 "10 [Feb. 2009]"로 현행 표시
 - [ ] 실제 휴대폰·다른 브라우저 화면 (375는 Chrome 모바일 모드만 확인)
+
+### 2026-12-02 멀치 가이드 병합 (14번)
+- 사용자 결정: 두 가이드 병합. how-to-calculate-mulch 삭제 → `next.config.ts` redirects로 /guides/how-much-mulch-do-i-need에 **308**(Next의 permanent). 가이드 수 25 → 24, sitemap 경로 43 → 42
+- 합친 가이드 구성: 공식(324 유래) → 1단계 면적(사각·원·불규칙) → 2단계 깊이(출처 열 포함 표) → 3단계 yd³(1 yd³ 덮는 면적, 면적별 표) → 4단계 포대(1.5/2/3 cu ft) → 5단계 낭비율 → CTA → 관련 가이드(cubic-yards) → FAQ 5개 → Sources
+- 삭제(출처 없음): 가격 $47–81·$30–45, "bulk 30–50% 절약", "3 yd³ 이상 배송 포함"(표와 모순), "Most homeowners 2–4 yd³", 3–4 in 잡초 억제·"4 in 넘지 말 것", 보충 1–2 in / 0.5–1 in(불일치) → "기존 깊이를 재고 2–3 in까지만"(Illinois·UNH), 멀치 "dye-lot", 시공 시기 FAQ, "most common mistake", "Every legitimate calculator", 낭비 15–20%
+- 고침: 400 sq ft 3 in 예시 "Order 4" → 3.70 × 1.1 = 4.07 yd³ = 110 cu ft = 55포대. 줄기 거리 2–3 in → 약 3 in(UMD·UNH). 10% 낭비율은 rule of thumb으로 표시. CPSC: 최소 압축 깊이 9 in, 25% 이상 압축 → 우드칩 9 in는 처음 12 in, CCA 처리·CCA 여부 모르는 멀치 사용 금지, 보호 낙하 높이는 재료별(Table 2)
+- 계산기: notice 깊이 문구(3–4 in 삭제, extension·CPSC, 약 3 in, 10% rule of thumb), FAQ 깊이·1,000 sq ft("order 7 or 11" → rule of thumb 표시)·bag vs bulk(가격 삭제 → 포대가 × 13.5와 bulk 단가 비교), 관련 가이드 링크 1개로. 계산 로직 변경 없음
+- 메타 title "How Much Mulch Do I Need? Cubic Yards & Bags | BuildCalc"(56자), description 136자, 카드 desc, 키워드에 "how to calculate mulch" 추가. dateModified·sitemap 2026-12-02(가이드·mulch-calculator·/guides)
+- 출처(2026-12-02 열람): CPSC Public Playground Safety Handbook Pub. 325(2010-11, 2015-12-29 CPSC 서한에 "most recent version"), 2.4.2.2·Table 2(pdftotext — Table 2의 모래·우드 멀치 낙하 높이 숫자는 추출 안 됨 → 사이트에 쓰지 않음). Illinois Extension "mulch volcanoes"(2020-08-26), UNH Extension "How to Mulch Trees and Shrubs"(2018-05-11), UMD Extension "Mulching Trees and Shrubs"(날짜 표기 없음). 대학 extension은 content-rules 목록에 없는 기관이라 기관 출처로 사용했음을 기록
+- 검증: 1단계 eslint·tsc·build 0(sitemap /guides 날짜 수정 후 재실행 0), diff 8개 파일(가이드 수정·삭제, [slug], guides 카드, sitemap, 계산기 2, next.config) + history. 2단계 sitemap 42개 경로 200, 없는 경로 404, 옛 URL 308 → 새 URL, 3개 페이지(가이드·계산기·/guides) 자동 검사 통과, 가이드 1280·375·계산기 1280 이미지 확인(/guides·500은 자동 검사만). 3단계 위 원문과 문구 대조 PASS. 4단계 화면 입력: 20×20 ft·3 in → 4.07 yd³·55포대·110 cu ft, 6.096×6.096 m 같은 값, 3 cu ft → 37포대 — node 독립 계산 일치(빈 값·음수는 미확인, 로직 변경 없음). 5단계 면적표 10칸·포대 수·덮는 면적·원 113·400 sq ft 예시·1,000 sq ft FAQ node 재계산 일치. 6단계 옛 문구 소스·빌드 HTML 0건(남은 15–20%·3–4 in는 타일·펜스·페인트의 다른 내용), how-to-calculate-mulch 링크 0건
+- **미확인**: 2010판 CPSC 핸드북보다 새 판 여부는 CPSC 서한(2015)까지만 확인
 
 ### 2026-12-01 lay-tile 가이드 (11번)
 - 평탄도: "1/8″ in 10 ft per ANSI A108" 일괄 적용 → 한 변이라도 15″ 이상인 타일만 1/8″ in 10 ft·1/16″ in 24″(고점 기준). 작은 타일은 "더 느슨한 한도, 접착제 제조사 안내 확인"으로(1/4″ in 10 ft는 2차 자료만 있어 수치 안 씀). "thinset로 낮은 곳 채우지 말 것"(Custom TDS)

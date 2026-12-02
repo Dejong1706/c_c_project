@@ -147,13 +147,7 @@ const guides: {
   {
     title: "How Much Mulch Do I Need?",
     href: "/guides/how-much-mulch-do-i-need",
-    desc: "Quick reference tables for mulch by area and depth, bags vs bulk comparison, and recommended depths by application.",
-    category: "Landscaping",
-  },
-  {
-    title: "How to Calculate Mulch",
-    href: "/guides/how-to-calculate-mulch",
-    desc: "Step-by-step formula for cubic yards and bags — rectangular beds, circular beds, and waste allowance explained.",
+    desc: "Formula for cubic yards and bags, rectangular and circular beds, quick-reference tables by area, and recommended depths.",
     category: "Landscaping",
   },
   // Finishing

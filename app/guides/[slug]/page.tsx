@@ -21,7 +21,6 @@ import FencePostSpacingGuide from "../content/how-to-calculate-fence-post-spacin
 import ConcreteCuringTimeGuide from "../content/concrete-curing-time-guide";
 import HowToLayTileStepByStep from "../content/how-to-lay-tile-step-by-step";
 import HowMuchMulchDoINeed from "../content/how-much-mulch-do-i-need";
-import HowToCalculateMulch from "../content/how-to-calculate-mulch";
 import HowToCalculateStairRiseAndRun from "../content/how-to-calculate-stair-rise-and-run";
 import StairBuildingCodeRequirements from "../content/stair-building-code-requirements";
 import HowToCalculateDrywallSheets from "../content/how-to-calculate-drywall-sheets";
@@ -48,7 +47,6 @@ const contentMap: Record<string, React.ComponentType> = {
   "concrete-curing-time-guide": ConcreteCuringTimeGuide,
   "how-to-lay-tile-step-by-step": HowToLayTileStepByStep,
   "how-much-mulch-do-i-need": HowMuchMulchDoINeed,
-  "how-to-calculate-mulch": HowToCalculateMulch,
   "how-to-calculate-stair-rise-and-run": HowToCalculateStairRiseAndRun,
   "stair-building-code-requirements": StairBuildingCodeRequirements,
   "how-to-calculate-drywall-sheets": HowToCalculateDrywallSheets,
@@ -262,24 +260,14 @@ const metaMap: Record<
     ],
   },
   "how-much-mulch-do-i-need": {
-    title: "How Much Mulch Do I Need? Quick Reference Guide | BuildCalc",
+    title: "How Much Mulch Do I Need? Cubic Yards & Bags | BuildCalc",
     description:
-      "Quick reference for mulch quantities by area and depth. Includes coverage tables, bags vs bulk comparison, and recommended depths by application.",
+      "Mulch formula (area × depth ÷ 324), cubic yards and bags by area and depth, extension-recommended depths, and the CPSC playground depth.",
     keywords: [
       "how much mulch do i need",
-      "mulch quantity calculator",
+      "how to calculate mulch",
       "cubic yards of mulch",
       "how many bags of mulch",
-    ],
-  },
-  "how-to-calculate-mulch": {
-    title: "How to Calculate Mulch — Cubic Yards & Bags | BuildCalc",
-    description:
-      "Step-by-step guide to calculating how much mulch you need in cubic yards and bags for rectangular and circular garden beds.",
-    keywords: [
-      "how to calculate mulch",
-      "mulch calculation formula",
-      "cubic yards mulch calculator",
       "mulch bags per cubic yard",
     ],
   },

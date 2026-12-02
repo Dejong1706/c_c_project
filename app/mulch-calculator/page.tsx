@@ -41,17 +41,17 @@ const faqs = [
   {
     question: "How deep should I apply mulch?",
     answer:
-      "For flower beds and garden borders, 2–3 inches is ideal. For weed suppression in paths or utility areas, use 3–4 inches. For playgrounds, the CPSC recommends 9 inches of wood mulch or chips — install about 12 inches, since it compacts. Keep mulch 2–3 inches away from plant stems and tree trunks to prevent rot.",
+      "University extension services recommend about 2–3 inches around trees, shrubs and in beds; problems can begin when much more than 3 inches is spread. Keep mulch about 3 inches away from trunks and stems. For playgrounds, CPSC calls for at least 9 inches of compressed wood mulch or wood chips — loose fill compresses at least 25%, so install about 12 inches.",
   },
   {
     question: "How many cubic yards of mulch do I need for 1,000 square feet?",
     answer:
-      "At 2 inches deep: 1,000 × 2 ÷ 324 = 6.17 cubic yards. At 3 inches deep: 1,000 × 3 ÷ 324 = 9.26 cubic yards. Add 10% for waste and settling (6.79 and 10.19 cubic yards), so order 7 or 11 cubic yards respectively.",
+      "At 2 inches deep: 1,000 × 2 ÷ 324 = 6.17 cubic yards. At 3 inches deep: 1,000 × 3 ÷ 324 = 9.26 cubic yards. With a 10% allowance for waste and settling (a rule of thumb, not a standard) that becomes 6.79 and 10.19 cubic yards.",
   },
   {
     question: "Should I buy mulch by the bag or in bulk?",
     answer:
-      "Buy bags if you need less than 3 cubic yards — it's more convenient and no delivery fee. For larger projects, bulk mulch is significantly cheaper: bagged mulch costs $47–$81 per cubic yard while bulk typically runs $30–$45 per cubic yard plus a one-time delivery fee.",
+      "Compare the price per cubic yard: multiply the bag price by 13.5 for 2 cu ft bags (or 9 for 3 cu ft bags) and compare it with the supplier's bulk price per cubic yard plus any delivery fee. Prices and delivery minimums vary by supplier and region.",
   },
 ];
 
@@ -68,7 +68,6 @@ export default function MulchCalculatorPage() {
       <RelatedGuides
         guides={[
           { href: "/guides/how-much-mulch-do-i-need", label: "How Much Mulch Do I Need?" },
-          { href: "/guides/how-to-calculate-mulch", label: "How to Calculate Mulch" },
         ]}
       />
       <CalcFaq faqs={faqs} />

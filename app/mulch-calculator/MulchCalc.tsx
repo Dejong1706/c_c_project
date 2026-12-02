@@ -215,7 +215,7 @@ export default function MulchCalc() {
         BAG_SIZES["2"].cuFt === bag.cuFt
           ? "13.5 × 2 cu ft bags"
           : "9 × 3 cu ft bags"
-      }. Includes ${waste}% for waste and settling. Recommended depth: 2–3 in for flower beds, 3–4 in for weed suppression, 9 in for playgrounds (CPSC — install about 12 in, it compacts). Keep mulch 2–3 inches away from plant stems and tree trunks.`}
+      }. Includes ${waste}% for waste and settling (rule of thumb, not a standard). Recommended depth: about 2–3 in for beds, trees and shrubs (university extension); playgrounds at least 9 in compressed (CPSC — install about 12 in, it compacts). Keep mulch about 3 in away from trunks and stems.`}
       related={[
         {
           href: "/excavation-calculator",
