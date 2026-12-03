@@ -15,6 +15,15 @@ const TYPES = [
   "Round column",
 ];
 
+const YD3 = 0.764554857984; // m³ per cubic yard (0.9144³, exact)
+// NRMCA CIP 31 (2023): truck mixer capacity varies between 8 and 12 yd³.
+function truckLoads(m3: number): string {
+  const yd3 = m3 / YD3;
+  const fewest = ceilCount(yd3 / 12);
+  const most = ceilCount(yd3 / 8);
+  return fewest === most ? `${fewest}` : `${fewest}–${most}`;
+}
+
 export default function ConcreteCalc() {
   const [type, setType] = useState(0);
   const [length, setLength] = useState("");
@@ -49,14 +58,14 @@ export default function ConcreteCalc() {
       },
       {
         label: "Cubic yards",
-        value: withWaste > 0 ? (withWaste / 0.764554857984).toFixed(2) : "—",
+        value: withWaste > 0 ? (withWaste / YD3).toFixed(2) : "—",
         unit: "yd³",
         tier: 2 as const,
       },
       {
-        label: "Ready-mix trucks",
-        value: withWaste > 0 ? ceilCount(withWaste / 6) : "—",
-        unit: "@ 6m³ / truck",
+        label: "Ready-mix truck loads",
+        value: withWaste > 0 ? truckLoads(withWaste) : "—",
+        unit: "for trucks holding 8–12 yd³ (NRMCA)",
         tier: 3 as const,
       },
       {
@@ -140,7 +149,7 @@ export default function ConcreteCalc() {
       onTypeChange={setType}
       inputs={inputs}
       results={results}
-      notice="Estimates are for material planning only. Always order 5–10% extra. Consult an engineer for structural work."
+      notice="Estimates are for material planning only. NRMCA (CIP 31) advises ordering 4–10% more than the volume from the plan dimensions; jobs that switch between slabs, footings and walls need a bigger allowance (CIP 8). Truck mixers hold 8–12 yd³ (about 6–9 m³) — ask your supplier for theirs. Consult an engineer for structural work."
       related={[
         {
           href: "/rebar-calculator",

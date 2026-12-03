@@ -72,7 +72,7 @@ const metaMap: Record<
   },
   "cubic-yards-to-cubic-meters": {
     title:
-      "Cubic Yards to Cubic Meters Converter & Conversion Guide | BuildCalc",
+      "Cubic Yards to Cubic Meters: Formula & Table | BuildCalc",
     description:
       "Convert cubic yards to cubic meters and back. Includes the exact formula, a quick reference table, and tips for ordering ready-mix concrete.",
     keywords: [

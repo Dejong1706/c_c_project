@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, formula, link, paragraph, sectionHeading, td, th } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, formula, link, listItem, paragraph, sectionHeading, td, th } from "./shared";
 const faqs = [
   {
     question: "How do I convert cubic yards to cubic meters?",
@@ -14,7 +14,7 @@ const faqs = [
   {
     question: "Why do US concrete suppliers use cubic yards?",
     answer:
-      "Ready-mix concrete in the US has historically been priced and delivered by the cubic yard, and most trucks and batching equipment are calibrated to that unit. Metric countries use cubic meters instead.",
+      "Ready-mix concrete is sold by volume of fresh concrete as discharged from the truck, the basis set out in ASTM C94/C94M, which allows cubic yards or cubic meters. US producers quote in cubic yards; NRMCA, the US industry association, gives truck mixer capacity as 8 to 12 cubic yards.",
   },
   {
     question: "Is 1 cubic yard the same as 1 cubic meter?",
@@ -44,7 +44,7 @@ const articleSchema = {
     "Convert cubic yards to cubic meters and back. Includes the exact formula, a quick reference table, and tips for ordering ready-mix concrete.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/cubic-yards-to-cubic-meters" },
   datePublished: "2026-06-12",
-  dateModified: "2026-06-12",
+  dateModified: "2026-12-03",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -90,10 +90,9 @@ export default function CubicYardsToMetersGuide() {
           </h1>
           <IntroText>
             If you&apos;ve calculated a volume in one unit and your supplier
-            quotes in the other, this mismatch comes up constantly in
-            construction — especially with concrete, where US suppliers price by
-            the cubic yard but most of the world works in cubic meters.
-            Here&apos;s the exact conversion, plus a quick reference table so
+            quotes in the other — common with concrete, which US suppliers
+            sell by the cubic yard while metric plans use cubic meters —
+            here&apos;s the exact conversion, plus a quick reference table so
             you don&apos;t have to do the math every time.
           </IntroText>
         </header>
@@ -101,17 +100,18 @@ export default function CubicYardsToMetersGuide() {
         <h2 style={sectionHeading}>The conversion formula</h2>
         <p style={paragraph}>
           A yard is defined as exactly 0.9144 meters, so a cubic yard is 0.9144
-          cubed:
+          cubed — also an exact number, but a long one:
         </p>
         <div style={formula}>
-          1 cubic yard = 0.9144³ m³ ≈ 0.7646 cubic meters
+          1 cubic yard = 0.9144³ m³ = 0.764554857984 m³ ≈ 0.7646 cubic meters
         </div>
         <p style={paragraph}>Flip it around, and:</p>
         <div style={formula}>1 cubic meter ≈ 1.308 cubic yards</div>
         <p style={paragraph}>
           To convert cubic yards to cubic meters, multiply by 0.7646. To go the
-          other way, multiply by 1.308. Both numbers come from the same
-          relationship — they&apos;re just reciprocals of each other.
+          other way, multiply by 1.308 (1 ÷ 0.764554857984 = 1.30795…). Both
+          are rounded versions of the same exact relationship. The tables
+          below use the exact factor, rounded to two decimals.
         </p>
 
         <h2 style={sectionHeading}>Quick reference table</h2>
@@ -186,21 +186,19 @@ export default function CubicYardsToMetersGuide() {
 
         <h2 style={sectionHeading}>Why this matters for concrete orders</h2>
         <p style={paragraph}>
-          In the US, ready-mix concrete is almost always priced and delivered by
-          the cubic yard, with most suppliers enforcing a minimum order —
-          commonly around 1 yard, sometimes higher depending on the plant. If
-          you&apos;ve calculated your slab or footing volume in cubic meters
-          (common if you&apos;re working from metric blueprints or an online
-          calculator), you&apos;ll need to convert before calling your supplier,
-          or you risk under-ordering and getting hit with a small load
-          surcharge.
+          In the US, ready-mix concrete is sold by the cubic yard of fresh
+          concrete, and each supplier sets its own minimum load and charges.
+          If you&apos;ve calculated your slab or footing volume in cubic
+          meters (from metric drawings, for example), convert before calling
+          your supplier. NRMCA advises ordering 4–10% more than the volume
+          from the plan dimensions to cover waste and uneven ground — add that
+          before converting or after, the result is the same.
         </p>
         <p style={paragraph}>
           A useful gut-check: a cubic meter holds noticeably more than a cubic
-          yard — about 31% more. So if your supplier says &quot;we need at least
-          1 yard,&quot; that&apos;s roughly 0.76 cubic meters, not 1. Getting
-          this backwards on a small pour can mean ordering nearly a third more
-          concrete than you need.
+          yard — about 31% more. So 1 cubic yard is roughly 0.76 cubic meters,
+          not 1. Mixing the two up on a small pour means ordering about a third
+          too much or nearly a quarter too little.
         </p>
 
         <h2 style={sectionHeading}>Other volume units worth knowing</h2>
@@ -219,9 +217,10 @@ export default function CubicYardsToMetersGuide() {
 
         <h2 style={sectionHeading}>Putting it together</h2>
         <p style={paragraph}>
-          For most jobsite purposes, rounding to two decimal places is more than
-          accurate enough — the conversion factor itself is exact, but
-          measurement tolerances on a real pour will dwarf any rounding error.
+          For jobsite purposes, rounding to two decimal places is plenty. The
+          relationship between the units is exact; only the short factors
+          (0.7646 and 1.308) are rounded, and on a 10 cubic yard order that
+          rounding changes the answer by less than 0.001 m³.
           If you&apos;d rather skip manual conversion entirely, our{" "}
           <Link href="/unit-converter" style={link}>
             unit converter
@@ -257,6 +256,26 @@ export default function CubicYardsToMetersGuide() {
             </p>
           </div>
         ))}
+
+        <h2 style={sectionHeading}>Sources</h2>
+        <p style={paragraph}>Checked 3 December 2026.</p>
+        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
+          <li style={listItem}>
+            NIST, <em>Guide for the Use of the International System of Units
+            (SI)</em>, SP 811, Appendix B: yard = 0.9144 m (marked exact); cubic
+            yard = 0.7645549 m³ and cubic foot = 0.02831685 m³ (rounded).
+          </li>
+          <li style={listItem}>
+            NRMCA, <em>CIP 31 — Ordering Ready Mixed Concrete</em> (2023):
+            concrete sold by volume in cubic yards (cubic meters) per ASTM
+            C94/C94M, truck mixer capacity 8 to 12 cubic yards, order 4% to 10%
+            more than the plan estimate.
+          </li>
+          <li style={listItem}>
+            NRMCA, <em>CIP 8 — Discrepancies in Yield</em> (2016): ready-mix
+            sold by volume of fresh concrete as discharged from the truck.
+          </li>
+        </ul>
       </article>
     </>
   );

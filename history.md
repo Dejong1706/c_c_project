@@ -51,7 +51,7 @@
 - [x] (2026-11-30) 10a. ◆ **모르타르 계산기 낭비율**: 기본 10%. BIA TN10(2009-02)은 일반적으로 순 모르타르량에 **15–25%** 추가("Mortar Waste"). 벽돌은 **최소 5%** → 벽돌 가이드·계산기 낭비율 서술과 함께 정리. TN10 현행 여부 먼저 확인
 - [x] (2026-12-01) 11. **lay-tile 가이드**: 평탄도 1/8″는 15″ 이상 타일만, 대형 기준 12″/18″ 혼재 → 15″, back-butter "required", CTA "grout", FAQ "unprofessional and is structurally weak" 단정, 출처 없는 시간·트로웰 수치
 - [x] (2026-12-02) 14. **mulch 가이드** (사용자 결정: 병합 + 301): 400 sq ft 3 in + 10% = 4.07 yd³인데 "Order 4", "delivery included"가 표와 모순, 가격($47–81, $30–45)·"most homeowners 2–4 yd³" 출처 없음, 보충 두께 1–2 in vs 0.5–1 in, ★멀치에 "dye-lot". 병합/차별화 결정과 같이
-- [ ] 15. **콘크리트 계산기·포대**: 트럭 "6 m³ (8 yd³)" → 7.85 yd³, 트럭 용량 문구. concrete-bags "bag size 선택"·"post hole" 약속. ★volume 가이드 "most professionals"·"Contractors typically" 전언 정리. cubic-yards title "Converter"(변환기 없음), ★"factor itself is exact"(0.7646은 반올림)
+- [x] (2026-12-03) 15. **콘크리트 계산기·포대**: 트럭 "6 m³ (8 yd³)" → 7.85 yd³, 트럭 용량 문구. concrete-bags "bag size 선택"·"post hole" 약속. ★volume 가이드 "most professionals"·"Contractors typically" 전언 정리. cubic-yards title "Converter"(변환기 없음), ★"factor itself is exact"(0.7646은 반올림)
 - [ ] 21. 개인정보처리방침: first-party 쿠키 서술(GA4 `_ga`), "개인 식별 불가" vs 맞춤 광고. Google Fonts·jsDelivr 누락 문제는 10-26·11-03 제거로 **해소**. 연락 수단·동의 배너는 결정 필요
 
 ### 3순위: 표기·메타·접근성·코드
@@ -89,6 +89,15 @@
 - [ ] 2024 IRC Table R402.2(콘크리트 최소 강도·공기연행 각주): ICC 403. 받으면 strength-grades 가이드에 수치 추가 검토
 - [x] (2026-11-30) BIA TN10(2009)의 현행 여부: BIA Tech Note INDEX Nov 2026에 "10 [Feb. 2009]"로 현행 표시
 - [ ] 실제 휴대폰·다른 브라우저 화면 (375는 Chrome 모바일 모드만 확인)
+
+### 2026-12-03 콘크리트 계산기·포대·volume/cubic-yards 가이드 (15번)
+- 콘크리트 계산기: 트럭 "6 m³ 고정"(FAQ "6 m³ (8 yd³)", 실제 7.85 yd³) → NRMCA CIP 31의 트럭 용량 **8–12 yd³**로 범위 표시(예: 43.16 yd³ → "4–6"대, 같으면 한 숫자). notice "Always order 5–10%" → NRMCA 4–10%(CIP 31)·혼합 작업은 더 크게(CIP 8). FAQ 트럭·낭비율·부피 문구 교체. 낭비 기본값 10%는 범위 안이라 유지
+- 포대 계산기: 메타 description의 없는 "select bag size"·"exact" 삭제(150자), 설명의 "post hole" → 사각 slab·pad·footing(원형은 notice에 π r² 안내), notice "1 yd³ 넘으면 ready-mix가 더 경제적"(출처 없음) → Quikrete 1101 수율 출처 표시, FAQ "bags vs ready-mix" 기준선 삭제 → 45포대=3,600 lb·트럭 8–12 yd³·공급사 최소량. 계산 로직 변경 없음
+- volume 가이드: "most professionals"·"Contractors typically"·5/10/15% 목록(출처 없음) 삭제 → NRMCA CIP 8 원인 목록·1/8″/4″=3% 예시·4–10%·반복 작업/혼합 작업. "최소 주문 1 yd 정도" 삭제 → 공급사별 확인. 포대 수율 Quikrete 1101 표시, 2,800 kg → 2,830 kg, 78포대가 10% 포함임을 명시, 도입·마무리 전언 문구 정리, Sources 추가
+- cubic-yards 가이드: 메타 title "Converter" 삭제 → "Cubic Yards to Cubic Meters: Formula & Table | BuildCalc"(56자). "factor itself is exact" → 0.9144³ = 0.764554857984(정확), 0.7646·1.308은 반올림, 10 yd³에서 차이 < 0.001 m³. FAQ "historically… calibrated" → ASTM C94 기준 부피 판매(CIP 8·31). "small load surcharge"·"almost always"·최소 1 yd 삭제. Sources 추가
+- 출처(2026-12-03 원문 PDF를 pdftotext로 열람): NRMCA CIP 8 "Discrepancies in Yield"(1979/1991/2000/**2016**, nrmca.org/wp-content/uploads/2021/01/08pr.pdf), CIP 31 "Ordering Ready Mixed Concrete"(2000/2016/**2023**, …/31pr.pdf), QUIKRETE Concrete Mix 1101 데이터시트(Revised October 2022: 40 lb 0.30, 50 lb 0.375, 60 lb 0.45, 80 lb 0.60, 90 lb 0.675 ft³), NIST SP 811 App. B.8/B.9(yard 9.144 E-01 굵은 글씨=exact, yd³ 7.645 549 E-01, ft³ 2.831 685 E-02 — 대리 조회, 앞부분 원문 인용). NRMCA는 content-rules 목록 밖 기관(업계 협회)이라 기관 출처로 사용했음을 기록. ASTM C94 원문은 유료라 NRMCA 서술로만 인용
+- 검증: 1단계 eslint·tsc·build 0, diff 8개 파일(계산기 4, 가이드 2, [slug], sitemap) + history. ※ 처음 수정 스크립트를 python으로 돌렸는데 Windows 스토어 스텁이라 **아무것도 적용 안 됨**(git status로 발견) → node로 재적용 후 diff 확인. 2단계 sitemap 42개 200, 없는 경로 404, 4개 페이지 자동 검사 통과, 계산기 1280·포대 375·가이드 1280/375 이미지 확인. 3단계 위 원문과 대조 PASS. 4단계 화면 입력: 5×4×0.15 m → 3.300 m³·4.32 yd³·1대, 20×10×0.15 → 43.16 yd³·4–6대, 100×50 ft×4 in → 67.90 yd³·6–9대, 0·음수 → "—", 원형 기둥 동작, 포대 10×10 ft×4 in → 62/82/123, 3×3 m×10 cm → 59/78/117, 빈 값 "—" — node 독립 계산 일치. 5단계 cubic-yards 표 12칸·5 yd³/5 m³ FAQ·10×10 slab FAQ·1.32 m³→1.73 yd³→78포대·6,240 lb=2,830 kg·원형 0.14 m³·31%/23.5%·3 m³=3.92 node 일치. 6단계 옛 문구 소스·빌드 HTML 0건, 다른 가이드(curing·strength·mix-by-hand·fence)의 ready-mix·포대 서술과 모순 없음
+- **미확인**: 실제 정확한 경계값(정확히 24 yd³ → "2–3")은 node로만 확인, 화면 입력 안 함
 
 ### 2026-12-02 멀치 가이드 병합 (14번)
 - 사용자 결정: 두 가이드 병합. how-to-calculate-mulch 삭제 → `next.config.ts` redirects로 /guides/how-much-mulch-do-i-need에 **308**(Next의 permanent). 가이드 수 25 → 24, sitemap 경로 43 → 42

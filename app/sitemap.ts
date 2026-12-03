@@ -5,8 +5,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages: { route: string; date: string; priority: number }[] = [
     { route: "", date: "2026-11-24", priority: 1 },
-    { route: "/concrete-calculator", date: "2026-11-24", priority: 0.9 },
-    { route: "/concrete-bags", date: "2026-11-24", priority: 0.9 },
+    { route: "/concrete-calculator", date: "2026-12-03", priority: 0.9 },
+    { route: "/concrete-bags", date: "2026-12-03", priority: 0.9 },
     { route: "/tile-calculator", date: "2026-11-24", priority: 0.9 },
     { route: "/brick-calculator", date: "2026-11-24", priority: 0.9 },
     { route: "/paint-calculator", date: "2026-11-24", priority: 0.9 },
@@ -23,12 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/guides", date: "2026-12-02", priority: 0.8 },
     {
       route: "/guides/how-to-calculate-concrete-volume",
-      date: "2026-10-16",
+      date: "2026-12-03",
       priority: 0.7,
     },
     {
       route: "/guides/cubic-yards-to-cubic-meters",
-      date: "2026-06-12",
+      date: "2026-12-03",
       priority: 0.7,
     },
     {

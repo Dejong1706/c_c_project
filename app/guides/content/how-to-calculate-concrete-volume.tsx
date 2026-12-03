@@ -9,12 +9,12 @@ const faqs = [
   {
     question: "Do I need to add extra concrete for waste?",
     answer:
-      "Yes — most professionals add 5-10% to account for uneven ground, spillage, and minor formwork variations. Skipping this often means running short and needing a second delivery.",
+      "Yes. NRMCA, the US ready-mix industry association, advises ordering 4–10% more than the volume calculated from the plan dimensions, to cover waste, over-excavation, form movement and uneven subgrade. Jobs that switch between slabs, footings and walls need a bigger allowance.",
   },
   {
     question: "How many 80lb bags of concrete do I need per cubic yard?",
     answer:
-      "One cubic yard requires roughly 45 bags of 80lb concrete mix, since each bag yields about 0.022 cubic yards of mixed concrete, though this can vary slightly by brand.",
+      "With QUIKRETE Concrete Mix, which yields about 0.60 cubic feet per 80 lb bag, one cubic yard (27 cubic feet) takes 45 bags. Other products yield different amounts, so check the yield printed on the bag.",
   },
   {
     question: "How do I calculate concrete volume for a round footing or column?",
@@ -44,7 +44,7 @@ const articleSchema = {
     "Learn how to calculate concrete volume for slabs, footings and columns. Includes waste percentage tips, unit conversions, and bag vs ready-mix guidance.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-calculate-concrete-volume" },
   datePublished: "2026-06-12",
-  dateModified: "2026-10-16",
+  dateModified: "2026-12-03",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -91,9 +91,9 @@ export default function ConcreteVolumeGuide() {
           <IntroText>
             If you&apos;ve ever poured concrete and ended up with three extra
             bags sitting in your driveway — or worse, run short halfway through
-            a slab — you know why getting the volume right matters. The good
-            news is the math itself is simple. The part people usually get wrong
-            isn&apos;t the formula, it&apos;s the inputs.
+            a slab — you know why getting the volume right matters. The math
+            itself is simple; what makes the difference is accurate
+            measurements and a sensible allowance on top.
           </IntroText>
         </header>
 
@@ -116,32 +116,28 @@ export default function ConcreteVolumeGuide() {
           Why you should always add waste percentage
         </h2>
         <p style={paragraph}>
-          No pour is perfectly flat, and no slab has perfectly straight edges.
-          Ground isn&apos;t level, formwork shifts slightly, and some concrete
-          gets lost to spillage, over-excavation, or simply settling into low
-          spots you didn&apos;t account for. Contractors typically build in a
-          5–10% waste margin to cover this.
+          The concrete that actually fills your forms is usually more than
+          the drawing says. NRMCA lists the usual reasons: forms or slabs that
+          end up slightly bigger or thicker than planned, forms bulging under
+          the weight of the concrete, an irregular or settling subgrade, and
+          waste and spillage. Small errors add up quickly — a slab poured
+          1/8 inch thicker than its planned 4 inches uses about 3% more
+          concrete.
         </p>
         <p style={paragraph}>
-          So that 1.2 cubic meter patio? Add 10% waste and you&apos;re looking
-          at about 1.32 cubic meters. It might not sound like much, but running
-          short mid-pour means calling for a second truck — and that&apos;s a
-          logistical headache (and often an extra delivery fee) nobody wants on
-          pour day.
+          NRMCA advises ordering 4–10% more than the volume calculated from
+          the plan dimensions. Repetitive work, such as a run of identical
+          footings, lets you estimate closely and stay near the low end; jobs
+          that switch between slabs, footings, walls and fill around pipes
+          need a bigger allowance.
         </p>
-        <p style={paragraph}>A rough rule of thumb:</p>
-        <ul style={{ paddingLeft: "20px", marginBottom: "14px" }}>
-          <li style={listItem}>
-            Small DIY jobs (fence posts, stepping stones): 5% waste is usually
-            enough
-          </li>
-          <li style={listItem}>
-            Slabs, footings, driveways: 10% is the safer bet
-          </li>
-          <li style={listItem}>
-            Irregular shapes or uneven ground: closer to 15%
-          </li>
-        </ul>
+        <p style={paragraph}>
+          So that 1.2 cubic meter patio? Add 10% and you&apos;re looking at
+          about 1.32 cubic meters. On a ready-mix job, NRMCA also suggests
+          re-measuring towards the end of the pour and telling the supplier,
+          so the last loads can be adjusted rather than waiting for a small
+          extra load.
+        </p>
 
         <h2 style={sectionHeading}>Common shapes and how to handle them</h2>
         <p style={paragraph}>
@@ -172,10 +168,11 @@ export default function ConcreteVolumeGuide() {
         </p>
         <div style={formula}>1 cubic meter ≈ 1.308 cubic yards</div>
         <p style={paragraph}>
-          So 1.32 cubic meters comes out to roughly 1.73 cubic yards. Ready-mix
-          suppliers in the US typically sell by the cubic yard, often with a
-          minimum order (commonly around 1 yard), so it&apos;s worth checking
-          with your supplier before finalizing quantities. For a full conversion
+          So 1.32 cubic meters comes out to roughly 1.73 cubic yards. In the
+          US, ready-mix is sold by volume in cubic yards of fresh concrete, the
+          basis set out in ASTM C94. Truck mixers hold 8–12 cubic yards
+          (NRMCA), and minimum loads and charges are set by each supplier, so
+          ask yours before finalizing quantities. For a full conversion
           table and more detail on working between units, see our{" "}
           <Link href="/guides/cubic-yards-to-cubic-meters" style={link}>
             cubic yards to cubic meters guide
@@ -186,28 +183,28 @@ export default function ConcreteVolumeGuide() {
         <h2 style={sectionHeading}>Bagged concrete vs. ready-mix</h2>
         <p style={paragraph}>
           For smaller jobs, bagged concrete mix is often more practical than
-          ordering a truck. As a rough guide, based on standard cubic yard
-          yields:
+          ordering a truck. These yields are from the QUIKRETE Concrete Mix
+          (No. 1101) data sheet; other products differ, so check the yield
+          printed on your bag:
         </p>
         <ul style={{ paddingLeft: "20px", marginBottom: "14px" }}>
           <li style={listItem}>
-            An 80lb bag yields about 0.6 cubic feet (0.022 cubic yards) of mixed
+            An 80 lb bag yields about 0.60 cubic feet (0.022 cubic yards) of mixed
             concrete — about 45 bags per cubic yard
           </li>
           <li style={listItem}>
-            A 60lb bag yields about 0.45 cubic feet (0.017 cubic yards) — about
+            A 60 lb bag yields about 0.45 cubic feet (0.017 cubic yards) — about
             60 bags per cubic yard
           </li>
           <li style={listItem}>
-            A 40lb bag yields about 0.3 cubic feet (0.011 cubic yards) — about
+            A 40 lb bag yields about 0.30 cubic feet (0.011 cubic yards) — about
             90 bags per cubic yard
           </li>
         </ul>
         <p style={paragraph}>
           So for that 1.32 cubic meter (≈1.73 cubic yard) patio, you&apos;d need
-          roughly 78 × 80lb bags (1.73 × 45 ≈ 78) — though buying a few
-          extra is wise in case of spillage or a thicker pour than planned.
-          That is about 6,240 lb (2,800 kg) of dry mix, every bag of which has
+          roughly 78 × 80 lb bags (1.73 × 45 ≈ 78), already including the
+          10% allowance. That is about 6,240 lb (2,830 kg) of dry mix, every bag of which has
           to be lifted, mixed and placed; for smaller pours, the{" "}
           <Link href="/guides/how-to-mix-concrete-by-hand" style={link}>
             guide to mixing concrete by hand
@@ -218,8 +215,8 @@ export default function ConcreteVolumeGuide() {
         <h2 style={sectionHeading}>Putting it together</h2>
         <p style={paragraph}>
           Once you know your length, width, and depth, the rest is just plugging
-          numbers in — but the waste margin and unit conversions are where most
-          estimating errors happen. If you&apos;d rather skip the manual math,
+          numbers in — just double-check the units and the allowance. If
+          you&apos;d rather skip the manual math,
           our{" "}
           <Link href="/concrete-calculator" style={link}>
             concrete calculator
@@ -228,8 +225,8 @@ export default function ConcreteVolumeGuide() {
           <Link href="/concrete-bags" style={link}>
             concrete bag calculator
           </Link>{" "}
-          converts that volume directly into bag counts for 40lb, 60lb, and 80lb
-          bags.
+          converts that volume directly into bag counts for 40 lb, 60 lb and
+          80 lb bags.
         </p>
 
         <h2 style={sectionHeading}>FAQ</h2>
@@ -256,6 +253,27 @@ export default function ConcreteVolumeGuide() {
             </p>
           </div>
         ))}
+
+        <h2 style={sectionHeading}>Sources</h2>
+        <p style={paragraph}>Checked 3 December 2026.</p>
+        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
+          <li style={listItem}>
+            NRMCA, <em>CIP 8 — Discrepancies in Yield</em> (2016): causes of
+            apparent under-yield, the 1/8-inch-in-4-inch example (3%), an
+            allowance of 4 to 10 percent over plan dimensions, a bigger
+            allowance for sporadic operations, re-evaluating the last loads.
+          </li>
+          <li style={listItem}>
+            NRMCA, <em>CIP 31 — Ordering Ready Mixed Concrete</em> (2023):
+            concrete sold by volume in cubic yards (cubic meters) per ASTM
+            C94/C94M, truck mixer capacity 8 to 12 cubic yards, order 4% to 10%
+            more than the plan estimate.
+          </li>
+          <li style={listItem}>
+            QUIKRETE, <em>Concrete Mix No. 1101</em> product data sheet
+            (revised October 2022): yield per 40, 60 and 80 lb bag.
+          </li>
+        </ul>
       </article>
     </>
   );
