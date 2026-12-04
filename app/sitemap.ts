@@ -141,7 +141,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       date: "2026-11-24",
       priority: 0.7,
     },
-    { route: "/privacy-policy", date: "2026-07-02", priority: 0.3 },
+    { route: "/privacy-policy", date: "2026-12-04", priority: 0.3 },
   ];
 
   return pages.map(({ route, date, priority }) => ({

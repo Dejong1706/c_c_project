@@ -99,7 +99,7 @@ export default function PrivacyPolicyPage() {
             Legal
           </span>
           <h1 style={h1Style}>Privacy Policy</h1>
-          <p style={noteBox}>Last updated: July 2, 2026</p>
+          <p style={noteBox}>Last updated: December 4, 2026</p>
         </header>
 
         <p style={p}>
@@ -125,13 +125,16 @@ export default function PrivacyPolicyPage() {
           <li style={li}>
             <strong>Usage data</strong> — pages visited, time spent on each
             page, referring URL, browser type, device type, and approximate
-            geographic location (country/city level). This data is collected
-            in aggregate and cannot be used to identify individual users.
+            geographic location (country/city level). Google collects this
+            data together with cookie identifiers that distinguish one
+            browser from another. We see it only as aggregated reports and do
+            not receive your name or email address.
           </li>
           <li style={li}>
             <strong>Cookies and similar technologies</strong> — small text
             files stored in your browser by Google Analytics and Google
-            AdSense for analytics and advertising purposes.
+            AdSense for analytics and advertising purposes, including ads
+            personalized to your browsing (see sections 3–5).
           </li>
         </ul>
 
@@ -151,11 +154,25 @@ export default function PrivacyPolicyPage() {
         {/* 3 */}
         <h2 style={h2Style}>3. Google Analytics</h2>
         <p style={p}>
-          We use Google Analytics 4 (GA4) to collect anonymized usage
-          statistics. Google Analytics places cookies in your browser to
-          identify unique visits and track behavior across sessions. The data
-          collected is anonymized — IP addresses are truncated before storage
-          and individual users cannot be identified.
+          We use Google Analytics 4 (GA4) to collect usage statistics. The
+          GA4 tag sets first-party cookies on buildcalczone.com:{" "}
+          <code>_ga</code>, used to distinguish users, and{" "}
+          <code>_ga_&lt;container-id&gt;</code>, used to keep session state.
+          Google lists a default expiration of 2 years for both; your browser
+          may delete them sooner. According to Google, GA4 does not log or
+          store IP addresses.
+        </p>
+        <p style={p}>
+          To learn how Google collects and processes this data, see{" "}
+          <a
+            href="https://www.google.com/policies/privacy/partners/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "var(--accent)", textDecoration: "underline" }}
+          >
+            How Google uses information from sites or apps that use its services
+          </a>
+          .
         </p>
         <p style={p}>
           You can opt out of Google Analytics tracking by installing the{" "}
@@ -186,9 +203,9 @@ export default function PrivacyPolicyPage() {
         {/* 4 */}
         <h2 style={h2Style}>4. Google AdSense and advertising</h2>
         <p style={p}>
-          We use Google AdSense to display advertisements on the Site. Google
-          AdSense uses cookies to serve ads based on your prior visits to this
-          and other websites. The use of advertising cookies allows Google and
+          We use Google AdSense to display advertisements on the Site.
+          Third-party vendors, including Google, use cookies to serve ads
+          based on your prior visits to this and other websites. The use of advertising cookies allows Google and
           its partners to serve ads based on your visit to our Site and/or
           other sites on the internet.
         </p>
@@ -219,9 +236,11 @@ export default function PrivacyPolicyPage() {
         <h2 style={h2Style}>5. Cookies</h2>
         <p style={p}>
           Cookies are small text files stored on your device by your browser.
-          We do not set any first-party cookies directly. The cookies on this
-          Site are set solely by Google Analytics and Google AdSense for the
-          purposes described above.
+          Our own code does not set cookies. All cookies on this Site come
+          from Google Analytics and Google AdSense, for the purposes described
+          above. Some of them are first-party cookies, stored under
+          buildcalczone.com, such as the Google Analytics cookies listed in
+          section 3.
         </p>
         <p style={p}>
           You can control or disable cookies through your browser settings.

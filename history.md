@@ -52,7 +52,11 @@
 - [x] (2026-12-01) 11. **lay-tile 가이드**: 평탄도 1/8″는 15″ 이상 타일만, 대형 기준 12″/18″ 혼재 → 15″, back-butter "required", CTA "grout", FAQ "unprofessional and is structurally weak" 단정, 출처 없는 시간·트로웰 수치
 - [x] (2026-12-02) 14. **mulch 가이드** (사용자 결정: 병합 + 301): 400 sq ft 3 in + 10% = 4.07 yd³인데 "Order 4", "delivery included"가 표와 모순, 가격($47–81, $30–45)·"most homeowners 2–4 yd³" 출처 없음, 보충 두께 1–2 in vs 0.5–1 in, ★멀치에 "dye-lot". 병합/차별화 결정과 같이
 - [x] (2026-12-03) 15. **콘크리트 계산기·포대**: 트럭 "6 m³ (8 yd³)" → 7.85 yd³, 트럭 용량 문구. concrete-bags "bag size 선택"·"post hole" 약속. ★volume 가이드 "most professionals"·"Contractors typically" 전언 정리. cubic-yards title "Converter"(변환기 없음), ★"factor itself is exact"(0.7646은 반올림)
-- [ ] 21. 개인정보처리방침: first-party 쿠키 서술(GA4 `_ga`), "개인 식별 불가" vs 맞춤 광고. Google Fonts·jsDelivr 누락 문제는 10-26·11-03 제거로 **해소**. 연락 수단·동의 배너는 결정 필요
+- [x] (2026-12-04) 21. 개인정보처리방침: first-party 쿠키 서술(GA4 `_ga`), "개인 식별 불가" vs 맞춤 광고. Google Fonts·jsDelivr 누락 문제는 10-26·11-03 제거로 **해소**. 연락 수단·동의 배너는 결정 필요
+  - 수정: "first-party 쿠키 없음" → 우리 코드는 쿠키를 쓰지 않으며 GA4가 buildcalczone.com에 first-party `_ga`(사용자 구분)·`_ga_<container-id>`(세션 상태), 기본 만료 2년. "anonymized·IP truncated·개인 식별 불가" 삭제 → Google이 쿠키 식별자와 함께 수집, 우리는 집계 보고서만 봄, GA4는 IP를 기록·저장하지 않음(Google 표현). AdSense 문구를 Required content (a)(b)(c)에 맞춤("Third-party vendors, including Google…"), 맞춤 광고 명시. GA Privacy Disclosures Policy 요구에 따라 google.com/policies/privacy/partners/ 링크 추가. Last updated·sitemap 2026-12-04
+  - 출처(2026-12-04 열람): support.google.com/analytics/answer/11397207 ([GA4] Cookie usage), answer/2763052(GA4 IP 비기록 문장), answer/7318509(Privacy Disclosures Policy), support.google.com/adsense/answer/1348695(Required content)
+  - 검증: eslint·tsc·build 0, /privacy-policy 1280·500·375 캡처 확인, 404 정상. 법률 적합성(GDPR 등)은 미확인
+  - 남음(결정 필요): 7·9절 "contact us"에 연락 수단 없음, EEA/UK 동의 배너(CMP). AdSense 쿠키 이름은 나열하지 않음(business.safety.google/adscookies 미열람)
 
 ### 3순위: 표기·메타·접근성·코드
 
