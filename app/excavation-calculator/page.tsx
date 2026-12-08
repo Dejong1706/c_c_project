@@ -7,7 +7,7 @@ import RelatedGuides from "../components/RelatedGuides";
 
 export const metadata: Metadata = {
   title:
-    "Excavation Calculator — Volume in m³, Cubic Yards & Truck Loads | BuildCalc",
+    "Excavation Calculator — Volume & Truck Loads | BuildCalc",
   description:
     "Free excavation calculator. Enter pit or trench dimensions to get exact excavation volume in m³ and cubic yards, plus how many trucks to remove the soil.",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     ...siteOpenGraph,
     type: "website",
     title:
-      "Excavation Calculator — Volume in m³, Cubic Yards & Truck Loads | BuildCalc",
+      "Excavation Calculator — Volume & Truck Loads | BuildCalc",
     description:
       "Free excavation calculator. Enter pit or trench dimensions to get exact excavation volume in m³ and cubic yards, plus how many trucks to remove the soil.",
     url: "https://buildcalczone.com/excavation-calculator",

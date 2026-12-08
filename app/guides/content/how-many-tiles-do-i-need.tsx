@@ -41,10 +41,10 @@ const articleSchema = {
   "@type": "Article",
   headline: "How Many Tiles Do I Need? A Practical Calculation Guide",
   description:
-    "Learn how to calculate the number of tiles needed for a room, including waste percentage by layout pattern, box quantities, and how grout joints affect the count.",
+    "Learn how to calculate how many tiles you need for a room: waste percentage by layout pattern, buying by the box, and how grout joints affect the count.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-many-tiles-do-i-need" },
   datePublished: "2026-06-12",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-08",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },

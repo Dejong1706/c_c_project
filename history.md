@@ -60,7 +60,12 @@
 
 ### 3순위: 표기·메타·접근성·코드
 
-- [ ] 18. title 60자 초과 **14개** — 계산기: excavation 75, concrete 72, roof 66, unit 65, bags 64, fence 64, rebar 63, mortar 61 / 가이드: rise-run 70, cubic-yards 68, bricks-m² 68, volume 65, tiles 62, paint-coverage 61. description: bags 181, brick 176, stair 168, concrete 166, drywall 166, curing 119
+- [x] (2026-12-08) 18. title 60자 초과 **14개** — 계산기: excavation 75, concrete 72, roof 66, unit 65, bags 64, fence 64, rebar 63, mortar 61 / 가이드: rise-run 70, cubic-yards 68, bricks-m² 68, volume 65, tiles 62, paint-coverage 61. description: bags 181, brick 176, stair 168, concrete 166, drywall 166, curing 119
+  - 12-08 빌드 HTML 재측정: title 초과 13개(cubic-yards는 12-03에 해결), description 160 초과 6개(rebar 167, concrete 166, drywall 166, paint 164, tiles 가이드 162, stair 161). bags·brick·curing은 이미 해결
+  - 수정: title 13개 → 47–60자(excavation 56, concrete 59, roof 60, unit 60, fence 54, bags 57, rebar 56, mortar 51, rise-run 47, bricks-m² 59, volume 53, tiles 51, paint-coverage 52), description 6개 → 140–152자. og title/description 같이, tiles 가이드 articleSchema 설명도 같게. 문구는 계산기 실제 기능으로 확인(콘크리트 유형 5개·트럭 8–12 yd³, 페인트 coverage 입력·1–3회, 철근 m/ft·0.006165 d², 석고보드 문·창 공제). concrete 설명의 "exact volume"과 drywall "instantly" 삭제
+  - 날짜: 계산기 11개 sitemap, 가이드 5개 dateModified·sitemap 2026-12-08
+  - 검증: eslint·tsc·build 0, 빌드 HTML 전 페이지 title ≤60·description ≤160(404 제외, 19번), 옛 문구 소스·빌드 0건, sitemap 42경로 200·404 정상, concrete·tiles·rise-run 1280·500·375 캡처 확인. 3단계(출처)는 수치를 새로 만들지 않아 해당 없음, 검색 노출 효과는 미확인
+  - 남음: 콘크리트 계산기 화면 설명 "round piers" vs 유형 이름 "Round column"(사소, 20번 표기 통일 때)
 - [ ] 19. ★ **404 페이지 title 없음**(배포본 확인). 기본 title 추가 + Breadcrumb name이 SEO 제목 전체인 것 수정
 - [ ] 20. ★ 표기 통일: metre/meter 혼용(US 대상 계산기 "cubic metres", FAQ "square meter"), 215×102 vs 102.5 mm, 18/17.6/17 L, ton/tonne, "on centre". 규칙을 content-rules에 한 줄로 추가
 - [ ] 22. CalcShell: 실제 0이 "—"로 보임(석고보드 공제 > 벽, 1단 계단)

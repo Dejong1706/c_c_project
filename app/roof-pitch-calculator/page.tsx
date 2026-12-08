@@ -6,7 +6,7 @@ import RelatedGuides from "../components/RelatedGuides";
 import RoofPitchCalc from "./RoofPitchCalc";
 
 export const metadata: Metadata = {
-  title: "Roof Pitch Calculator — Degrees, Ratio & Rafter Length | BuildCalc",
+  title: "Roof Pitch Calculator — Degrees, Ratio & Rafters | BuildCalc",
   description:
     "Convert roof pitch between x:12 ratio, degrees, and percentage slope. Get rafter length, pitch factor, and true roof area for accurate material estimates.",
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...siteOpenGraph,
     type: "website",
-    title: "Roof Pitch Calculator — Degrees, Ratio & Rafter Length | BuildCalc",
+    title: "Roof Pitch Calculator — Degrees, Ratio & Rafters | BuildCalc",
     description:
       "Convert roof pitch between x:12 ratio, degrees, and percentage slope. Get rafter length, pitch factor, and true roof area for accurate material estimates.",
     url: "https://buildcalczone.com/roof-pitch-calculator",

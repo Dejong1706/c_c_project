@@ -8,7 +8,7 @@ import DrywallCalc from "./DrywallCalc";
 export const metadata: Metadata = {
   title: "Drywall Calculator — Sheets, Compound & Screws | BuildCalc",
   description:
-    "Calculate how many drywall sheets you need for any room. Enter dimensions, doors, and windows to get sheet count, joint compound, tape, and screw estimates instantly.",
+    "Calculate drywall sheets for any room. Enter dimensions, doors and windows to get sheet count plus joint compound, tape and screw estimates.",
   keywords: [
     "drywall calculator",
     "how many sheets of drywall do i need",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Drywall Calculator — Sheets, Compound & Screws | BuildCalc",
     description:
-      "Calculate how many drywall sheets you need for any room. Enter dimensions, doors, and windows to get sheet count, joint compound, tape, and screw estimates instantly.",
+      "Calculate drywall sheets for any room. Enter dimensions, doors and windows to get sheet count plus joint compound, tape and screw estimates.",
     url: "https://buildcalczone.com/drywall-calculator",
   },
 };

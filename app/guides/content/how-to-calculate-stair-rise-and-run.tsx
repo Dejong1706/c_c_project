@@ -52,7 +52,7 @@ const articleSchema = {
     "@id": "https://buildcalczone.com/guides/how-to-calculate-stair-rise-and-run",
   },
   datePublished: "2026-07-07",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-08",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },

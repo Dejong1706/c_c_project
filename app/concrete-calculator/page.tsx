@@ -7,9 +7,9 @@ import RelatedGuides from "../components/RelatedGuides";
 
 export const metadata: Metadata = {
   title:
-    "Concrete Calculator — Volume, Cubic Yards & Ready-Mix Trucks | BuildCalc",
+    "Concrete Calculator — Cubic Yards & Truck Loads | BuildCalc",
   description:
-    "Free concrete calculator. Enter length, width and depth to get exact volume in m³ and cubic yards, plus ready-mix truck count. Works for slabs, footings, and columns.",
+    "Free concrete calculator for slabs, walls, columns, footings and round columns. Get volume in m³ and cubic yards plus ready-mix truck loads at 8–12 yd³.",
   keywords: [
     "concrete calculator",
     "concrete volume calculator",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     ...siteOpenGraph,
     type: "website",
     title:
-      "Concrete Calculator — Volume, Cubic Yards & Ready-Mix Trucks | BuildCalc",
+      "Concrete Calculator — Cubic Yards & Truck Loads | BuildCalc",
     description:
-      "Free concrete calculator. Enter length, width and depth to get exact volume in m³ and cubic yards, plus ready-mix truck count. Works for slabs, footings, and columns.",
+      "Free concrete calculator for slabs, walls, columns, footings and round columns. Get volume in m³ and cubic yards plus ready-mix truck loads at 8–12 yd³.",
     url: "https://buildcalczone.com/concrete-calculator",
   },
 };

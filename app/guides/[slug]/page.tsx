@@ -60,7 +60,7 @@ const metaMap: Record<
   { title: string; description: string; keywords: string[] }
 > = {
   "how-to-calculate-concrete-volume": {
-    title: "How to Calculate Concrete Volume — Formula & Examples | BuildCalc",
+    title: "How to Calculate Concrete Volume: Formula | BuildCalc",
     description:
       "Learn how to calculate concrete volume for slabs, footings and columns. Includes waste percentage tips, unit conversions, and bag vs ready-mix guidance.",
     keywords: [
@@ -105,9 +105,9 @@ const metaMap: Record<
     ],
   },
   "how-many-tiles-do-i-need": {
-    title: "How Many Tiles Do I Need? Calculation Guide & Tips | BuildCalc",
+    title: "How Many Tiles Do I Need? Waste & Boxes | BuildCalc",
     description:
-      "Learn how to calculate the number of tiles needed for a room, including waste percentage by layout pattern, box quantities, and how grout joints affect the count.",
+      "Learn how to calculate how many tiles you need for a room: waste percentage by layout pattern, buying by the box, and how grout joints affect the count.",
     keywords: [
       "how many tiles do i need",
       "tile calculator guide",
@@ -116,7 +116,7 @@ const metaMap: Record<
     ],
   },
   "how-to-calculate-paint-coverage": {
-    title: "How to Calculate Paint Coverage — Litres Per Room | BuildCalc",
+    title: "How to Calculate Paint Coverage (Litres) | BuildCalc",
     description:
       "Learn how to calculate how much paint you need for a room. Includes coverage rates, coat counts, wall area formulas and tips for buying the right amount.",
     keywords: [
@@ -152,7 +152,7 @@ const metaMap: Record<
   },
   "how-many-bricks-per-square-metre": {
     title:
-      "How Many Bricks Per Square Metre? Standard, Maxi & Jumbo | BuildCalc",
+      "Bricks Per Square Metre: Standard, Maxi & Jumbo | BuildCalc",
     description:
       "Brick quantities per square metre for standard, maxi and jumbo bricks with 10mm mortar joints. Includes waste allowance guidance and pallet quantity notes.",
     keywords: [
@@ -288,7 +288,7 @@ const metaMap: Record<
   },
   "how-to-calculate-stair-rise-and-run": {
     title:
-      "How to Calculate Stair Rise and Run — Step-by-Step Formula | BuildCalc",
+      "How to Calculate Stair Rise and Run | BuildCalc",
     description:
       "Step-by-step guide to calculating stair rise, run, riser count, tread count, and stringer length within the IRC riser and tread limits.",
     keywords: [

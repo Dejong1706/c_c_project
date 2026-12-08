@@ -6,7 +6,7 @@ import RelatedGuides from "../components/RelatedGuides";
 import FenceCalc from "./FenceCalc";
 
 export const metadata: Metadata = {
-  title: "Fence Calculator — Posts, Rails & Concrete Estimator | BuildCalc",
+  title: "Fence Calculator — Posts, Rails & Concrete | BuildCalc",
   description:
     "Calculate how many fence posts, rails, and concrete bags you need for wood, vinyl, or chain-link fences. Get even post spacing and a full materials list.",
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...siteOpenGraph,
     type: "website",
-    title: "Fence Calculator — Posts, Rails & Concrete Estimator | BuildCalc",
+    title: "Fence Calculator — Posts, Rails & Concrete | BuildCalc",
     description:
       "Calculate how many fence posts, rails, and concrete bags you need for wood, vinyl, or chain-link fences. Get even post spacing and a full materials list.",
     url: "https://buildcalczone.com/fence-calculator",

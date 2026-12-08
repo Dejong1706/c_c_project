@@ -6,9 +6,9 @@ import CalcFaq from "../components/CalcFaq";
 import RelatedGuides from "../components/RelatedGuides";
 
 export const metadata: Metadata = {
-  title: "Rebar Weight Calculator — Steel Bar Weight & Length | BuildCalc",
+  title: "Rebar Weight Calculator — kg by Bar Diameter | BuildCalc",
   description:
-    "Free rebar weight calculator. Enter bar diameter, length and quantity to get total weight in kg and tonnes. Unit weight formula included. Bar length in metres or feet.",
+    "Free rebar weight calculator. Enter bar diameter, length (m or ft) and number of bars to get total weight in kg and tonnes, using 0.006165 × d² kg/m.",
   keywords: [
     "rebar calculator",
     "rebar weight calculator",
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   openGraph: {
     ...siteOpenGraph,
     type: "website",
-    title: "Rebar Weight Calculator — Steel Bar Weight & Length | BuildCalc",
+    title: "Rebar Weight Calculator — kg by Bar Diameter | BuildCalc",
     description:
-      "Free rebar weight calculator. Enter bar diameter, length and quantity to get total weight in kg and tonnes. Unit weight formula included. Bar length in metres or feet.",
+      "Free rebar weight calculator. Enter bar diameter, length (m or ft) and number of bars to get total weight in kg and tonnes, using 0.006165 × d² kg/m.",
     url: "https://buildcalczone.com/rebar-calculator",
   },
 };

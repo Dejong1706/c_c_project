@@ -6,7 +6,7 @@ import RelatedGuides from "../components/RelatedGuides";
 import MortarCalc from "./MortarCalc";
 
 export const metadata: Metadata = {
-  title: "Mortar Calculator — Cement, Sand & Bags Estimator | BuildCalc",
+  title: "Mortar Calculator — Cement, Sand & Bags | BuildCalc",
   description:
     "Calculate how much mortar you need for brick, block, or stone projects. Get cement, sand, and pre-mixed bag estimates for Type M, S, N, and O mortars.",
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...siteOpenGraph,
     type: "website",
-    title: "Mortar Calculator — Cement, Sand & Bags Estimator | BuildCalc",
+    title: "Mortar Calculator — Cement, Sand & Bags | BuildCalc",
     description:
       "Calculate how much mortar you need for brick, block, or stone projects. Get cement, sand, and pre-mixed bag estimates for Type M, S, N, and O mortars.",
     url: "https://buildcalczone.com/mortar-calculator",

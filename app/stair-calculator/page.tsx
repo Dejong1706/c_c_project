@@ -8,7 +8,7 @@ import StairCalc from "./StairCalc";
 export const metadata: Metadata = {
   title: "Stair Calculator — Rise, Run & Stringer Length | BuildCalc",
   description:
-    "Calculate stair risers, treads, total run and stringer length for residential stairs, and check riser height, tread depth, width and flight rise against the IRC.",
+    "Calculate stair risers, treads, total run and stringer length, and check riser height, tread depth, width and flight rise against IRC limits.",
   keywords: [
     "stair calculator",
     "stair rise and run calculator",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Stair Calculator — Rise, Run & Stringer Length | BuildCalc",
     description:
-      "Calculate stair risers, treads, total run and stringer length for residential stairs, and check riser height, tread depth, width and flight rise against the IRC.",
+      "Calculate stair risers, treads, total run and stringer length, and check riser height, tread depth, width and flight rise against IRC limits.",
     url: "https://buildcalczone.com/stair-calculator",
   },
 };

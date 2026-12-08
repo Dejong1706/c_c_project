@@ -6,7 +6,7 @@ import CalcFaq from "../components/CalcFaq";
 import RelatedGuides from "../components/RelatedGuides";
 
 export const metadata: Metadata = {
-  title: "Concrete Bag Calculator — How Many Bags of Concrete? | BuildCalc",
+  title: "Concrete Bag Calculator — 40, 60 & 80 lb Bags | BuildCalc",
   description:
     "Free concrete bag calculator. Enter slab dimensions to get the number of 40 lb, 60 lb and 80 lb bags of concrete mix, with an adjustable extra buffer.",
   keywords: [
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...siteOpenGraph,
     type: "website",
-    title: "Concrete Bag Calculator — How Many Bags of Concrete? | BuildCalc",
+    title: "Concrete Bag Calculator — 40, 60 & 80 lb Bags | BuildCalc",
     description:
       "Free concrete bag calculator. Enter slab dimensions to get the number of 40 lb, 60 lb and 80 lb bags of concrete mix, with an adjustable extra buffer.",
     url: "https://buildcalczone.com/concrete-bags",
