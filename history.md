@@ -66,7 +66,11 @@
   - 날짜: 계산기 11개 sitemap, 가이드 5개 dateModified·sitemap 2026-12-08
   - 검증: eslint·tsc·build 0, 빌드 HTML 전 페이지 title ≤60·description ≤160(404 제외, 19번), 옛 문구 소스·빌드 0건, sitemap 42경로 200·404 정상, concrete·tiles·rise-run 1280·500·375 캡처 확인. 3단계(출처)는 수치를 새로 만들지 않아 해당 없음, 검색 노출 효과는 미확인
   - 남음: 콘크리트 계산기 화면 설명 "round piers" vs 유형 이름 "Round column"(사소, 20번 표기 통일 때)
-- [ ] 19. ★ **404 페이지 title 없음**(배포본 확인). 기본 title 추가 + Breadcrumb name이 SEO 제목 전체인 것 수정
+- [x] (2026-12-09) 19. ★ **404 페이지 title 없음**(배포본 확인). 기본 title 추가 + Breadcrumb name이 SEO 제목 전체인 것 수정
+  - 수정: `app/not-found.tsx`에 `metadata.title` "Page Not Found | BuildCalc"(Next 16.2.7, robots noindex는 Next가 자동 추가). 가이드 `BreadcrumbList` 3번째 항목 name을 `meta.title`("… | BuildCalc") → 화면 Breadcrumb(`current`)와 같은 문구로, metaMap에 `crumb` 필드 24개 추가
+  - 날짜: 화면 문구·수치 변경 없음 → dateModified·sitemap 갱신 안 함(11-04 선례)
+  - 검증: 1단계 eslint·tsc·build 0, diff 2개 파일 + history. 2단계 sitemap 42경로 200, /no-such-page·/guides/no-such-guide 404 + title "Page Not Found | BuildCalc" 1개·noindex, 404 1280·375·curing 가이드 1280 이미지 확인(404 페이지의 자동 검사 FAIL은 문서 404 응답 자체). 빌드 HTML 가이드 24개 schema name = 화면 breadcrumb 문구 24/24 일치, "| BuildCalc"가 든 ListItem 0건. 3–5단계 해당 없음(수치·공식·주장 변경 없음). 리치 결과 테스트·검색 표시 효과는 미확인
+  - 남음: 화면 Breadcrumb 문구와 H1·title이 페이지마다 다른 것(예: concrete-volume "…(and How Much You Actually Need)")은 그대로 둠
 - [ ] 20. ★ 표기 통일: metre/meter 혼용(US 대상 계산기 "cubic metres", FAQ "square meter"), 215×102 vs 102.5 mm, 18/17.6/17 L, ton/tonne, "on centre". 규칙을 content-rules에 한 줄로 추가
 - [ ] 22. CalcShell: 실제 0이 "—"로 보임(석고보드 공제 > 벽, 1단 계단)
 - [ ] 23. 접근성: 햄버거 aria-expanded·Escape, skip link, aria-current, Breadcrumb aria, lay-tile 단계 heading, 토글·★가이드 필터 aria-pressed, FAQ 질문 h3, ★/guides 카드 제목 heading

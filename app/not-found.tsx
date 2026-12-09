@@ -1,5 +1,10 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Home, Calculator } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Page Not Found | BuildCalc",
+};
 
 const calculators = [
   { href: "/concrete-calculator", label: "Concrete calculator" },
