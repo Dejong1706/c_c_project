@@ -32,12 +32,12 @@ const faqs = [
   {
     question: "How do I calculate concrete volume?",
     answer:
-      "Multiply length × width × depth to get the volume in cubic metres. For round columns, use π × radius² × height. Then add an allowance for waste and uneven subgrade (see below).",
+      "Multiply length × width × depth to get the volume in cubic meters. For round columns, use π × radius² × height. Then add an allowance for waste and uneven subgrade (see below).",
   },
   {
     question: "How many cubic yards of concrete do I need?",
     answer:
-      "Convert cubic metres to cubic yards by multiplying by 1.308. For example, 3 cubic metres equals approximately 3.92 cubic yards.",
+      "Convert cubic meters to cubic yards by multiplying by 1.308. For example, 3 cubic meters equals approximately 3.92 cubic yards.",
   },
   {
     question: "How many trucks of concrete do I need?",

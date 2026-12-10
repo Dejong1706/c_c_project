@@ -56,7 +56,7 @@ export default function ExcavationCalc() {
       {
         label: "Volume in the ground (net)",
         value: netVol > 0 ? netVol.toFixed(3) : "—",
-        unit: "cubic metres (m³)",
+        unit: "cubic meters (m³)",
         tier: 1 as const,
       },
       {

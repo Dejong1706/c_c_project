@@ -47,7 +47,7 @@ export default function ConcreteCalc() {
       {
         label: "Volume (net)",
         value: netVol > 0 ? netVol.toFixed(3) : "—",
-        unit: "cubic metres (m³)",
+        unit: "cubic meters (m³)",
         tier: 1 as const,
       },
       {
@@ -69,7 +69,7 @@ export default function ConcreteCalc() {
         tier: 3 as const,
       },
       {
-        label: "Litres",
+        label: "Liters",
         value:
           withWaste > 0 ? Math.round(withWaste * 1000).toLocaleString() : "—",
         unit: "L",

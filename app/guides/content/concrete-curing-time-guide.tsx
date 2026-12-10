@@ -57,7 +57,7 @@ const articleSchema = {
     "How long concrete takes to cure: days to 50–95% strength at 70°F and 50°F (ACI), moist curing time, freezing risk, and when to walk or drive on it.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/concrete-curing-time-guide" },
   datePublished: "2026-06-25",
-  dateModified: "2026-11-25",
+  dateModified: "2026-12-10",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -343,7 +343,7 @@ export default function ConcreteCuringTimeGuide() {
               marginBottom: "12px",
             }}
           >
-            Use the Concrete Calculator to get cubic metres, cubic yards and a
+            Use the Concrete Calculator to get cubic meters, cubic yards and a
             ready-mix truck count for your slab.
           </p>
           <Link

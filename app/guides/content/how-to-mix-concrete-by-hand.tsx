@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "How much water do I add to an 80 lb bag of concrete?",
     answer:
-      "Quikrete's data sheet for its Concrete Mix calls for about 6 pints (3 quarts, 2.8 litres) of water per 80 lb bag to start, then more as needed until the mix is stiff and moldable. The final amount should be about 6 to 9 pints (2.8 to 4.3 litres) per 80 lb bag. Other brands and products differ — always follow the instructions printed on your bag.",
+      "Quikrete's data sheet for its Concrete Mix calls for about 6 pints (3 quarts, 2.8 liters) of water per 80 lb bag to start, then more as needed until the mix is stiff and moldable. The final amount should be about 6 to 9 pints (2.8 to 4.3 litres) per 80 lb bag. Other brands and products differ — always follow the instructions printed on your bag.",
   },
   {
     question: "How much water should I add to site-mixed concrete?",
@@ -55,7 +55,7 @@ const articleSchema = {
     "Step-by-step guide to mixing concrete by hand. Covers cement vs concrete vs mortar, ACI small-job mixtures, bagged premix yields, water per bag, safety, and curing.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-mix-concrete-by-hand" },
   datePublished: "2026-06-12",
-  dateModified: "2026-11-25",
+  dateModified: "2026-12-10",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },

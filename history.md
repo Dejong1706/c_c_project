@@ -71,7 +71,14 @@
   - 날짜: 화면 문구·수치 변경 없음 → dateModified·sitemap 갱신 안 함(11-04 선례)
   - 검증: 1단계 eslint·tsc·build 0, diff 2개 파일 + history. 2단계 sitemap 42경로 200, /no-such-page·/guides/no-such-guide 404 + title "Page Not Found | BuildCalc" 1개·noindex, 404 1280·375·curing 가이드 1280 이미지 확인(404 페이지의 자동 검사 FAIL은 문서 404 응답 자체). 빌드 HTML 가이드 24개 schema name = 화면 breadcrumb 문구 24/24 일치, "| BuildCalc"가 든 ListItem 0건. 3–5단계 해당 없음(수치·공식·주장 변경 없음). 리치 결과 테스트·검색 표시 효과는 미확인
   - 남음: 화면 Breadcrumb 문구와 H1·title이 페이지마다 다른 것(예: concrete-volume "…(and How Much You Actually Need)")은 그대로 둠
-- [ ] 20. ★ 표기 통일: metre/meter 혼용(US 대상 계산기 "cubic metres", FAQ "square meter"), 215×102 vs 102.5 mm, 18/17.6/17 L, ton/tonne, "on centre". 규칙을 content-rules에 한 줄로 추가
+- [x] (2026-12-10) 20. ★ 표기 통일: metre/meter 혼용(US 대상 계산기 "cubic metres", FAQ "square meter"), 215×102 vs 102.5 mm, 18/17.6/17 L, ton/tonne, "on centre". 규칙을 content-rules에 한 줄로 추가
+  - 규칙(content-rules 3절에 추가): 철자는 페이지 단위로 하나. 벽돌·모르타르·페인트·철근 계산기와 벽돌·모르타르·페인트 가이드 = metre/litre/centre, 나머지 = meter/liter/center. 예외: URL, 다른 페이지 제목을 그대로 쓴 링크 문구·카드 설명, `keywords`. 1000 kg = "tonne"(t), 2000 lb = "US ton", 맨 "ton" 안 씀. ("litre"만 쓰는 사이트(79곳)라 사이트 전체 한 철자는 고칠 곳이 많고, bricks-per-square-metre·cubic-meters 주소·제목이 이미 각 철자로 검색되고 있어 페이지 단위를 택함)
+  - US 쪽: 콘크리트 계산기 "cubic metres"·"Litres" 라벨, 굴착 계산기, 타일 계산기 "square metres", curing 가이드, 철근 가이드 "millimetres"·"foot or metre", 손비빔 "2.8 litres", 펜스 계산기·FAQ·가이드 "on centre", 지붕 계산기 notice "centre of the ridge"·지붕 가이드 "centred", 단위 변환기 'litre' → 'L'(다른 항목처럼 기호)
+  - UK 쪽: 벽돌 계산기 FAQ "square meter(s)" 4곳, 철근 계산기 FAQ "per meter", 페인트 coverage 가이드 "square meters" 5곳 → metre. 철근 계산기 Tonnes 결과 단위 "ton" → "t", 변환기 카드 "kg ↔ lbs ↔ ton" → "kg ↔ lb ↔ tonne"
+  - 수치: 모르타르 계산기 FAQ "215×65mm … about 18 litres" → "215×102.5×65mm … about 17.6 litres"(가이드 2개와 같게). `MortarCalc.tsx`의 "17 L"은 80 lb 포대 수율에 관한 코드 주석이라 그대로. 102 mm는 US nominal 4 in(101.6)에만 쓰여 맞음 → 변경 없음
+  - 날짜: 계산기 9개 sitemap, 가이드 6개 dateModified·sitemap 2026-12-10
+  - 검증: 1단계 eslint·tsc·build 0, diff 21개 파일(app 19 + content-rules + history). 2단계 sitemap 42경로 200·없는 경로 404, 바뀐 15개 페이지 1280·500·375 자동 검사 통과, 단위 변환기·철근 375·콘크리트 1280·모르타르 375 이미지 확인(나머지는 자동 검사만). 6단계에서 벽돌 계산기 FAQ 49행 "square meter" 누락을 발견 → 고친 뒤 1단계부터 재실행(eslint·tsc·build 0, 42경로 200, 벽돌·모르타르 재검사). ※ 재검사 중 이전 `next start`가 포트를 잡고 있던 것을 발견해 종료 후 재기동하고 다시 확인. 3단계 원문 대조는 해당 없음(새 수치 없음, 17.6 L은 가이드에 이미 있던 값). 4단계 변환기 Volume 표 L = 0.001 m³·61.024 in³·0.26417 gal(US), Weight 표 tonne/ton(US) 화면 확인, 다른 계산기는 라벨만 바뀌어 로직 변경 없음. 5단계 node: 59.26장/m², 줄눈 17.61 L/m², 0.297 L/장. 6단계 옛 표기 소스·빌드 HTML 0건(남은 "per square meter"·"per meter"는 keywords)
+  - 남음: 카드 설명 "Coverage per litre"(석고보드·바닥재 → 페인트 계산기), "Litres & tins"(타일 → 페인트)는 규칙 예외라 그대로. "colour/grey" 등 다른 영·미 철자는 이번 범위 밖, 확인 안 함
 - [ ] 22. CalcShell: 실제 0이 "—"로 보임(석고보드 공제 > 벽, 1단 계단)
 - [ ] 23. 접근성: 햄버거 aria-expanded·Escape, skip link, aria-current, Breadcrumb aria, lay-tile 단계 heading, 토글·★가이드 필터 aria-pressed, FAQ 질문 h3, ★/guides 카드 제목 heading
 - [ ] 24. 코드: 레지스트리 통합, `docs/` 2개, README(계산기 13 → 15, 가이드 20 → 25, "광고 없이", 모르타르 "물 배합")

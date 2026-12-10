@@ -21,9 +21,9 @@ const categories: Category[] = [
   },
   {
     label: 'Volume',
-    units: ['cm³','m³','litre','ml','in³','ft³','yd³','gallon(US)'],
+    units: ['cm³','m³','L','ml','in³','ft³','yd³','gallon(US)'],
     // Exact definitions (1 US gal = 231 in³)
-    toBase: { 'cm³':1e-6,'m³':1,'litre':0.001,'ml':1e-6,'in³':1.6387064e-5,'ft³':0.028316846592,'yd³':0.764554857984,'gallon(US)':0.003785411784 },
+    toBase: { 'cm³':1e-6,'m³':1,'L':0.001,'ml':1e-6,'in³':1.6387064e-5,'ft³':0.028316846592,'yd³':0.764554857984,'gallon(US)':0.003785411784 },
   },
   {
     label: 'Weight',

@@ -10,7 +10,7 @@ const faqs = [
   {
     question: "What is the difference between #4 and 12mm rebar?",
     answer:
-      "#4 is a US bar number: under ASTM A615 it has a nominal diameter of 0.500 in (12.7 mm), an area of 0.20 in² and a nominal weight of 0.668 lb/ft (0.994 kg/m). Its soft-metric designation is #13, the same bar. A 12 mm bar is a different, smaller bar specified by its diameter in millimetres: it has about 11% less cross-sectional area than a #4. Do not substitute one for the other in a design without the engineer's approval.",
+      "#4 is a US bar number: under ASTM A615 it has a nominal diameter of 0.500 in (12.7 mm), an area of 0.20 in² and a nominal weight of 0.668 lb/ft (0.994 kg/m). Its soft-metric designation is #13, the same bar. A 12 mm bar is a different, smaller bar specified by its diameter in millimeters: it has about 11% less cross-sectional area than a #4. Do not substitute one for the other in a design without the engineer's approval.",
   },
   {
     question: "How far apart should rebar be spaced?",
@@ -28,7 +28,7 @@ const faqs = [
       "The 2024 IRC prescribes footing reinforcement only in Seismic Design Categories D0, D1 and D2 (Section R403.1.3). There, a slab cast monolithically with a turned-down footing needs at least one No. 4 bar at the top and bottom of the footing, or one No. 5 or two No. 4 bars in the middle third of its depth, and concrete stem walls need No. 4 vertical bars at not more than 4 feet on center plus a No. 4 horizontal bar within 12 inches of the top. Bars must be ASTM A615, A706 or A996, Grade 40 or higher, with 3 inches of cover where concrete is cast against earth.",
   },
   {
-    question: "How much does rebar weigh per foot or metre?",
+    question: "How much does rebar weigh per foot or meter?",
     answer:
       "Nominal weight in kg/m is 0.006165 × d², with d the nominal diameter in mm — roughly d² ÷ 162. ASTM A615 nominal weights are 0.376 lb/ft (0.560 kg/m) for #3, 0.668 lb/ft (0.994 kg/m) for #4, 1.043 lb/ft (1.552 kg/m) for #5 and 1.502 lb/ft (2.235 kg/m) for #6.",
   },
@@ -55,7 +55,7 @@ const articleSchema = {
     "US rebar sizes (#3–#11) with diameters and weights, what the 2024 IRC requires for slabs and footings, ACI 318 spacing limits, and when you need an engineer.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/what-size-rebar-do-i-need" },
   datePublished: "2026-06-12",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-10",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -129,7 +129,7 @@ export default function WhatSizeRebarDoINeedGuide() {
           longer matches: a #9 bar is 1.128 in, not 9/8 = 1.125 in, because
           these sizes are defined by area (#9 has 1.00 in²). A615 also lists
           each bar with a soft-metric number, which is the same bar named by
-          its diameter rounded to millimetres (#4 = #13). The current edition,
+          its diameter rounded to millimeters (#4 = #13). The current edition,
           A615/A615M-26, covers bars up to No. 20 [64].
         </p>
         <GuideTable>
@@ -160,7 +160,7 @@ export default function WhatSizeRebarDoINeedGuide() {
         </GuideTable>
         <NoteBox>
           A soft-metric #13 bar and a #4 bar are identical. A European or UK
-          12 mm bar is not: it is specified by its diameter in millimetres and
+          12 mm bar is not: it is specified by its diameter in millimeters and
           has about 11% less area than a #4 (113 mm² vs 127 mm²). Do not
           substitute one system&apos;s bar for the other in a design without
           the engineer&apos;s approval.

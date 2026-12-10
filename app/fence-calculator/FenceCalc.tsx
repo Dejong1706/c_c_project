@@ -124,7 +124,7 @@ export default function FenceCalc() {
       {
         label: "Adjusted post spacing",
         value: valid ? adjustedSpacing.toFixed(2) : "—",
-        unit: G > 0 ? "ft on centre (average)" : "ft on centre",
+        unit: G > 0 ? "ft on center (average)" : "ft on center",
         tier: 1 as const,
       },
       {

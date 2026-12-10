@@ -5,21 +5,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const pages: { route: string; date: string; priority: number }[] = [
     { route: "", date: "2026-11-24", priority: 1 },
-    { route: "/concrete-calculator", date: "2026-12-08", priority: 0.9 },
+    { route: "/concrete-calculator", date: "2026-12-10", priority: 0.9 },
     { route: "/concrete-bags", date: "2026-12-08", priority: 0.9 },
-    { route: "/tile-calculator", date: "2026-11-24", priority: 0.9 },
-    { route: "/brick-calculator", date: "2026-11-24", priority: 0.9 },
+    { route: "/tile-calculator", date: "2026-12-10", priority: 0.9 },
+    { route: "/brick-calculator", date: "2026-12-10", priority: 0.9 },
     { route: "/paint-calculator", date: "2026-12-08", priority: 0.9 },
-    { route: "/rebar-calculator", date: "2026-12-08", priority: 0.9 },
-    { route: "/excavation-calculator", date: "2026-12-08", priority: 0.9 },
-    { route: "/mortar-calculator", date: "2026-12-08", priority: 0.9 },
+    { route: "/rebar-calculator", date: "2026-12-10", priority: 0.9 },
+    { route: "/excavation-calculator", date: "2026-12-10", priority: 0.9 },
+    { route: "/mortar-calculator", date: "2026-12-10", priority: 0.9 },
     { route: "/flooring-calculator", date: "2026-11-24", priority: 0.9 },
-    { route: "/fence-calculator", date: "2026-12-08", priority: 0.9 },
+    { route: "/fence-calculator", date: "2026-12-10", priority: 0.9 },
     { route: "/mulch-calculator", date: "2026-12-02", priority: 0.9 },
     { route: "/stair-calculator", date: "2026-12-08", priority: 0.9 },
     { route: "/drywall-calculator", date: "2026-12-08", priority: 0.9 },
-    { route: "/roof-pitch-calculator", date: "2026-12-08", priority: 0.9 },
-    { route: "/unit-converter", date: "2026-12-08", priority: 0.8 },
+    { route: "/roof-pitch-calculator", date: "2026-12-10", priority: 0.9 },
+    { route: "/unit-converter", date: "2026-12-10", priority: 0.8 },
     { route: "/guides", date: "2026-12-02", priority: 0.8 },
     {
       route: "/guides/how-to-calculate-concrete-volume",
@@ -48,17 +48,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       route: "/guides/how-to-mix-concrete-by-hand",
-      date: "2026-11-25",
+      date: "2026-12-10",
       priority: 0.7,
     },
     {
       route: "/guides/what-size-rebar-do-i-need",
-      date: "2026-11-05",
+      date: "2026-12-10",
       priority: 0.7,
     },
     {
       route: "/guides/how-to-calculate-paint-coverage",
-      date: "2026-12-08",
+      date: "2026-12-10",
       priority: 0.7,
     },
     {
@@ -93,12 +93,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       route: "/guides/how-to-calculate-fence-post-spacing",
-      date: "2026-11-24",
+      date: "2026-12-10",
       priority: 0.7,
     },
     {
       route: "/guides/concrete-curing-time-guide",
-      date: "2026-11-25",
+      date: "2026-12-10",
       priority: 0.7,
     },
     {
@@ -133,7 +133,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       route: "/guides/how-to-calculate-roof-pitch",
-      date: "2026-11-24",
+      date: "2026-12-10",
       priority: 0.7,
     },
     {

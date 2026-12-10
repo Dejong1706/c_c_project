@@ -4,12 +4,12 @@ const faqs = [
   {
     question: "How much paint do I need for a room?",
     answer:
-      "Calculate the total wall area (perimeter × ceiling height), subtract large openings like doors and windows, then divide by the coverage rate on the tin (10–12 square meters per litre is a common planning range indoors). Multiply by the number of coats and add 10% for waste.",
+      "Calculate the total wall area (perimeter × ceiling height), subtract large openings like doors and windows, then divide by the coverage rate on the tin (10–12 square metres per litre is a common planning range indoors). Multiply by the number of coats and add 10% for waste.",
   },
   {
-    question: "How many square meters does 1 litre of paint cover?",
+    question: "How many square metres does 1 litre of paint cover?",
     answer:
-      "It varies by product and surface, so use the tin. 10–12 square meters per litre per coat is a common planning range indoors; published figures run from 9.8–11.0 m²/L (Benjamin Moore Regal Select flat) to up to 17 m²/L (Dulux Trade Vinyl Matt).",
+      "It varies by product and surface, so use the tin. 10–12 square metres per litre per coat is a common planning range indoors; published figures run from 9.8–11.0 m²/L (Benjamin Moore Regal Select flat) to up to 17 m²/L (Dulux Trade Vinyl Matt).",
   },
   {
     question: "How many coats of paint do I need?",
@@ -19,7 +19,7 @@ const faqs = [
   {
     question: "How do I calculate wall area for painting?",
     answer:
-      "Multiply the room perimeter (the total of all wall lengths) by the ceiling height. For a 5m × 4m room with 2.5m ceilings, that's 2 × (5+4) × 2.5 = 45 square meters before subtracting doors and windows.",
+      "Multiply the room perimeter (the total of all wall lengths) by the ceiling height. For a 5m × 4m room with 2.5m ceilings, that's 2 × (5+4) × 2.5 = 45 square metres before subtracting doors and windows.",
   },
 ];
 
@@ -44,7 +44,7 @@ const articleSchema = {
     "Learn how to calculate how much paint you need for a room. Includes coverage rates, coat counts, wall area formulas and tips for buying the right amount.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-calculate-paint-coverage" },
   datePublished: "2026-06-15",
-  dateModified: "2026-12-08",
+  dateModified: "2026-12-10",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -134,7 +134,7 @@ export default function PaintCoverageGuide() {
           Step 3 — Find your paint&apos;s coverage rate
         </h2>
         <p style={paragraph}>
-          Coverage rate tells you how many square meters one litre of paint will
+          Coverage rate tells you how many square metres one litre of paint will
           cover per coat. Use the figure printed on the tin. Published figures differ a lot between
           products, as these examples show:
         </p>

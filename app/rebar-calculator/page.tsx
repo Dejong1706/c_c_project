@@ -38,9 +38,9 @@ const faqs = [
       "A lap splice is the overlap where two bars are joined. Lap length is set by the design — for IRC footings and concrete walls it comes from Table R608.5.4(1) — so there is no fixed percentage. Work out the allowance as total lap length ÷ total bar run; for example, one 0.6 m lap for every 6 m of run adds 10%. The IRC also asks for bars in the longest lengths practical to keep splices to a minimum.",
   },
   {
-    question: "How much does a 12mm rebar weigh per meter?",
+    question: "How much does a 12mm rebar weigh per metre?",
     answer:
-      "A 12mm rebar weighs approximately 0.888 kg per meter, calculated as 0.006165 × 12² = 0.8878 kg/m.",
+      "A 12mm rebar weighs approximately 0.888 kg per metre, calculated as 0.006165 × 12² = 0.8878 kg/m.",
   },
   {
     question: "How do I convert rebar weight to tonnes?",

@@ -57,7 +57,7 @@ const articleSchema = {
     "Measure and calculate roof pitch from rise and run, convert to degrees, find rafter length and pitch factor, and see OSHA low-slope vs steep roof limits.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-calculate-roof-pitch" },
   datePublished: "2026-07-21",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-10",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -174,7 +174,7 @@ export default function HowToCalculateRoofPitch() {
         </p>
         <ol style={{ paddingLeft: "20px", margin: "0 0 16px" }}>
           {[
-            "Touch one end of a level to the underside of a rafter, with the other end pointing toward the ridge, and hold it horizontal (bubble centred).",
+            "Touch one end of a level to the underside of a rafter, with the other end pointing toward the ridge, and hold it horizontal (bubble centered).",
               "Mark the level 12 inches from the end that touches the rafter.",
               "Measure straight up from that mark to the underside of the same rafter.",
               "That vertical measurement in inches is your pitch (e.g. 6 inches = 6:12).",
@@ -194,7 +194,7 @@ export default function HowToCalculateRoofPitch() {
         <ol style={{ paddingLeft: "20px", margin: "0 0 16px" }}>
           {[
             "Rest one end of a level on the roof, with the other end pointing down the slope toward the eave.",
-              "Raise the free end until the bubble is centred. Only the uphill end now touches the roof.",
+              "Raise the free end until the bubble is centered. Only the uphill end now touches the roof.",
               "Mark the level 12 inches from the end that touches the roof.",
               "Measure straight down from that mark to the roof surface. That is your rise in inches.",
           ].map((step, i) => (

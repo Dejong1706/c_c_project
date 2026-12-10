@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "How do I calculate excavation volume?",
     answer:
-      "Multiply length × width × depth to get the volume in cubic metres. For a trench with sloped sides and vertical ends, use the average of the top and bottom width. For a pit with four sloped sides, use depth ÷ 6 × (top area + 4 × mid-depth area + bottom area): a pit 4 × 4 m at the top, 2 × 2 m at the bottom and 2 m deep is 2 ÷ 6 × (16 + 36 + 4) = 18.67 m³.",
+      "Multiply length × width × depth to get the volume in cubic meters. For a trench with sloped sides and vertical ends, use the average of the top and bottom width. For a pit with four sloped sides, use depth ÷ 6 × (top area + 4 × mid-depth area + bottom area): a pit 4 × 4 m at the top, 2 × 2 m at the bottom and 2 m deep is 2 ÷ 6 × (16 + 36 + 4) = 18.67 m³.",
   },
   {
     question: "How many trucks do I need to remove excavated soil?",

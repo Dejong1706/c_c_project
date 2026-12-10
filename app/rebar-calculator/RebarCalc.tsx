@@ -37,7 +37,7 @@ export default function RebarCalc() {
       {
         label: "Tonnes",
         value: kg > 0 ? (kg / 1000).toFixed(4) : "—",
-        unit: "ton",
+        unit: "t",
         tier: 2 as const,
       },
       {
@@ -109,7 +109,7 @@ export default function RebarCalc() {
         {
           href: "/unit-converter",
           label: "Unit converter",
-          desc: "kg ↔ lbs ↔ ton",
+          desc: "kg ↔ lb ↔ tonne",
         },
       ]}
     />

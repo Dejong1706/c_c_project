@@ -28,14 +28,14 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question: "How many bricks do I need per square meter?",
+    question: "How many bricks do I need per square metre?",
     answer:
-      "A single-leaf wall of UK standard bricks (215 × 102.5 × 65 mm) with 10 mm joints takes about 60 bricks per square meter. One wythe of US modular brick takes 6.75 per square foot, which is about 73 per square meter.",
+      "A single-leaf wall of UK standard bricks (215 × 102.5 × 65 mm) with 10 mm joints takes about 60 bricks per square metre. One wythe of US modular brick takes 6.75 per square foot, which is about 73 per square metre.",
   },
   {
     question: "How do I calculate bricks for a wall?",
     answer:
-      "Multiply the wall length by height to get the area in square meters, then multiply by 60 for a single leaf wall or 120 for a double leaf wall of UK standard bricks. For US modular brick, multiply the area in square feet by 6.75. Subtract openings first, then add an allowance for breakage and waste: 10% is the default here, and the Brick Industry Association gives at least 5% as a general rule.",
+      "Multiply the wall length by height to get the area in square metres, then multiply by 60 for a single leaf wall or 120 for a double leaf wall of UK standard bricks. For US modular brick, multiply the area in square feet by 6.75. Subtract openings first, then add an allowance for breakage and waste: 10% is the default here, and the Brick Industry Association gives at least 5% as a general rule.",
   },
   {
     question: "How many bricks are on a pallet?",
@@ -46,7 +46,7 @@ const faqs = [
     question:
       "What is the difference between single leaf and double leaf walls?",
     answer:
-      "A single leaf (half-brick) wall is one brick wide — 102.5 mm with UK standard bricks. A double leaf (one-brick) wall is one brick length thick — 215 mm — with the two leaves bonded by header bricks, so it needs exactly twice the bricks per square meter. A cavity wall is different: two separate leaves with a gap, and the inner leaf is often blockwork.",
+      "A single leaf (half-brick) wall is one brick wide — 102.5 mm with UK standard bricks. A double leaf (one-brick) wall is one brick length thick — 215 mm — with the two leaves bonded by header bricks, so it needs exactly twice the bricks per square metre. A cavity wall is different: two separate leaves with a gap, and the inner leaf is often blockwork.",
   },
 ];
 

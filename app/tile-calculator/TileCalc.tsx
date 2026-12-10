@@ -111,7 +111,7 @@ export default function TileCalc() {
       {
         label: app.areaLabel,
         value: area > 0 ? area.toFixed(2) : "—",
-        unit: "square metres (m²)",
+        unit: "square meters (m²)",
         tier: 1 as const,
       },
       {

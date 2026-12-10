@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "How far apart should fence posts be?",
     answer:
-      "Common spacing is up to 8 ft on centre for wood and 10 ft for chain link; for vinyl, match the panel width. Going down to 6 ft for fences over 6 ft tall or in windy places is a rule of thumb. These are common practice, not a standard, so check the fence manufacturer's instructions.",
+      "Common spacing is up to 8 ft on center for wood and 10 ft for chain link; for vinyl, match the panel width. Going down to 6 ft for fences over 6 ft tall or in windy places is a rule of thumb. These are common practice, not a standard, so check the fence manufacturer's instructions.",
   },
   {
     question: "How deep should fence posts be buried?",
