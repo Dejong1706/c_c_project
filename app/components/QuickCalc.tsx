@@ -215,8 +215,8 @@ export default function QuickCalc() {
             />
             <Result
               label={needsLanding ? "Run without landing" : "Shortest total run"}
-              value={treads > 0 ? String(treads * MIN_TREAD_IN) : "—"}
-              unit={treads > 0 ? `in, with ${treads} ${treads === 1 ? "tread" : "treads"} at the ${MIN_TREAD_IN} in minimum` : "in"}
+              value={risers > 0 ? String(treads * MIN_TREAD_IN) : "—"}
+              unit={risers > 0 ? `in, with ${treads} ${treads === 1 ? "tread" : "treads"} at the ${MIN_TREAD_IN} in minimum` : "in"}
             />
           </div>
           {needsLanding && (

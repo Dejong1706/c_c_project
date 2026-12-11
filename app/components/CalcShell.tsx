@@ -53,11 +53,10 @@ export default function CalcShell({
   const tertiary = results.some((r) => r.tier)
     ? results.filter((r) => r.tier === 3)
     : results.slice(3);
-  const primaryEmpty =
-    primary.value === 0 ||
-    primary.value === "0" ||
-    primary.value === "" ||
-    primary.value === "—";
+  // Calculators pass "—" (or "") when the inputs are missing or invalid. A
+  // real 0 is a result (e.g. 0 treads for a single step) and is shown as 0.
+  const isEmpty = (v: string | number) => v === "" || v === "—";
+  const primaryEmpty = isEmpty(primary.value);
 
   return (
     <div>
@@ -258,9 +257,7 @@ export default function CalcShell({
                       lineHeight: 1,
                     }}
                   >
-                    {r.value === 0 || r.value === "0" || r.value === ""
-                      ? "—"
-                      : r.value}
+                    {isEmpty(r.value) ? "—" : r.value}
                   </p>
                   <p
                     style={{
@@ -311,9 +308,7 @@ export default function CalcShell({
                       color: "var(--text-2)",
                     }}
                   >
-                    {r.value === 0 || r.value === "0" || r.value === ""
-                      ? "—"
-                      : r.value}
+                    {isEmpty(r.value) ? "—" : r.value}
                   </p>
                   <p style={{ fontSize: "10px", color: "var(--text-3)" }}>
                     {r.unit}

@@ -79,7 +79,11 @@
   - 날짜: 계산기 9개 sitemap, 가이드 6개 dateModified·sitemap 2026-12-10
   - 검증: 1단계 eslint·tsc·build 0, diff 21개 파일(app 19 + content-rules + history). 2단계 sitemap 42경로 200·없는 경로 404, 바뀐 15개 페이지 1280·500·375 자동 검사 통과, 단위 변환기·철근 375·콘크리트 1280·모르타르 375 이미지 확인(나머지는 자동 검사만). 6단계에서 벽돌 계산기 FAQ 49행 "square meter" 누락을 발견 → 고친 뒤 1단계부터 재실행(eslint·tsc·build 0, 42경로 200, 벽돌·모르타르 재검사). ※ 재검사 중 이전 `next start`가 포트를 잡고 있던 것을 발견해 종료 후 재기동하고 다시 확인. 3단계 원문 대조는 해당 없음(새 수치 없음, 17.6 L은 가이드에 이미 있던 값). 4단계 변환기 Volume 표 L = 0.001 m³·61.024 in³·0.26417 gal(US), Weight 표 tonne/ton(US) 화면 확인, 다른 계산기는 라벨만 바뀌어 로직 변경 없음. 5단계 node: 59.26장/m², 줄눈 17.61 L/m², 0.297 L/장. 6단계 옛 표기 소스·빌드 HTML 0건(남은 "per square meter"·"per meter"는 keywords)
   - 남음: 카드 설명 "Coverage per litre"(석고보드·바닥재 → 페인트 계산기), "Litres & tins"(타일 → 페인트)는 규칙 예외라 그대로. "colour/grey" 등 다른 영·미 철자는 이번 범위 밖, 확인 안 함
-- [ ] 22. CalcShell: 실제 0이 "—"로 보임(석고보드 공제 > 벽, 1단 계단)
+- [x] (2026-12-11) 22. CalcShell: 실제 0이 "—"로 보임(석고보드 공제 > 벽, 1단 계단)
+  - 수정: `CalcShell.tsx`에서 주 결과·2·3단 결과 모두 `0`·`"0"`을 빈 값으로 보던 것을 삭제 → `""`·`"—"`만 빈 값("Enter your measurements"/"—"). 계산기 15개의 `value:`를 모두 확인 — 잘못된 입력은 각 계산기가 이미 "—"를 넘기고, 0을 빈 값으로 기대하는 곳 없음. 홈 `QuickCalc` 계단의 같은 문제(층고 ≤ 7¾″ → "Shortest total run" "—")도 `risers > 0` 기준으로 → "0 in, with 0 treads". `scripts/verify-ui.mjs`에 step `shot`(단계 뒤 1280 캡처) 추가 — 지금까지 --steps 캡처는 입력 전 화면이었음
+  - 날짜: 화면 문구·수치 변경 없음 → dateModified·sitemap 갱신 안 함(12-09 선례)
+  - 검증: 1단계 eslint·tsc·build 0, diff 3개 파일 + history. 2단계 sitemap 42경로 200·없는 경로 404, 계산기 15개+홈 1280·500·375 자동 검사 통과(벽돌 500 이미지 확인 — 기본 화면 변화 없음), 0 결과 3개 화면(석고보드·계단·홈) 이미지 확인. 3단계 해당 없음(수치·공식·주장 변경 없음). 4단계 화면 입력: 석고보드 12×10×8 ft 문1 창1 → 15장·436.0·316.0·120.0·5 gal·449·175 ft, 4×4×8 ft 벽만·문 10 → 0장·0.0·0.0·천장 "—"·0·0·0, 빈 값 → "Enter your measurements"/"—". 계단 108 in → 16·6.750·15·165.0 in·193.6 in·31.5°, 7 in → 1·7.000·0 treads, 0·−5 → "Enter…"/"—". 홈 계단 7 → 1·0 in·0 treads, 108 → 14·7.71·130, 빈 값 "—" — node 독립 계산 일치. 6단계 `=== 0 ||`·`=== "0"` 소스 0건
+  - 남음: 계단 1단(7 in)에서 Stringer length "0.0 in — buy next standard length up"·Stair angle 32.5°가 그대로 보임(이번 변경 전부터 문자열이라 표시됐음). 1단 계단 안내 문구는 별도 판단
 - [ ] 23. 접근성: 햄버거 aria-expanded·Escape, skip link, aria-current, Breadcrumb aria, lay-tile 단계 heading, 토글·★가이드 필터 aria-pressed, FAQ 질문 h3, ★/guides 카드 제목 heading
 - [ ] 24. 코드: 레지스트리 통합, `docs/` 2개, README(계산기 13 → 15, 가이드 20 → 25, "광고 없이", 모르타르 "물 배합")
 
@@ -466,7 +470,7 @@
 - [ ] **모르타르 계산기**: 미국 94 lb 시멘트 포대 옵션 (현재 25 kg만)
 - [ ] **펜스 체인링크**: "2 rails/section" → 보통 상단 레일 1개 + 하단 텐션 와이어 (확신 중간)
 - [x] **단위 변환기** 빠른 참조표: 열 머리글 없음. 앞 6개 단위만 표시해서 yd³, gallon, acre, 평이 빠짐. (2026-10-30 완료)
-- [ ] **CalcShell**: 실제 결과 0이 "—"로 표시된다.
+- [x] (2026-12-11) **CalcShell**: 실제 결과 0이 "—"로 표시된다.
   - 예: 석고보드에서 공제 > 벽 면적이면 "Enter your measurements" 표시
   - 계단 1단이면 디딤판 0개도 "—"
 

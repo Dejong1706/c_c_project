@@ -11,6 +11,7 @@
 //   click  = exact text of a button     set = { input id: value }
 //   select = { aria-label of a <select>: option value }
 //   read   = CSS selector whose text is printed after the step
+//   shot   = file name: full-page 1280 screenshot after the step (to see the result state)
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -167,6 +168,7 @@ try {
       const text = await evaluate(`document.querySelector(${JSON.stringify(step.read ?? "main")}).innerText.replace(/\\n+/g, " | ")`);
       console.log(JSON.stringify(step), "=>", text);
       await check(`step ${JSON.stringify(step)}`);
+      if (step.shot) await shot(step.shot, 1280);
     }
   }
   await send("Browser.close");
