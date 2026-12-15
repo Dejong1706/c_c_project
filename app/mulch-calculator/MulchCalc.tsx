@@ -124,10 +124,12 @@ export default function MulchCalc() {
         >
           Bed shape
         </p>
-        <div style={{ display: "flex", gap: "6px" }}>
+        <div role="group" aria-label="Bed shape" style={{ display: "flex", gap: "6px" }}>
           {(["rectangle", "circle"] as BedShape[]).map((s) => (
             <button
               key={s}
+              type="button"
+              aria-pressed={shape === s}
               onClick={() => setShape(s)}
               style={{
                 flex: 1,

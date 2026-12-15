@@ -82,6 +82,8 @@ export default function CalcShell({
       {/* Type tabs */}
       {types && types.length > 1 && (
         <div
+          role="group"
+          aria-label="Calculation type"
           style={{
             display: "flex",
             gap: "6px",
@@ -92,6 +94,8 @@ export default function CalcShell({
           {types.map((t, i) => (
             <button
               key={t}
+              type="button"
+              aria-pressed={activeType === i}
               onClick={() => { setActiveType(i); onTypeChange?.(i); }}
               style={{
                 padding: "6px 14px",

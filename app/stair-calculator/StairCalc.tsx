@@ -207,10 +207,12 @@ export default function StairCalc() {
         >
           Stringer mount type
         </p>
-        <div style={{ display: "flex", gap: "6px" }}>
+        <div role="group" aria-label="Stringer mount type" style={{ display: "flex", gap: "6px" }}>
           {MOUNT_ORDER.map((k, i) => (
             <button
               key={k}
+              type="button"
+              aria-pressed={mountIdx === i}
               onClick={() => setMountIdx(i)}
               style={{
                 flex: 1,

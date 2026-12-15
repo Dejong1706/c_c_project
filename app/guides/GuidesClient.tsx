@@ -63,6 +63,8 @@ export default function GuidesClient({ guides }: { guides: Guide[] }) {
 
       {/* 탭 필터 */}
       <div
+        role="group"
+        aria-label="Filter guides by category"
         style={{
           display: "flex",
           gap: "6px",
@@ -75,6 +77,8 @@ export default function GuidesClient({ guides }: { guides: Guide[] }) {
           return (
             <button
               key={cat}
+              type="button"
+              aria-pressed={isActive}
               onClick={() => setActive(cat)}
               style={{
                 padding: "5px 14px",
@@ -146,7 +150,7 @@ export default function GuidesClient({ guides }: { guides: Guide[] }) {
               >
                 {g.category}
               </span>
-              <p
+              <h2
                 style={{
                   fontSize: "14px",
                   fontWeight: 600,
@@ -155,7 +159,7 @@ export default function GuidesClient({ guides }: { guides: Guide[] }) {
                 }}
               >
                 {g.title}
-              </p>
+              </h2>
               <p
                 style={{
                   fontSize: "12px",

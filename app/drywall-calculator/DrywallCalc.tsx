@@ -186,10 +186,12 @@ export default function DrywallCalc() {
         >
           Include ceiling?
         </p>
-        <div style={{ display: "flex", gap: "6px" }}>
+        <div role="group" aria-label="Include ceiling?" style={{ display: "flex", gap: "6px" }}>
           {[true, false].map((val) => (
             <button
               key={String(val)}
+              type="button"
+              aria-pressed={includeCeiling === val}
               onClick={() => setIncludeCeiling(val)}
               style={{
                 flex: 1,

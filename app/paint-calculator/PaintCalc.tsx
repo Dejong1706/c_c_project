@@ -125,10 +125,12 @@ export default function PaintCalc() {
         >
           Number of coats
         </p>
-        <div style={{ display: "flex", gap: "6px" }}>
+        <div role="group" aria-label="Number of coats" style={{ display: "flex", gap: "6px" }}>
           {[1, 2, 3].map((n) => (
             <button
               key={n}
+              type="button"
+              aria-pressed={coats === n}
               onClick={() => setCoats(n)}
               style={{
                 flex: 1,

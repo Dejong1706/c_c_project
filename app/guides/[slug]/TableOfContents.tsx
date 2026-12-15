@@ -91,6 +91,7 @@ export default function TableOfContents({
             <li key={item.id}>
               <a
                 href={`#${item.id}`}
+                aria-current={active ? "location" : undefined}
                 onClick={(e) => handleClick(e, item.id)}
                 style={{
                   display: "block",

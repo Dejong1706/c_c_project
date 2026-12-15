@@ -84,7 +84,14 @@
   - 날짜: 화면 문구·수치 변경 없음 → dateModified·sitemap 갱신 안 함(12-09 선례)
   - 검증: 1단계 eslint·tsc·build 0, diff 3개 파일 + history. 2단계 sitemap 42경로 200·없는 경로 404, 계산기 15개+홈 1280·500·375 자동 검사 통과(벽돌 500 이미지 확인 — 기본 화면 변화 없음), 0 결과 3개 화면(석고보드·계단·홈) 이미지 확인. 3단계 해당 없음(수치·공식·주장 변경 없음). 4단계 화면 입력: 석고보드 12×10×8 ft 문1 창1 → 15장·436.0·316.0·120.0·5 gal·449·175 ft, 4×4×8 ft 벽만·문 10 → 0장·0.0·0.0·천장 "—"·0·0·0, 빈 값 → "Enter your measurements"/"—". 계단 108 in → 16·6.750·15·165.0 in·193.6 in·31.5°, 7 in → 1·7.000·0 treads, 0·−5 → "Enter…"/"—". 홈 계단 7 → 1·0 in·0 treads, 108 → 14·7.71·130, 빈 값 "—" — node 독립 계산 일치. 6단계 `=== 0 ||`·`=== "0"` 소스 0건
   - 남음: 계단 1단(7 in)에서 Stringer length "0.0 in — buy next standard length up"·Stair angle 32.5°가 그대로 보임(이번 변경 전부터 문자열이라 표시됐음). 1단 계단 안내 문구는 별도 판단
-- [ ] 23. 접근성: 햄버거 aria-expanded·Escape, skip link, aria-current, Breadcrumb aria, lay-tile 단계 heading, 토글·★가이드 필터 aria-pressed, FAQ 질문 h3, ★/guides 카드 제목 heading
+- [x] (2026-12-15) 23. 접근성: 햄버거 aria-expanded·Escape, skip link, aria-current, Breadcrumb aria, lay-tile 단계 heading, 토글·★가이드 필터 aria-pressed, FAQ 질문 h3, ★/guides 카드 제목 heading
+  - 수정: `Layout.tsx` 햄버거 `type="button"`·`aria-expanded`·`aria-controls="mobile-menu"`·라벨 Open/Close menu 전환, 열린 동안 Escape → 닫고 햄버거로 포커스 복귀. "Skip to main content" 링크(포커스 때만 보임) → `<main id="main-content" tabIndex={-1}>`. 사이드바·드로어 `<nav aria-label="Calculators and guides">`, 헤더 링크 `<nav aria-label="Main">`, 현재 페이지 링크(로고·Guides·Converter·사이드바 항목) `aria-current="page"`, 장식 아이콘 `aria-hidden`
+  - 가이드: `Breadcrumb`(shared.tsx) → `<nav aria-label="Breadcrumb"><ol>`, 구분자 `/` `aria-hidden`, 현재 항목 `aria-current="page"`. 목차 활성 링크 `aria-current="location"`. FAQ 질문 `<p>` → `<h3>` 24개 가이드(목차는 h2만 모으므로 영향 없음). lay-tile 단계 제목 7개 `<h3>`
+  - 토글: CalcShell 유형 탭·석고보드 천장·바닥재 패턴·모르타르 단위·멀치 모양·페인트 횟수·계단 마운트 → `type="button"`·`aria-pressed`, 묶음에 `role="group"` + 보이는 라벨과 같은 `aria-label`. /guides 필터도 같게 + 카드 제목 `<p>` → `<h2>`(h1 아래)
+  - 스타일: 인라인 스타일 그대로라 화면 변화 없음(breadcrumb 알약은 `inline-block` 추가로 이전 flex 항목과 같은 모양)
+  - 날짜: 화면 문구·수치 변경 없음 → dateModified·sitemap 갱신 안 함(12-09 선례)
+  - 검증: 1단계 eslint·tsc·build 0, diff 35개 파일 + history. 2단계 sitemap 42경로 200(홈 포함)·없는 경로 404, 홈·/guides·가이드 2개·계산기 7개 1280·500·375 자동 검사 통과, lay-tile 1280·/guides 1280·roof-pitch 가이드 375·석고보드 375 이미지 확인(배치 변화 없음). 헤드리스 Chrome(CDP, 외부 접속 차단) 동작: 375 첫 Tab = skip link(top 12px), Enter → #main-content 포커스, 햄버거 false/Open → 클릭 true/Close·드로어 aria-current "Drywall calculator" → Escape false·드로어 닫힘·포커스 햄버거, "Walls only" 클릭 → aria-pressed 전환, /guides "Tile" 필터 pressed·카드 h2 3개, lay-tile breadcrumb aria-current·h3 12개(단계 7 + FAQ 5). 빌드 HTML: 가이드 24개 모두 Breadcrumb nav, 계산기 7개 aria-pressed·role=group, 소스 `<button>` 12개 모두 type 지정, `<p>{f.question}` 0건. 3–5단계 해당 없음(수치·공식·주장 변경 없음)
+  - **미확인**: 실제 스크린리더(NVDA·VoiceOver) 읽기, 목차 aria-current는 속성만 확인(스크롤 위치 전환은 기존 로직). 계산기 FAQ(`CalcFaq` details/summary)는 summary 안에 heading을 넣으면 버튼 역할과 겹쳐 그대로 둠. 드로어 열림 중 포커스 가두기(focus trap)는 안 함
 - [ ] 24. 코드: 레지스트리 통합, `docs/` 2개, README(계산기 13 → 15, 가이드 20 → 25, "광고 없이", 모르타르 "물 배합")
 
 ### 4순위: 추가하면 좋은 것

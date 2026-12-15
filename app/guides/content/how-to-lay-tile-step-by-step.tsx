@@ -171,7 +171,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>1</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Prepare the substrate</p>
+            <h3 style={stepTitle}>Prepare the substrate</h3>
             <p style={paragraph}>
               The tile is only as good as what&apos;s underneath. The surface must be
               clean, dry, flat, and structurally sound. For concrete floors,
@@ -196,7 +196,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>2</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Plan your layout — dry-lay first</p>
+            <h3 style={stepTitle}>Plan your layout — dry-lay first</h3>
             <p style={paragraph}>
               Find the center of the room by measuring and snapping two chalk
               lines that intersect at 90°. Check they&apos;re square using the 3-4-5
@@ -216,7 +216,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>3</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Choose the right grout joint size</p>
+            <h3 style={stepTitle}>Choose the right grout joint size</h3>
             <p style={paragraph}>
               The grout joint takes up size variation between tiles. It does
               not absorb movement — cement grout cures hard, so movement is
@@ -245,7 +245,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>4</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Mix and apply thinset</p>
+            <h3 style={stepTitle}>Mix and apply thinset</h3>
             <p style={paragraph}>
               Mix thinset with the amount of water on the bag to a smooth,
               paste-like consistency — combed ridges should stand without
@@ -276,7 +276,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>5</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Set the tiles</p>
+            <h3 style={stepTitle}>Set the tiles</h3>
             <p style={paragraph}>
               Place each tile along your chalk lines and press it firmly into
               the thinset, moving it back and forth across the trowel ridges to
@@ -295,7 +295,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>6</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Allow thinset to cure — then grout</p>
+            <h3 style={stepTitle}>Allow thinset to cure — then grout</h3>
             <p style={paragraph}>
               While the thinset is still soft, clear it out of the joints so at
               least 2/3 of the tile depth is left for grout (MAPEI cites ANSI
@@ -316,7 +316,7 @@ export default function HowToLayTileStepByStep() {
         <div style={stepRow}>
           <span style={stepNumber}>7</span>
           <div style={stepContent}>
-            <p style={stepTitle}>Clean and finish</p>
+            <h3 style={stepTitle}>Clean and finish</h3>
             <p style={paragraph}>
               When the grout has firmed up (the grout bag gives the time),
               clean the tile surface with a damp sponge using diagonal strokes.
@@ -391,7 +391,7 @@ export default function HowToLayTileStepByStep() {
         <h2 style={sectionHeading}>FAQ</h2>
         {faqs.map((f) => (
           <div key={f.question} style={{ marginBottom: "16px" }}>
-            <p
+            <h3
               style={{
                 fontSize: "15px",
                 fontWeight: 600,
@@ -400,7 +400,7 @@ export default function HowToLayTileStepByStep() {
               }}
             >
               {f.question}
-            </p>
+            </h3>
             <p
               style={{
                 fontSize: "14px",

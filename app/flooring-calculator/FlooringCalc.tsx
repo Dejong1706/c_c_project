@@ -188,10 +188,12 @@ export default function FlooringCalc() {
         >
           Installation pattern
         </p>
-        <div style={{ display: "flex", gap: "6px" }}>
+        <div role="group" aria-label="Installation pattern" style={{ display: "flex", gap: "6px" }}>
           {(["straight", "diagonal"] as Layout[]).map((l) => (
             <button
               key={l}
+              type="button"
+              aria-pressed={layout === l}
               onClick={() => setLayout(l)}
               style={{
                 flex: 1,

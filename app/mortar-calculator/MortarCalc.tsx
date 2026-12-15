@@ -191,11 +191,13 @@ export default function MortarCalc() {
         >
           Masonry unit
         </p>
-        <div style={{ display: "flex", gap: "6px" }}>
+        <div role="group" aria-label="Masonry unit" style={{ display: "flex", gap: "6px" }}>
           {(Object.entries(MASONRY_UNITS) as [MasonryUnit, (typeof MASONRY_UNITS)[MasonryUnit]][]).map(
             ([k, v]) => (
               <button
                 key={k}
+                type="button"
+                aria-pressed={masonryUnit === k}
                 onClick={() => setMasonryUnit(k)}
                 style={{
                   flex: 1,

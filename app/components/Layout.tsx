@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Ruler, BookOpen, ArrowLeftRight, Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const calculators = [
   {
@@ -95,13 +95,28 @@ const groups = [
 export default function Layout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  // Escape closes the mobile menu and returns focus to the menu button.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setMobileOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [mobileOpen]);
 
   const sidebarContent = (
-    <nav style={{ padding: "16px 12px" }}>
+    <nav aria-label="Calculators and guides" style={{ padding: "16px 12px" }}>
       {/* Guides 링크 추가 */}
       <div style={{ marginBottom: "22px" }}>
         <Link
           href="/guides"
+          aria-current={pathname === "/guides" ? "page" : undefined}
           onClick={() => setMobileOpen(false)}
           style={{
             display: "flex",
@@ -123,7 +138,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               : "3px solid transparent",
           }}
         >
-          <BookOpen size={13} />
+          <BookOpen size={13} aria-hidden="true" />
           Guides
         </Link>
       </div>
@@ -151,6 +166,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-current={isActive ? "page" : undefined}
                   onClick={() => setMobileOpen(false)}
                   style={{
                     display: "block",
@@ -184,6 +200,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <div
       style={{ minHeight: "100vh", display: "flex", flexDirection: "column" }}
     >
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       {/* Top nav */}
       <header
         style={{
@@ -201,6 +220,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       >
         <Link
           href="/"
+          aria-current={pathname === "/" ? "page" : undefined}
           style={{
             display: "flex",
             alignItems: "center",
@@ -221,7 +241,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               flexShrink: 0,
             }}
           >
-            <Ruler size={16} color="white" />
+            <Ruler size={16} color="white" aria-hidden="true" />
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "1px" }}>
             <span
@@ -247,9 +267,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         </Link>
 
         {/* 데스크탑 nav 링크 */}
-        <div className="nav-links" style={{ display: "flex", gap: "4px" }}>
+        <nav aria-label="Main" className="nav-links" style={{ display: "flex", gap: "4px" }}>
           <Link
             href="/guides"
+            aria-current={pathname === "/guides" ? "page" : undefined}
             style={{
               display: "flex",
               alignItems: "center",
@@ -264,10 +285,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 : "transparent",
             }}
           >
-            <BookOpen size={14} /> Guides
+            <BookOpen size={14} aria-hidden="true" /> Guides
           </Link>
           <Link
             href="/unit-converter"
+            aria-current={pathname === "/unit-converter" ? "page" : undefined}
             style={{
               display: "flex",
               alignItems: "center",
@@ -283,15 +305,19 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   : "transparent",
             }}
           >
-            <ArrowLeftRight size={14} /> Converter
+            <ArrowLeftRight size={14} aria-hidden="true" /> Converter
           </Link>
-        </div>
+        </nav>
 
         {/* 모바일 햄버거 */}
         <button
+          ref={menuButtonRef}
+          type="button"
           onClick={() => setMobileOpen(!mobileOpen)}
           className="hamburger-btn"
-          aria-label="Open menu"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
           style={{
             display: "none",
             background: "none",
@@ -303,7 +329,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             lineHeight: 1,
           }}
         >
-          {mobileOpen ? <X size={18} /> : <Menu size={18} />}
+          {mobileOpen ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
         </button>
       </header>
 
@@ -328,6 +354,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         {/* 모바일 드로어 오버레이 */}
         {mobileOpen && (
           <div
+            id="mobile-menu"
             style={{ position: "fixed", inset: 0, zIndex: 40, display: "flex" }}
           >
             <div
@@ -350,6 +377,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
         {/* 메인 콘텐츠 */}
         <main
+          id="main-content"
+          tabIndex={-1}
           className="main-content"
           style={{ flex: 1, minWidth: 0, width: "100%" }}
         >
@@ -382,6 +411,21 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
       <style>{`
         .main-content { padding: 32px 28px; }
+        .main-content:focus { outline: none; }
+        .skip-link {
+          position: absolute;
+          left: 12px;
+          top: -100px;
+          z-index: 100;
+          padding: 8px 14px;
+          border-radius: 8px;
+          background: var(--accent);
+          color: #fff;
+          font-size: 14px;
+          font-weight: 600;
+          text-decoration: none;
+        }
+        .skip-link:focus { top: 12px; }
         @media (max-width: 768px) {
           .desktop-sidebar { display: none !important; }
           .nav-links { display: none !important; }

@@ -162,37 +162,49 @@ const crumbPill: React.CSSProperties = {
   borderRadius: "20px",
   padding: "4px 12px",
   textDecoration: "none",
+  display: "inline-block",
 };
 
 export function Breadcrumb({ current }: { current: string }) {
   return (
-    <nav
-      style={{
-        display: "flex",
-        alignItems: "center",
-        gap: "6px",
-        flexWrap: "wrap",
-        marginBottom: "16px",
-      }}
-    >
-      <Link href="/" style={crumbPill}>
-        Home
-      </Link>
-      <span style={{ color: "var(--text-3)", fontSize: "12px" }}>/</span>
-      <Link href="/guides" style={crumbPill}>
-        Guides
-      </Link>
-      <span style={{ color: "var(--text-3)", fontSize: "12px" }}>/</span>
-      <span
+    <nav aria-label="Breadcrumb" style={{ marginBottom: "16px" }}>
+      <ol
         style={{
-          ...crumbPill,
-          color: "var(--accent-text)",
-          background: "var(--accent-light)",
-          border: "1px solid var(--accent-light)",
+          display: "flex",
+          alignItems: "center",
+          gap: "6px",
+          flexWrap: "wrap",
+          listStyle: "none",
+          margin: 0,
+          padding: 0,
         }}
       >
-        {current}
-      </span>
+        <li>
+          <Link href="/" style={crumbPill}>
+            Home
+          </Link>
+        </li>
+        <li aria-hidden="true" style={{ color: "var(--text-3)", fontSize: "12px" }}>/</li>
+        <li>
+          <Link href="/guides" style={crumbPill}>
+            Guides
+          </Link>
+        </li>
+        <li aria-hidden="true" style={{ color: "var(--text-3)", fontSize: "12px" }}>/</li>
+        <li>
+          <span
+            aria-current="page"
+            style={{
+              ...crumbPill,
+              color: "var(--accent-text)",
+              background: "var(--accent-light)",
+              border: "1px solid var(--accent-light)",
+            }}
+          >
+            {current}
+          </span>
+        </li>
+      </ol>
     </nav>
   );
 }

@@ -222,7 +222,7 @@ export default function PaintCoverageGuide() {
         <h2 style={sectionHeading}>FAQ</h2>
         {faqs.map((f) => (
           <div key={f.question} style={{ marginBottom: "16px" }}>
-            <p
+            <h3
               style={{
                 fontSize: "15px",
                 fontWeight: 600,
@@ -231,7 +231,7 @@ export default function PaintCoverageGuide() {
               }}
             >
               {f.question}
-            </p>
+            </h3>
             <p
               style={{
                 fontSize: "14px",
