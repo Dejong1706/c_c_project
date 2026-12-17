@@ -38,13 +38,13 @@
 수치 하나를 바꾸면 아래를 모두 확인한다.
 
 - 본문, 표, FAQ(`faqs` 배열은 JSON-LD로도 나간다), articleSchema 설명
-- 메타 title/description(`app/guides/[slug]/page.tsx`), 가이드 목록 카드(`app/guides/page.tsx`)
+- 가이드 메타 title/description과 목록 카드(`app/registry/guides.ts`의 `title`·`description`·`cardTitle`·`cardDescription`), 계산기 메타(`app/<calc>/page.tsx`)
 - 관련 계산기의 로직, notice, FAQ(`app/<calc>/`): 가이드와 계산기가 다른 기준을 쓰면 안 된다.
 - 같은 내용을 다루는 다른 가이드(`grep`으로 찾는다)
 
 ## 5. 작업 마무리 체크리스트
 
-1. 바꾼 가이드의 `dateModified`와 `app/sitemap.ts` 날짜를 갱신한다(계산기 페이지 포함).
+1. 바꾼 페이지의 `lastModified`(`app/registry/guides.ts`·`calculators.ts`, sitemap이 읽음)를 갱신한다. 가이드는 본문 `articleSchema`의 `dateModified`도 같은 날짜로 맞춘다. 홈·`/guides`·개인정보 날짜는 `app/sitemap.ts`에 있다.
 2. `npx eslint .`, `npx tsc --noEmit -p .`를 실행하고, 큰 변경이면 `npx next build`까지 실행한다.
 3. `history.md`에 무엇을 고쳤는지, 쓴 출처, 남긴 백로그를 적는다.
 4. 커밋과 푸시 후 배포가 끝나면 바뀐 URL만 IndexNow로 제출한다. Git Bash에서는 `MSYS_NO_PATHCONV=1 npm run indexnow -- /path ...`로 실행하고 200 OK를 확인한다.

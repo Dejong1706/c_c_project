@@ -2,7 +2,7 @@
 
 > 시작 전에 [`docs/content-rules.md`](content-rules.md)(출처·표현·일관성 규칙)를 먼저 확인할 것.
 
-`/guides/<slug>` 형태의 글(How-to, 레퍼런스) 추가 시 따라야 하는 패턴. 기존 가이드 15개 중 13개가 이미 이 구조를 쓰고 있음 (`how-to-mix-concrete-by-hand.tsx`, `brick-mortar-mix-ratio.tsx` 등 참고).
+`/guides/<slug>` 형태의 글(How-to, 레퍼런스) 추가 시 따라야 하는 패턴. 기존 가이드가 이 구조를 쓰고 있음 (`how-to-mix-concrete-by-hand.tsx`, `brick-mortar-mix-ratio.tsx` 등 참고).
 
 ## 1. 파일 위치
 
@@ -48,7 +48,7 @@ const articleSchema = {
   "@type": "Article",
   headline: "...",
   description: "...",
-  // 아래 필드는 전부 필수 (Google Article 리치 결과). 내용을 고칠 때마다 dateModified와 sitemap.ts 날짜를 함께 갱신
+  // 아래 필드는 전부 필수 (Google Article 리치 결과). 내용을 고칠 때마다 dateModified와 registry의 lastModified를 같은 날짜로 갱신
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/<slug>" },
   datePublished: "YYYY-MM-DD",
   dateModified: "YYYY-MM-DD",
@@ -101,7 +101,7 @@ export default function XxxGuide() {
         <h2 style={sectionHeading}>FAQ</h2>
         {faqs.map((f) => (
           <div key={f.question} style={{ marginBottom: "16px" }}>
-            <p style={{ fontSize: "15px", fontWeight: 600 }}>{f.question}</p>
+            <h3 style={{ fontSize: "15px", fontWeight: 600 }}>{f.question}</h3>
             <p style={{ fontSize: "14px", color: "var(--text-2)" }}>{f.answer}</p>
           </div>
         ))}
@@ -119,24 +119,18 @@ export default function XxxGuide() {
 - JSX 텍스트에 `'`, `"`를 직접 쓰면 `react/no-unescaped-entities` ESLint 에러가 난다. `&apos;` / `&quot;`로 쓸 것 (예: `don&apos;t`, `1/8&quot;`).
 - 표에 인치(`"`)·mm 등 단위를 같이 적을 때는 변환값이 실제로 맞는지 검산할 것 (예: `3/16" = 4.76mm`, `1/4" = 6.35mm` — 괄호 안 mm 값과 안 맞으면 그대로 들어가는 경우가 있었음).
 
-## 3. 연결해야 할 3곳
+## 3. 연결해야 할 2곳
 
 | 파일 | 무엇을 추가 |
 |---|---|
-| `app/guides/[slug]/page.tsx` | ① 콘텐츠 컴포넌트 import, ② `contentMap`에 `"<slug>": Component` 추가, ③ `metaMap`에 `title`/`description`/`keywords` 추가 |
-| `app/guides/page.tsx` | `guides` 배열에 `{ title, href, desc, category }` 추가 (해당 카테고리 주석 블록 아래에) |
-| `app/sitemap.ts` | `routes` 배열에 `/guides/<slug>` 추가 |
+| `app/registry/guides.ts` | `guides` 배열에 항목 하나: `slug`, `category`, `cardTitle`·`cardDescription`(`/guides` 카드), `title`(60자 이하)·`description`(160자 이하)·`keywords`(메타), `crumb`(본문 `<Breadcrumb current>`와 같은 문구), `lastModified`. 배열 순서 = `/guides` 카드 순서 |
+| `app/guides/[slug]/page.tsx` | 콘텐츠 컴포넌트 import + `contentMap`에 `"<slug>": Component` 추가. **빠뜨리면 타입 에러**가 난다 |
+
+`/guides` 카드, 메타데이터, BreadcrumbList, 정적 경로, sitemap은 registry에서 자동으로 만들어진다.
 
 ### `category` 주의사항
 
-`category`는 `app/guides/GuidesClient.tsx`의 `CATEGORY_ORDER` 배열에 있는 값과 **정확히 일치**해야 필터 탭에 노출된다. 새 카테고리를 쓰려면:
-
-```ts
-// app/guides/GuidesClient.tsx
-const CATEGORY_ORDER = ["All", "Concrete", "Structural", "Masonry", "Tile", "Paint", "Conversion", "Fencing", /* 새 카테고리 추가 */];
-```
-
-**기존 카테고리를 절대 빼지 말 것.** 새 카테고리를 추가하면서 기존 항목을 같이 지우면, 그 카테고리를 쓰는 다른 가이드의 필터 탭이 통째로 사라진다 (실제로 `"Fencing"` 추가하면서 `"Structural"`이 삭제돼서 rebar 가이드 탭이 없어진 적 있음 — `existingCategories`는 `CATEGORY_ORDER`를 기준으로 필터링하기 때문).
+`category`는 `app/guides/GuidesClient.tsx`의 `CATEGORY_ORDER`에 있는 값만 쓸 수 있다(다른 값이면 타입 에러). 새 카테고리가 필요하면 그 배열에 추가한다. 배열 순서 = 필터 탭 순서이고, 가이드가 없는 카테고리는 탭에 나오지 않는다.
 
 ## 4. 마지막 체크리스트
 
@@ -144,6 +138,7 @@ const CATEGORY_ORDER = ["All", "Concrete", "Structural", "Masonry", "Tile", "Pai
 - [ ] `npx eslint app/guides/content/<slug>.tsx` 통과 (unescaped entities, 미사용 변수 확인)
 - [ ] `Breadcrumb` 넣었는지, `shared.tsx` 스타일 썼는지 확인
 - [ ] `articleSchema`에 `mainEntityOfPage`·`datePublished`·`dateModified`·`author`·`publisher`·`image` 전부 있는지 확인 (`url`만 넣고 빠뜨린 가이드가 4개 있었음, 2026-10-28 보완)
-- [ ] `[slug]/page.tsx`, `guides/page.tsx`, `sitemap.ts` 세 곳 모두 추가
-- [ ] `CATEGORY_ORDER`에 기존 카테고리를 안 지웠는지 확인
+- [ ] `app/registry/guides.ts`와 `[slug]/page.tsx`의 `contentMap` 두 곳에 추가
+- [ ] `/guides` 카드와 `/sitemap.xml`에 새 경로가 보이는지 확인
+- [ ] `README.md`의 가이드 목록과 개수 갱신
 - [ ] `curl -s -o /dev/null -w "%{http_code}" http://localhost:3000/guides/<slug>` → 200 확인

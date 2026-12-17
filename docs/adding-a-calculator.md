@@ -79,6 +79,7 @@ return (
 
 ```tsx
 import type { Metadata } from "next";
+import { siteOpenGraph } from "../shared-metadata";
 import CalcSchema from "../components/CalcSchema";
 import CalcFaq from "../components/CalcFaq";
 import RelatedGuides from "../components/RelatedGuides";
@@ -89,6 +90,13 @@ export const metadata: Metadata = {
   description: "...",
   keywords: ["...", "..."],
   alternates: { canonical: "/xxx-calculator" },
+  openGraph: {
+    ...siteOpenGraph, // 빠뜨리면 og:site_name·og:image가 사라짐
+    type: "website",
+    title: "...",       // title과 동일
+    description: "...", // description과 동일
+    url: "https://buildcalczone.com/xxx-calculator",
+  },
 };
 
 const faqs = [{ question: "...", answer: "..." }, /* 4~5개 */];
@@ -116,21 +124,19 @@ export default function XxxCalculatorPage() {
 
 "Related guides" 목록은 `RelatedGuides` 컴포넌트로만 만든다 (마크업 직접 복사 금지).
 
-## 4. 연결해야 할 3곳 (빠뜨리기 쉬움)
-
-새 계산기는 코드만 짠다고 끝이 아니다. 아래 3곳에 전부 등록해야 실제로 발견/접근 가능해진다.
+## 4. 연결해야 할 2곳
 
 | 파일 | 무엇을 추가 | 비고 |
 |---|---|---|
-| `app/components/Layout.tsx` | `calculators` 배열에 `{ href, label, group }` 추가 | `group`은 기존 그룹 중 하나(Concrete/Reinforcement/Masonry/Finishing/Earthworks/Tools) — 없으면 `groups` 배열에도 추가 |
-| `app/page.tsx` | `calcs` 배열에 카드 객체 추가 | `icon`은 `@tabler/icons-react`에서 가져옴(lucide 아님). `iconColor`, `tags`, `preview`(예시 입력→출력) 필수 |
-| `app/sitemap.ts` | `routes` 배열에 `/xxx-calculator` 추가 | |
+| `app/registry/calculators.ts` | `calculators` 배열에 `{ href, label, shortLabel, group, lastModified }` 추가 | 사이드바·홈 타일·sitemap이 모두 이 배열을 읽는다. `group`은 `calculatorGroups` 중 하나 — 없으면 그 배열에도 추가. 그룹 안의 순서 = 배열 순서 |
+| `app/page.tsx` | `calcIcons`에 `"/xxx-calculator": IconXxx` 추가 | `@tabler/icons-react` 아이콘(lucide 아님). 키 순서 = 홈 타일 순서. **빠뜨리면 타입 에러**가 난다 |
 
-세 군데 중 하나라도 빠지면: Layout 누락 → 사이드바에서 안 보임 / page.tsx 누락 → 홈에서 안 보임 / sitemap 누락 → SEO 누락.
+홈의 작업별 묶음("What are you building?")에도 보이게 하려면 `app/page.tsx`의 `projects`에 추가한다(선택, 자동 아님).
 
 ## 5. 마지막 체크리스트
 
 - [ ] `npx tsc --noEmit -p .` 통과
 - [ ] `npx eslint <건드린 파일들>` 통과
 - [ ] 빈 입력 상태에서 페이지 로드 시 500 안 나는지 확인 (`curl -s -o /dev/null -w "%{http_code}" http://localhost:3000/xxx-calculator`)
-- [ ] 사이드바(Layout), 홈 카드(page.tsx), sitemap.ts 세 곳 모두 추가했는지 확인
+- [ ] 사이드바, 홈 타일, `/sitemap.xml`에 새 경로가 보이는지 확인 (registry에서 자동으로 나옴)
+- [ ] `README.md`의 계산기 표와 개수 갱신

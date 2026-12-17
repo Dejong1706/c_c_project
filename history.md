@@ -92,7 +92,13 @@
   - 날짜: 화면 문구·수치 변경 없음 → dateModified·sitemap 갱신 안 함(12-09 선례)
   - 검증: 1단계 eslint·tsc·build 0, diff 35개 파일 + history. 2단계 sitemap 42경로 200(홈 포함)·없는 경로 404, 홈·/guides·가이드 2개·계산기 7개 1280·500·375 자동 검사 통과, lay-tile 1280·/guides 1280·roof-pitch 가이드 375·석고보드 375 이미지 확인(배치 변화 없음). 헤드리스 Chrome(CDP, 외부 접속 차단) 동작: 375 첫 Tab = skip link(top 12px), Enter → #main-content 포커스, 햄버거 false/Open → 클릭 true/Close·드로어 aria-current "Drywall calculator" → Escape false·드로어 닫힘·포커스 햄버거, "Walls only" 클릭 → aria-pressed 전환, /guides "Tile" 필터 pressed·카드 h2 3개, lay-tile breadcrumb aria-current·h3 12개(단계 7 + FAQ 5). 빌드 HTML: 가이드 24개 모두 Breadcrumb nav, 계산기 7개 aria-pressed·role=group, 소스 `<button>` 12개 모두 type 지정, `<p>{f.question}` 0건. 3–5단계 해당 없음(수치·공식·주장 변경 없음)
   - **미확인**: 실제 스크린리더(NVDA·VoiceOver) 읽기, 목차 aria-current는 속성만 확인(스크롤 위치 전환은 기존 로직). 계산기 FAQ(`CalcFaq` details/summary)는 summary 안에 heading을 넣으면 버튼 역할과 겹쳐 그대로 둠. 드로어 열림 중 포커스 가두기(focus trap)는 안 함
-- [ ] 24. 코드: 레지스트리 통합, `docs/` 2개, README(계산기 13 → 15, 가이드 20 → 25, "광고 없이", 모르타르 "물 배합")
+- [x] (2026-12-17) 24. 코드: 레지스트리 통합, `docs/` 2개, README(계산기 13 → 15, 가이드 20 → **24**, "광고 없이", 모르타르 "물 배합")
+  - 레지스트리: `app/registry/calculators.ts`(사이드바·홈 타일·sitemap), `app/registry/guides.ts`(/guides 카드·메타·BreadcrumbList·정적 경로·sitemap) 신설. Layout·홈·/guides·[slug]·sitemap에 따로 있던 목록 삭제. 새 페이지 등록 위치 3곳 → 2곳(registry + 홈 `calcIcons` 또는 [slug] `contentMap`), 빠뜨리거나 카테고리·홈 링크가 틀리면 타입 에러
+  - **sitemap 날짜는 이제 registry의 `lastModified`에서 고친다**(홈·/guides·개인정보만 `app/sitemap.ts`). 가이드 본문 `dateModified`는 그대로 따로 있으므로 같은 날짜로 맞출 것(작업 시점 24개 모두 일치)
+  - 문서: `docs/adding-a-*.md` 등록 절차 교체, 계산기 예시에 openGraph·siteOpenGraph, 가이드 예시 FAQ 질문 h3. `content-rules.md`·`verification.md`·`AGENTS.md`의 파일 위치 갱신
+  - README: 석고보드·지붕 계산기 추가, 가이드 목록 24개로 갱신, "광고 없이" 삭제 + AdSense 사용 명시, "물 배합"·근거 없는 "Most used" 삭제
+  - 날짜: 화면 문구·수치 변경 없음 → dateModified·lastModified 갱신 안 함, IndexNow 제출 안 함
+  - 검증: 1단계 eslint·tsc·build 0. 변경 전후 빌드 HTML 44개(스크립트 중 JSON-LD만 포함, RSC 페이로드·청크 경로 제외) 동일, sitemap 42경로 URL·날짜·우선순위 동일(순서만 바뀜). 2단계 42경로 200, 없는 경로·/guides/constructor 404, 멀치 옛 주소 308, 4개 페이지 자동 검사 통과, 홈·/guides 1280 이미지 확인, 카테고리 필터(Conversion 2·Finishing 2·All) 동작. 일부러 아이콘·콘텐츠 누락과 잘못된 카테고리를 넣어 tsc 에러 확인 후 원복. 3–5단계 해당 없음(수치·공식·주장 변경 없음)
 
 ### 4순위: 추가하면 좋은 것
 
@@ -495,7 +501,7 @@
   - 위치: `[slug]/page.tsx` ~111행, `guides/page.tsx` ~103행, 가이드 ~44행
 - [ ] `guides/[slug]/page.tsx` ~410행: BreadcrumbList name에 전체 SEO 제목(" | BuildCalc" 포함) 사용
 - [ ] `sitemap.ts`: 수정한 계산기들의 날짜 갱신
-- [ ] `README.md`
+- [x] (2026-12-17) `README.md`
   - "광고 없이" (AdSense 사용 중)
   - 계산기/가이드 개수
   - 모르타르 "물 배합" 출력 (없음)

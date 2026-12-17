@@ -6,7 +6,7 @@ type Guide = {
   title: string;
   href: string;
   desc: string;
-  category: string;
+  category: GuideCategory;
 };
 
 const CATEGORY_ORDER = [
@@ -21,10 +21,13 @@ const CATEGORY_ORDER = [
   "Landscaping",
   "Finishing",
   "Roofing",
-];
+] as const;
+
+// "All"은 필터 탭일 뿐 가이드의 카테고리가 아니다.
+export type GuideCategory = Exclude<(typeof CATEGORY_ORDER)[number], "All">;
 
 export default function GuidesClient({ guides }: { guides: Guide[] }) {
-  const [active, setActive] = useState("All");
+  const [active, setActive] = useState<(typeof CATEGORY_ORDER)[number]>("All");
 
   // guides 배열에 있는 카테고리만 탭에 표시 (순서 고정)
   const existingCategories = CATEGORY_ORDER.filter(

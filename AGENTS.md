@@ -16,4 +16,4 @@ When the user asks to verify ("검증해줘", "확인해줘"), read `docs/verifi
 
 Before adding a new `/xxx-calculator` page, read `docs/adding-a-calculator.md`.
 Before adding a new `/guides/<slug>` page, read `docs/adding-a-guide.md`.
-Both cover the required file structure, the existing-pages conventions, and the places that must be wired up (`Layout.tsx`, `app/page.tsx`, `app/guides/page.tsx`, `app/sitemap.ts`, etc.) — skipping them is the most common source of bugs in this repo.
+Both cover the required file structure, the existing-pages conventions, and the places that must be wired up (the registries `app/registry/calculators.ts` / `app/registry/guides.ts`, plus `app/page.tsx` or `app/guides/[slug]/page.tsx`) — skipping them is the most common source of bugs in this repo.

@@ -22,6 +22,8 @@ import {
 } from "@tabler/icons-react";
 import type { TablerIcon } from "@tabler/icons-react";
 import QuickCalc from "./components/QuickCalc";
+import { calculators, type CalculatorHref } from "./registry/calculators";
+import type { GuideHref } from "./registry/guides";
 
 export const metadata: Metadata = {
   title: "BuildCalc — Free Construction Calculators",
@@ -42,8 +44,8 @@ export const metadata: Metadata = {
 const projects: {
   title: string;
   icon: TablerIcon;
-  calcs: { href: string; label: string }[];
-  guides: { href: string; label: string }[];
+  calcs: { href: CalculatorHref; label: string }[];
+  guides: { href: GuideHref; label: string }[];
 }[] = [
   {
     title: "Pour a concrete slab",
@@ -131,23 +133,29 @@ const projects: {
   },
 ];
 
-const allCalcs: { href: string; icon: TablerIcon; title: string }[] = [
-  { href: "/concrete-calculator", icon: IconBuildingFactory2, title: "Concrete" },
-  { href: "/concrete-bags", icon: IconPackage, title: "Concrete bags" },
-  { href: "/rebar-calculator", icon: IconWeight, title: "Rebar" },
-  { href: "/brick-calculator", icon: IconWall, title: "Brick" },
-  { href: "/mortar-calculator", icon: IconTool, title: "Mortar" },
-  { href: "/stair-calculator", icon: IconStairs, title: "Stair" },
-  { href: "/roof-pitch-calculator", icon: IconBuildingCottage, title: "Roof pitch" },
-  { href: "/tile-calculator", icon: IconLayoutGrid, title: "Tile" },
-  { href: "/flooring-calculator", icon: IconWood, title: "Flooring" },
-  { href: "/paint-calculator", icon: IconPaint, title: "Paint" },
-  { href: "/drywall-calculator", icon: IconWallpaper, title: "Drywall" },
-  { href: "/fence-calculator", icon: IconFence, title: "Fence" },
-  { href: "/mulch-calculator", icon: IconPlant2, title: "Mulch" },
-  { href: "/excavation-calculator", icon: IconShovel, title: "Excavation" },
-  { href: "/unit-converter", icon: IconArrowsExchange, title: "Unit converter" },
-];
+// 홈 "All calculators" 타일: 키 순서 = 표시 순서. 새 계산기를 빠뜨리면 타입 에러가 난다.
+const calcIcons: Record<CalculatorHref, TablerIcon> = {
+  "/concrete-calculator": IconBuildingFactory2,
+  "/concrete-bags": IconPackage,
+  "/rebar-calculator": IconWeight,
+  "/brick-calculator": IconWall,
+  "/mortar-calculator": IconTool,
+  "/stair-calculator": IconStairs,
+  "/roof-pitch-calculator": IconBuildingCottage,
+  "/tile-calculator": IconLayoutGrid,
+  "/flooring-calculator": IconWood,
+  "/paint-calculator": IconPaint,
+  "/drywall-calculator": IconWallpaper,
+  "/fence-calculator": IconFence,
+  "/mulch-calculator": IconPlant2,
+  "/excavation-calculator": IconShovel,
+  "/unit-converter": IconArrowsExchange,
+};
+
+const tileOrder = Object.keys(calcIcons) as CalculatorHref[];
+const allCalcs = calculators
+  .map(({ href, shortLabel }) => ({ href, icon: calcIcons[href], title: shortLabel }))
+  .sort((a, b) => tileOrder.indexOf(a.href) - tileOrder.indexOf(b.href));
 
 const websiteSchema = {
   "@context": "https://schema.org",

@@ -3,94 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Ruler, BookOpen, ArrowLeftRight, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-
-const calculators = [
-  {
-    href: "/concrete-calculator",
-    label: "Concrete calculator",
-    group: "Concrete",
-  },
-  {
-    href: "/concrete-bags",
-    label: "Concrete bag calculator",
-    group: "Concrete",
-  },
-  {
-    href: "/rebar-calculator",
-    label: "Rebar calculator",
-    group: "Reinforcement",
-  },
-  {
-    href: "/brick-calculator",
-    label: "Brick calculator",
-    group: "Masonry",
-  },
-  {
-    href: "/mortar-calculator",
-    label: "Mortar calculator",
-    group: "Masonry",
-  },
-  {
-    href: "/tile-calculator",
-    label: "Tile calculator",
-    group: "Finishing",
-  },
-  {
-    href: "/paint-calculator",
-    label: "Paint calculator",
-    group: "Finishing",
-  },
-  {
-    href: "/flooring-calculator",
-    label: "Flooring calculator",
-    group: "Finishing",
-  },
-  {
-    href: "/drywall-calculator",
-    label: "Drywall calculator",
-    group: "Finishing",
-  },
-  {
-    href: "/stair-calculator",
-    label: "Stair calculator",
-    group: "Framing",
-  },
-  {
-    href: "/excavation-calculator",
-    label: "Excavation calculator",
-    group: "Earthworks",
-  },
-  {
-    href: "/unit-converter",
-    label: "Unit converter",
-    group: "Tools",
-  },
-  {
-    href: "/fence-calculator",
-    label: "Fence calculator",
-    group: "Earthworks",
-  },
-  {
-    href: "/mulch-calculator",
-    label: "Mulch calculator",
-    group: "Earthworks",
-  },
-  {
-    href: "/roof-pitch-calculator",
-    label: "Roof pitch calculator",
-    group: "Framing",
-  },
-];
-
-const groups = [
-  "Concrete",
-  "Reinforcement",
-  "Masonry",
-  "Framing",
-  "Finishing",
-  "Earthworks",
-  "Tools",
-];
+import { calculatorGroups, calculators } from "../registry/calculators";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -142,7 +55,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           Guides
         </Link>
       </div>
-      {groups.map((group) => {
+      {calculatorGroups.map((group) => {
         const items = calculators.filter((c) => c.group === group);
         if (!items.length) return null;
         return (

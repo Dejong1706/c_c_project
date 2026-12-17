@@ -106,7 +106,7 @@ node scripts/verify-ui.mjs <임시폴더> home fence-calculator guides/how-to-ca
 2. 계산식 ↔ 안내문 ↔ FAQ ↔ 본문 ↔ 표 ↔ 메타 ↔ 카드 ↔ schema가 같은 기준인지 비교한다.
 3. 같은 주제의 다른 가이드를 **이번 검증에서** 열어 **반대로 말하는 곳**이 없는지 읽는다. 키워드 검색만으로는 찾지 못한다.
 4. 글이 약속한 기능이 계산기에 실제로 있는지 확인한다.
-5. 바뀐 페이지의 `dateModified`와 `app/sitemap.ts` 날짜를 확인한다.
+5. 바뀐 페이지의 `dateModified`와 `app/registry`의 `lastModified`(sitemap 날짜)가 같은지 확인한다.
 6. 마지막으로 바뀐 페이지의 렌더된 본문을 **처음부터 끝까지** 읽는다.
 
 **통과 기준:** 옛 값 0건, 모순 0건, 알려진 오류가 남아 있지 않음. 남으면 완료가 아니라 "일부 완료"다.
