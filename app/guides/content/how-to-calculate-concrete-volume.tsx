@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, IntroText, formula, link, listItem, paragraph, sectionHeading } from "./shared";
+import { Breadcrumb, IntroText, formula, link, listItem, paragraph, sectionHeading, Source, Sources } from "./shared";
 const faqs = [
   {
     question: "How much concrete do I need for a 10x10 slab?",
@@ -254,26 +254,24 @@ export default function ConcreteVolumeGuide() {
           </div>
         ))}
 
-        <h2 style={sectionHeading}>Sources</h2>
-        <p style={paragraph}>Checked 3 December 2026.</p>
-        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
-          <li style={listItem}>
+        <Sources checked="3 December 2026">
+          <Source>
             NRMCA, <em>CIP 8 — Discrepancies in Yield</em> (2016): causes of
             apparent under-yield, the 1/8-inch-in-4-inch example (3%), an
             allowance of 4 to 10 percent over plan dimensions, a bigger
             allowance for sporadic operations, re-evaluating the last loads.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             NRMCA, <em>CIP 31 — Ordering Ready Mixed Concrete</em> (2023):
             concrete sold by volume in cubic yards (cubic meters) per ASTM
             C94/C94M, truck mixer capacity 8 to 12 cubic yards, order 4% to 10%
             more than the plan estimate.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             QUIKRETE, <em>Concrete Mix No. 1101</em> product data sheet
             (revised October 2022): yield per 40, 60 and 80 lb bag.
-          </li>
-        </ul>
+          </Source>
+        </Sources>
       </article>
     </>
   );

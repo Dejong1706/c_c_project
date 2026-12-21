@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides, Source, Sources } from "./shared";
 
 const faqs = [
   {
@@ -480,35 +480,32 @@ export default function StandardBrickSizesByCountry() {
           </div>
         ))}
 
-        {/* Sources */}
-        <h2 style={sectionHeading}>Sources</h2>
-        <p style={paragraph}>Checked 27 November 2026.</p>
-        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
-          <li style={listItem}>
+        <Sources checked="27 November 2026">
+          <Source>
             Brick Industry Association, Technical Note 10,{" "}
             <em>Dimensioning and Estimating Brick Masonry</em> (February 2009),
             Tables 1, 2 and 4 and the waste section (gobrick.com).
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             Wienerberger UK, Technical Guidance <em>Dimensions and
             Tolerances</em> (03/23, rev 2), and the Wienerberger UK article on
             brick sizes (10 mm joint).
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             Zweischalige Wand Marketing e.V. / Bundesverband der Deutschen
             Ziegelindustrie e.V., <em>Architekten-Ordner, Kapitel 1
             Baustoffkunde</em> (2017), sections 1.4.1 and 1.5.1 (formats, DIN
             4172).
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             Lücking, product handbook 2024, <em>Kleinformate HLZ B 12-0,90</em>{" "}
             data sheet (NF and 2DF bricks per m²).
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             PGH Bricks (Australia), FAQs: &quot;What size is a
             &apos;standard&apos; brick?&quot;
-          </li>
-        </ul>
+          </Source>
+        </Sources>
       </article>
     </>
   );

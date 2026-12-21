@@ -3,13 +3,14 @@ import {
   Breadcrumb,
   sectionHeading,
   paragraph,
-  listItem,
   formula,
   note,
   th,
   td,
   RelatedGuides,
   GuideTable,
+  Source,
+  Sources,
 } from "./shared";
 
 const faqs = [
@@ -385,31 +386,29 @@ export default function HowMuchMulchDoINeed() {
           </div>
         ))}
 
-        <h2 style={sectionHeading}>Sources</h2>
-        <p style={paragraph}>Checked 2 December 2026.</p>
-        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
-          <li style={listItem}>
+        <Sources checked="2 December 2026">
+          <Source>
             U.S. Consumer Product Safety Commission, <em>Public Playground
             Safety Handbook</em> (Publication 325, November 2010), section 2.4.2.2
             and Table 2: minimum compressed loose-fill depths, at least 25%
             compression, 12-inch initial fill for 9 inches of wood chips, no
             CCA-treated wood mulch or mulch of unknown CCA content.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             University of Illinois Extension, <em>Too much of a good thing,
             mulch volcanoes slowly kill trees</em> (26 August 2020): 2 to 3
             inches, settling, annual top-dressing.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             University of New Hampshire Extension, <em>How to Mulch Trees and
             Shrubs</em> (11 May 2018): 2–3 inches, at least 3 inches from the
             trunk, problems above about 3 inches.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             University of Maryland Extension, <em>Mulching Trees and
             Shrubs</em>: 1–3 inches, about 3 inches from the trunk.
-          </li>
-        </ul>
+          </Source>
+        </Sources>
       </article>
     </>
   );

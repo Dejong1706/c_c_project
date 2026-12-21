@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, NoteBox, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, NoteBox, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides, Source, Sources } from "./shared";
 
 const faqs = [
   {
@@ -59,7 +59,7 @@ const articleSchema = {
     "Single leaf (half-brick) vs double leaf (one-brick) walls — thickness, brick counts, bonds, safe garden wall heights by wind zone, and how cavity walls differ.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/single-vs-double-leaf-brick-wall" },
   datePublished: "2026-06-18",
-  dateModified: "2026-10-22",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -542,6 +542,21 @@ export default function SingleVsDoubleLeafBrickWall() {
             </p>
           </div>
         ))}
+
+        <Sources checked="22 October 2026">
+          <Source>
+            Welsh Government, <em>Building regulations: fences, gates and garden walls</em> (gov.wales): approval not required, maximum free-standing wall heights by wind zone.
+          </Source>
+          <Source>
+            ODPM, <em>Your Garden Walls: Better to be Safe than Sorry</em> (2004 reprint), which states it is based on BRE Good Building Guides 13 and 14. The BRE guides themselves were not read.
+          </Source>
+          <Source>
+            HM Government, <em>Approved Document A: Structure</em> (2013), paragraph 2C8 and Table 5 (cavity walls and wall ties), gov.uk.
+          </Source>
+          <Source>
+            <em>The Town and Country Planning (General Permitted Development) (England) Order 2015</em>, Schedule 2, Part 2, Class A (legislation.gov.uk).
+          </Source>
+        </Sources>
       </article>
     </>
   );

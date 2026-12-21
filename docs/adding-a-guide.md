@@ -22,6 +22,8 @@ import {
   NoteBox,
   IntroText,
   RelatedGuides,
+  Source,
+  Sources,
   formula,
   listItem,
   paragraph,
@@ -105,6 +107,12 @@ export default function XxxGuide() {
             <p style={{ fontSize: "14px", color: "var(--text-2)" }}>{f.answer}</p>
           </div>
         ))}
+
+        <Sources checked="21 December 2026">
+          <Source>
+            기관, <em>문서 제목</em> (판·날짜), 조항: 이 가이드가 쓴 내용.
+          </Source>
+        </Sources>
       </article>
     </>
   );
@@ -116,6 +124,7 @@ export default function XxxGuide() {
 - **`<Breadcrumb current="제목" />`을 `<article>` 바로 안, 맨 위에 넣을 것.** 빠뜨리면 다른 가이드와 비주얼이 달라짐.
 - **표/노트 박스는 직접 `<table>`, `<div>`로 짜지 말고 `./shared`의 `GuideTable`/`NoteBox`를 쓸 것.** `sectionHeading`, `paragraph`, `formula`, `listItem`, `td`, `th`도 마찬가지로 매번 새로 선언하지 말고 `shared.tsx`에서 import. (직접 베껴서 새로 선언한 가이드가 과거에 두세 개 있었는데, 전부 나중에 `shared.tsx` 쓰는 걸로 통일함.)
 - **TOC(우측 "On this page")는 `<h2>` 태그를 자동으로 긁어서 만든다** (`app/guides/[slug]/TableOfContents.tsx`). `<h2 style={sectionHeading}>`로 섹션을 나누면 자동으로 목차에 들어간다 — 별도 설정 불필요.
+- **출처는 맨 끝 `<Sources checked="확인한 날">` + `<Source>`로.** 실제로 읽은 문서만 적는다(판·조항·날짜). 유료 표준을 다른 자료의 인용으로만 봤으면 "as quoted by …"처럼 그렇게 적는다. `checked`는 그 출처와 본문을 대조한 날(history.md 기록과 같게).
 - JSX 텍스트에 `'`, `"`를 직접 쓰면 `react/no-unescaped-entities` ESLint 에러가 난다. `&apos;` / `&quot;`로 쓸 것 (예: `don&apos;t`, `1/8&quot;`).
 - 표에 인치(`"`)·mm 등 단위를 같이 적을 때는 변환값이 실제로 맞는지 검산할 것 (예: `3/16" = 4.76mm`, `1/4" = 6.35mm` — 괄호 안 mm 값과 안 맞으면 그대로 들어가는 경우가 있었음).
 

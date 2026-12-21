@@ -154,6 +154,26 @@ export function RelatedGuides({
   );
 }
 
+/**
+ * "Sources" section at the very end of a guide: h2 (picked up by the TOC), the date the
+ * guide was checked against these sources, and one <Source> per document. List only
+ * documents actually read (see docs/content-rules.md); say so when a standard was only
+ * read as quoted elsewhere.
+ */
+export function Sources({ checked, children }: { checked: string; children: ReactNode }) {
+  return (
+    <>
+      <h2 style={sectionHeading}>Sources</h2>
+      <p style={paragraph}>Checked {checked}.</p>
+      <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>{children}</ul>
+    </>
+  );
+}
+
+export function Source({ children }: { children: ReactNode }) {
+  return <li style={listItem}>{children}</li>;
+}
+
 const crumbPill: React.CSSProperties = {
   fontSize: "12px",
   color: "var(--text-2)",

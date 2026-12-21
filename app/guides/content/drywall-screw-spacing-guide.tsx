@@ -9,6 +9,8 @@ import {
   td,
   RelatedGuides,
   GuideTable,
+  Source,
+  Sources,
 } from "./shared";
 
 const faqs = [
@@ -57,7 +59,7 @@ const articleSchema = {
     "Drywall screw spacing for walls and ceilings under 2024 IRC Table R702.3.5, screw types and lengths, and code-minimum screws per sheet.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/drywall-screw-spacing-guide" },
   datePublished: "2026-07-15",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -452,6 +454,15 @@ export default function DrywallScrewSpacingGuide() {
             </p>
           </div>
         ))}
+
+        <Sources checked="19 October 2026">
+          <Source>
+            International Code Council, <em>2024 International Residential Code</em>: Table R702.3.5 (fastener spacing, including footnote 4), Section R702.3.5.1 (screw type and penetration) and the Table R702.3.6 footnote (⅜-inch edge distance), read in the unamended 2024 IRC text on UpCodes (GSA Residential Code 2024).
+          </Source>
+          <Source>
+            ASTM C1002-22 (steel drywall screws): scope and the Type S, W and G screw types, from ASTM&apos;s summary of the standard.
+          </Source>
+        </Sources>
       </article>
     </>
   );

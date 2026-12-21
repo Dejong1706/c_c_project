@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, formula, link, listItem, paragraph, sectionHeading, td, th } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, formula, link, paragraph, sectionHeading, td, th, Source, Sources } from "./shared";
 const faqs = [
   {
     question: "How do I convert cubic yards to cubic meters?",
@@ -257,25 +257,23 @@ export default function CubicYardsToMetersGuide() {
           </div>
         ))}
 
-        <h2 style={sectionHeading}>Sources</h2>
-        <p style={paragraph}>Checked 3 December 2026.</p>
-        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
-          <li style={listItem}>
+        <Sources checked="3 December 2026">
+          <Source>
             NIST, <em>Guide for the Use of the International System of Units
             (SI)</em>, SP 811, Appendix B: yard = 0.9144 m (marked exact); cubic
             yard = 0.7645549 m³ and cubic foot = 0.02831685 m³ (rounded).
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             NRMCA, <em>CIP 31 — Ordering Ready Mixed Concrete</em> (2023):
             concrete sold by volume in cubic yards (cubic meters) per ASTM
             C94/C94M, truck mixer capacity 8 to 12 cubic yards, order 4% to 10%
             more than the plan estimate.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             NRMCA, <em>CIP 8 — Discrepancies in Yield</em> (2016): ready-mix
             sold by volume of fresh concrete as discharged from the truck.
-          </li>
-        </ul>
+          </Source>
+        </Sources>
       </article>
     </>
   );

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides, Source, Sources } from "./shared";
 
 const faqs = [
   {
@@ -55,7 +55,7 @@ const articleSchema = {
     "US rebar sizes (#3–#11) with diameters and weights, what the 2024 IRC requires for slabs and footings, ACI 318 spacing limits, and when you need an engineer.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/what-size-rebar-do-i-need" },
   datePublished: "2026-06-12",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -339,6 +339,18 @@ export default function WhatSizeRebarDoINeedGuide() {
             </p>
           </div>
         ))}
+
+        <Sources checked="23 October 2026">
+          <Source>
+            International Code Council, <em>2024 International Residential Code</em>: Sections R506.1 and R506.3.4 (slab-on-ground), R403.1.3 including R403.1.3.5 (footing reinforcement in Seismic Design Categories D0–D2), Figure R403.1(1) and R301.1.3, read in the unamended 2024 IRC text on UpCodes (GSA Residential Code 2024).
+          </Source>
+          <Source>
+            American Concrete Institute, ACI 318-19, sections 24.4.3.2 and 24.4.3.3 (shrinkage and temperature reinforcement), as quoted in published references. The standard itself was not read, and the current edition is ACI 318-25. Section 1.4.8 (slabs-on-ground excluded) and ACI 360R from ACI&apos;s own FAQ (concrete.org).
+          </Source>
+          <Source>
+            ASTM A615/A615M-26 (current edition, sizes up to No. 20, astm.org). The bar table uses the standard&apos;s nominal dimensions and weights as widely reproduced; Table 1 itself was not read.
+          </Source>
+        </Sources>
       </article>
     </>
   );

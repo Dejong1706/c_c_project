@@ -102,7 +102,13 @@
 
 ### 4순위: 추가하면 좋은 것
 
-- [ ] 25. ★ **Sources 블록** 공통 컴포넌트: 출처를 확인한 가이드(계단·모르타르·지붕·나사·줄눈·철근·손비빔·single/double) 끝에 1차 출처·판·확인일. 신뢰도와 편집 링크 요청에 쓸 자료
+- [x] (2026-12-21, 일부 — 나머지는 25a) 25. ★ **Sources 블록** 공통 컴포넌트: 출처를 확인한 가이드(계단·모르타르·지붕·나사·줄눈·철근·손비빔·single/double) 끝에 1차 출처·판·확인일. 신뢰도와 편집 링크 요청에 쓸 자료
+  - 컴포넌트: `shared.tsx`에 `<Sources checked="…">`(h2 "Sources" — 목차에 자동 포함 + "Checked …." + 목록)·`<Source>`(li). 손으로 짜던 5개 가이드(cubic-yards·mulch·concrete-volume·lay-tile·brick-sizes)를 이것으로 교체 — 화면 변화 없음 → 날짜 갱신 안 함. `docs/adding-a-guide.md` 템플릿·규칙에 추가
+  - 새로 단 6개(날짜 = history에 기록된 원문 열람일): drywall-screw(10-19: IRC Table R702.3.5·각주 4, R702.3.5.1, Table R702.3.6 각주, UpCodes GSA 무수정본 / ASTM C1002-22는 ASTM 요약), grout(10-20: ANSI A108.02 4.3.8·4.3.8.1·이동 줄눈은 CTEF·Custom TB87 인용, EJ171은 제조사 자료 인용 — 둘 다 "원문 안 읽음" 명시), roof-pitch·roof-degrees(10-21: OSHA 1926.500(b)·501(b)(10)(11)(13), IRC R905 — roof-pitch는 R905.2.2·이중 언더레이 R905.1.1), single/double(10-22: GOV.WALES·ODPM 리플릿(BRE GBG 13·14 원문 안 읽음 명시)·ADA 2013 2C8·Table 5·GPDO 2015 Sch 2 Pt 2 Class A), rebar(10-23: IRC R506.1·R506.3.4·R403.1.3(.5)·Figure R403.1(1)·R301.1.3, ACI 318-19 24.4.3.2·.3은 인용 자료(원문 안 읽음, 현행 318-25), 1.4.8·360R은 ACI FAQ, ASTM A615/A615M-26 Table 1 안 읽음)
+  - 날짜: 위 6개 dateModified·registry lastModified 2026-12-21
+  - 검증: 1단계 eslint·tsc·build 0, diff 14개 파일(shared + 가이드 11 + registry + adding-a-guide) + history. 변경 전 빌드 HTML과 비교: 교체한 5개는 `<!-- -->` 제외 동일, 새 6개는 Sources 블록·dateModified 외 동일. 2단계 sitemap 42경로 200·없는 경로 404·sitemap lastmod 2026-12-21 6개, 가이드 8개 1280·500·375 자동 검사 통과, rebar 1280·single/double 375·grout 500·roof-degrees 375·lay-tile 1280 하단 이미지 확인. 3단계: 각 항목을 history 기록(10-19~10-23)과 대조 일치. 오늘 다시 연 것: ACI FAQ 226(1.4.8·360R 문구 PASS), gov.wales·gov.uk ADA·legislation.gov.uk GPDO 페이지 200·제목 일치. **미확인**: OSHA·ASTM(403), UpCodes IRC 2024(404) 오늘 재열람 못 함 → 표시 날짜는 당시 열람일. 4·5단계 해당 없음(수치·공식 변경 없음)
+  - 남음(범위 밖, 발견): lay-tile 기존 Sources의 "TCNA Handbook, EJ171"에 "원문 안 읽음" 단서 없음(grout와 다름). drywall-screw 본문의 ASTM C954·C1513은 Sources에 없음(IRC R702.3.5.1 문구 경유로 보임, 확인 안 함)
+- [ ] 25a. Sources 나머지: **계단 코드**(IRC R318.7 원문 확인이 "원문 확인 필요" 목록에 열려 있고, 2024 IBC 1011 출처 기록 없음 → 사용자 ICC 원문 전달 후), **모르타르·손비빔**(10-16 기록이 기관 이름뿐 — 문서·판·조항을 다시 열람한 뒤). 기록이 구체적인 curing(11-25)·strength(11-26)·bricks-for-a-wall·bricks-m²(11-30 BIA TN 10)·rise-run도 후보
 - [ ] 26. ★ **About/Contact + 검토 기준 페이지** (연락 수단 결정 후). 현재 사이트에 운영자·연락처·계산 검증 방법 설명이 없음
 - [ ] 27. 관련 가이드 나머지: ★계산기 유입 링크가 적은 flooring·fence(각 2), 가이드는 drywall-screw·single-double·rebar·mulch·fence(각 3). `RelatedGuides`가 없는 가이드 12개 중 관련 글이 있는 것부터(paint-coverage → wall-area, curing ↔ strength, 계단 2개, 벽돌 3개, volume ↔ cubic-yards)
 - [ ] 28. 계산기 기능: 벽돌 US 모듈러(6.75/ft²)와 ft² 출력(홈 QuickCalc는 US·5%, 계산기는 UK·10%로 결과가 다름), 철근 #3–#11 선택 + lb, 페인트 갤런·도포율, 모르타르 94 lb, 콘크리트 ft³ 출력, ★포대 계산기 원형(기둥 구멍), ★계단 디딤판·폭의 cm 입력, 굴착 네 면 경사, 펜스 체인링크 레일

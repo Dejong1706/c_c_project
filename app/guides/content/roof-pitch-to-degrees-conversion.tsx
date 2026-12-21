@@ -1,6 +1,16 @@
 import Link from "next/link";
-import { Breadcrumb, sectionHeading, paragraph, formula, note, th, td, RelatedGuides,
+import {
+  Breadcrumb,
+  sectionHeading,
+  paragraph,
+  formula,
+  note,
+  th,
+  td,
+  RelatedGuides,
   GuideTable,
+  Source,
+  Sources,
 } from "./shared";
 
 const faqs = [
@@ -49,7 +59,7 @@ const articleSchema = {
     "Roof pitch to degrees chart for x:12, percent slope and pitch factor, with OSHA low-slope/steep categories and 2024 IRC minimum pitch by roofing material.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/roof-pitch-to-degrees-conversion" },
   datePublished: "2026-07-22",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -345,6 +355,15 @@ export default function RoofPitchToDegreesConversion() {
             </p>
           </div>
         ))}
+
+        <Sources checked="21 October 2026">
+          <Source>
+            OSHA, 29 CFR 1926.500(b) (definitions of low-slope and steep roof) and 1926.501(b)(10), (b)(11) and (b)(13), osha.gov.
+          </Source>
+          <Source>
+            International Code Council, <em>2024 International Residential Code</em>, Section R905: minimum slopes in R905.2.2 through R905.14.1 and the double-underlayment rules below 4:12, read in the unamended 2024 IRC text on UpCodes (GSA Residential Code 2024).
+          </Source>
+        </Sources>
       </article>
     </>
   );

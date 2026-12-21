@@ -9,6 +9,8 @@ import {
   th,
   td,
   GuideTable,
+  Source,
+  Sources,
 } from "./shared";
 
 const faqs = [
@@ -57,7 +59,7 @@ const articleSchema = {
     "Measure and calculate roof pitch from rise and run, convert to degrees, find rafter length and pitch factor, and see OSHA low-slope vs steep roof limits.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-calculate-roof-pitch" },
   datePublished: "2026-07-21",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -362,6 +364,15 @@ export default function HowToCalculateRoofPitch() {
             </p>
           </div>
         ))}
+
+        <Sources checked="21 October 2026">
+          <Source>
+            OSHA, 29 CFR 1926.500(b) (definitions of low-slope and steep roof) and 1926.501(b)(10), (b)(11) and (b)(13) (fall protection on roofs and in residential construction), osha.gov.
+          </Source>
+          <Source>
+            International Code Council, <em>2024 International Residential Code</em>, Section R905: minimum slope for each roof covering (R905.2.2 for asphalt shingles; R905.1.1 for double underlayment below 4:12), read in the unamended 2024 IRC text on UpCodes (GSA Residential Code 2024).
+          </Source>
+        </Sources>
       </article>
     </>
   );

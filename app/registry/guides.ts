@@ -109,7 +109,7 @@ export const guides = [
       "rebar spacing",
       "steel reinforcement bar size",
     ],
-    lastModified: "2026-12-10",
+    lastModified: "2026-12-21",
   },
   {
     slug: "how-to-calculate-stair-rise-and-run",
@@ -248,7 +248,7 @@ export const guides = [
       "cavity wall",
       "brick wall thickness",
     ],
-    lastModified: "2026-10-22",
+    lastModified: "2026-12-21",
   },
   {
     slug: "how-many-tiles-do-i-need",
@@ -284,7 +284,7 @@ export const guides = [
       "grout line spacing",
       "how wide should grout lines be",
     ],
-    lastModified: "2026-11-05",
+    lastModified: "2026-12-21",
   },
   {
     slug: "how-to-lay-tile-step-by-step",
@@ -430,7 +430,7 @@ export const guides = [
       "how far apart drywall screws",
       "screws per sheet of drywall",
     ],
-    lastModified: "2026-11-05",
+    lastModified: "2026-12-21",
   },
   {
     slug: "how-to-calculate-roof-pitch",
@@ -448,7 +448,7 @@ export const guides = [
       "roof pitch measurement",
       "rafter length calculation",
     ],
-    lastModified: "2026-12-10",
+    lastModified: "2026-12-21",
   },
   {
     slug: "roof-pitch-to-degrees-conversion",
@@ -466,7 +466,7 @@ export const guides = [
       "4 12 pitch in degrees",
       "6 12 pitch in degrees",
     ],
-    lastModified: "2026-11-24",
+    lastModified: "2026-12-21",
   },
 ] as const satisfies readonly GuideEntry[];
 

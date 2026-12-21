@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, RelatedGuides, Source, Sources } from "./shared";
 const faqs = [
   {
     question: "What is the minimum grout joint width for tile?",
@@ -44,7 +44,7 @@ const articleSchema = {
     "Minimum tile grout joint width per ANSI A108.02 (3× the tile size variation, never under 1/16″), lippage explained, why grout is not a movement joint, and how joint width changes tile count.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/tile-grout-gap-guide" },
   datePublished: "2026-06-12",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -341,6 +341,15 @@ export default function TileGroutGapGuide() {
             </p>
           </div>
         ))}
+
+        <Sources checked="20 October 2026">
+          <Source>
+            ANSI A108.02, sections 4.3.8 and 4.3.8.1 (minimum joint width) and its requirement to keep movement joints free of mortar and grout, as quoted by the Ceramic Tile Education Foundation and Custom Building Products Technical Bulletin TB87. The ANSI standard itself was not read.
+          </Source>
+          <Source>
+            TCNA Handbook method EJ171 (movement joint locations and field spacing), as summarised in tile manufacturers&apos; technical literature. The Handbook itself was not read.
+          </Source>
+        </Sources>
       </article>
     </>
   );

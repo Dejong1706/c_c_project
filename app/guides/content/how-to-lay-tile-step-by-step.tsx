@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, NoteBox, link, listItem, paragraph, sectionHeading, RelatedGuides } from "./shared";
+import { Breadcrumb, NoteBox, link, paragraph, sectionHeading, RelatedGuides, Source, Sources } from "./shared";
 
 const faqs = [
   {
@@ -413,32 +413,30 @@ export default function HowToLayTileStepByStep() {
           </div>
         ))}
 
-        <h2 style={sectionHeading}>Sources</h2>
-        <p style={paragraph}>Checked 1 December 2026.</p>
-        <ul style={{ paddingLeft: "20px", marginBottom: "16px" }}>
-          <li style={listItem}>
+        <Sources checked="1 December 2026">
+          <Source>
             ANSI A108.02 (substrate flatness for tile with an edge 15&quot; or
             longer, section 4.1.4.3.1) and ANSI A108.5 (mortar contact, 2017
             edition), as quoted by the Ceramic Tile Education Foundation:{" "}
             <em>Is Your Floor or Wall Flat Enough for Large Format Tile?</em>{" "}
             (updated 2020) and <em>Never Assume You Have Sufficient Mortar
             Coverage</em> (updated 2024).
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             Custom Building Products, technical data sheets TDS-195 SureBond
             Unsanded Thin-Set Mortar and TDS-193 PremiumPlus Thin-Set Mortar
             (published 14 May 2024): mixing, slake time, coverage,
             back-troweling, L/360 deflection, time before grouting.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             MAPEI, Ceramic Tile Mortar data sheet (edition 17 July 2018):
             joint clean-out to 2/3 of tile depth (ANSI A108.10), 16–24 hours
             before grouting.
-          </li>
-          <li style={listItem}>
+          </Source>
+          <Source>
             TCNA Handbook, EJ171 (movement joints).
-          </li>
-        </ul>
+          </Source>
+        </Sources>
       </article>
     </>
   );
