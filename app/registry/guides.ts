@@ -73,7 +73,7 @@ export const guides = [
       "how much water for 80 lb bag of concrete",
       "cement vs concrete",
     ],
-    lastModified: "2026-12-10",
+    lastModified: "2026-12-23",
   },
   {
     slug: "concrete-curing-time-guide",
@@ -228,7 +228,7 @@ export const guides = [
       "cement sand ratio brickwork",
       "mortar mix for bricklaying",
     ],
-    lastModified: "2026-11-30",
+    lastModified: "2026-12-23",
   },
   {
     slug: "single-vs-double-leaf-brick-wall",

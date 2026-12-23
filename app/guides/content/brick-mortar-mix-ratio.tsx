@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, NoteBox, formula, link, listItem, paragraph, sectionHeading, td, th, Source, Sources } from "./shared";
 
 const faqs = [
   {
@@ -60,7 +60,7 @@ const articleSchema = {
     "Mortar mix ratios for bricklaying. Covers Type N, S, M and O mortar (ASTM C270), UK mortar designations (i) to (iv), cement to lime to sand ratios, which type to use for each job, and how much water to add.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/brick-mortar-mix-ratio" },
   datePublished: "2026-06-16",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-23",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -477,6 +477,26 @@ export default function BrickMortarMixRatioGuide() {
             </p>
           </div>
         ))}
+        <Sources checked="23 December 2026">
+          <Source>
+            Brick Industry Association, <em>Technical Note 8: Mortars for Brickwork</em> (March 2020), including Table 1 (proportion specification) and Table 2 (property specification), and <em>Technical Note 8B: Selection and Quality Assurance</em> (March 2020), including Table 1 (recommendations by use), gobrick.com.
+          </Source>
+          <Source>
+            ASTM C270-26, <em>Standard Specification for Mortar for Unit Masonry</em>. The standard itself was not read: its mix proportions and strengths are taken from BIA Technical Note 8, which cites the 2019 ASTM standards. ASTM C91, C144 and C1384 are also cited through that note.
+          </Source>
+          <Source>
+            Mineral Products Association, <em>Mortar Data Sheet 02: Factory produced ready-to-use mortar for masonry</em> (Issue 6, October 2023), Table 1 and the cold-weather advice, mortar.org.uk.
+          </Source>
+          <Source>
+            Brick Industry Association, <em>Technical Note 1: Hot and Cold Weather Construction</em> (June 2018), for the TMS 602 requirement below 40°F. TMS 602 itself (current edition 2022) was not read.
+          </Source>
+          <Source>
+            Brick Industry Association, <em>Technical Note 10: Dimensioning and Estimating Brick Masonry</em> (February 2009), for the 15 to 25 percent mortar waste allowance.
+          </Source>
+          <Source>
+            Quikrete data sheets: Mortar Mix No. 1102 and Mason Mix No. 1136 (both revised November 2020), Concrete Mix No. 1101 (revised October 2022) and Masonry Cement Type N No. 1125-70 (undated), quikrete.com.
+          </Source>
+        </Sources>
       </article>
     </>
   );

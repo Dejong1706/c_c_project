@@ -108,7 +108,13 @@
   - 날짜: 위 6개 dateModified·registry lastModified 2026-12-21
   - 검증: 1단계 eslint·tsc·build 0, diff 14개 파일(shared + 가이드 11 + registry + adding-a-guide) + history. 변경 전 빌드 HTML과 비교: 교체한 5개는 `<!-- -->` 제외 동일, 새 6개는 Sources 블록·dateModified 외 동일. 2단계 sitemap 42경로 200·없는 경로 404·sitemap lastmod 2026-12-21 6개, 가이드 8개 1280·500·375 자동 검사 통과, rebar 1280·single/double 375·grout 500·roof-degrees 375·lay-tile 1280 하단 이미지 확인. 3단계: 각 항목을 history 기록(10-19~10-23)과 대조 일치. 오늘 다시 연 것: ACI FAQ 226(1.4.8·360R 문구 PASS), gov.wales·gov.uk ADA·legislation.gov.uk GPDO 페이지 200·제목 일치. **미확인**: OSHA·ASTM(403), UpCodes IRC 2024(404) 오늘 재열람 못 함 → 표시 날짜는 당시 열람일. 4·5단계 해당 없음(수치·공식 변경 없음)
   - 남음(범위 밖, 발견): lay-tile 기존 Sources의 "TCNA Handbook, EJ171"에 "원문 안 읽음" 단서 없음(grout와 다름). drywall-screw 본문의 ASTM C954·C1513은 Sources에 없음(IRC R702.3.5.1 문구 경유로 보임, 확인 안 함)
-- [ ] 25a. Sources 나머지: **계단 코드**(IRC R318.7 원문 확인이 "원문 확인 필요" 목록에 열려 있고, 2024 IBC 1011 출처 기록 없음 → 사용자 ICC 원문 전달 후), **모르타르·손비빔**(10-16 기록이 기관 이름뿐 — 문서·판·조항을 다시 열람한 뒤). 기록이 구체적인 curing(11-25)·strength(11-26)·bricks-for-a-wall·bricks-m²(11-30 BIA TN 10)·rise-run도 후보
+- [x] (2026-12-23, 일부 — 나머지는 25b) 25a. Sources: **모르타르·손비빔** 가이드
+  - 추가: 모르타르 6항목, 손비빔 4항목. 원문을 읽지 않은 ASTM C270-26·TMS 602-22는 BIA TN 8·TN 1 경유, ACI PRC-211.1-22는 무료 미리보기만 열람했음을 페이지에 명시
+  - 출처(2026-12-23 원문 PDF를 pdftotext로 열람): BIA TN 8·8B(2020-03), TN 1(2018-06), TN 10(2009-02), gobrick.com/media/file/8-tn-8-2020-03.pdf·8b-tn-8b-2020-03.pdf·1-tn1.pdf·10-dimensioning-and-estimating-brick-masonry.pdf / MPA Mortar Data Sheet 02(Issue 6, 2023-10) / Quikrete 1101(2022-10), 1102·1136(2020-11), 1004-50(2025-11), 1125-70(날짜 없음), SDS C1(2023-02). C270-26이 최신인 것과 TMS 402/602-22 현행은 검색 결과로만 확인
+  - 함께 수정: 손비빔 FAQ "2.8 to 4.3 litres" → liters(12-10 표기 통일 때 누락)
+  - 날짜: 두 가이드 dateModified·lastModified 2026-12-23
+  - 검증: 1단계 eslint·tsc·build 0(litres 수정 후 재실행). 2단계 sitemap 42경로 200·없는 경로 404, 두 가이드 1280·500·375 자동 검사 통과, 하단(Sources) 이미지 6장 확인(litres 수정 전 빌드, 수정 후는 자동 검사만). 3단계 모르타르 종류·배합·강도·용도·물·재비빔·한중·낭비율·영국 표, Quikrete 물·수율·양생·SDS 문구 = 원문 일치. **미확인**: ACI PRC-211.1-22 Table A.7.1(소규모 배합표)·Table 5.3.4(물시멘트비) 값과 "slides, not runs" 문구(유료). 4단계 해당 없음(계산기 변경 없음). 5단계 node: 줄눈 17.61·18.20·13.69 L/m², 포대 90/72/60/45, 배합비·pt→L·psi→MPa 일치. 6단계 옛 표기 0건
+- [ ] 25b. Sources 나머지: 기록이 구체적인 curing(11-25)·strength(11-26)·bricks-for-a-wall·bricks-m²(11-30 BIA TN 10)·rise-run. **계단 코드**는 사용자의 ICC 원문 전달 후(IRC R318.7, 2024 IBC 1011)
 - [ ] 26. ★ **About/Contact + 검토 기준 페이지** (연락 수단 결정 후). 현재 사이트에 운영자·연락처·계산 검증 방법 설명이 없음
 - [ ] 27. 관련 가이드 나머지: ★계산기 유입 링크가 적은 flooring·fence(각 2), 가이드는 drywall-screw·single-double·rebar·mulch·fence(각 3). `RelatedGuides`가 없는 가이드 12개 중 관련 글이 있는 것부터(paint-coverage → wall-area, curing ↔ strength, 계단 2개, 벽돌 3개, volume ↔ cubic-yards)
 - [ ] 28. 계산기 기능: 벽돌 US 모듈러(6.75/ft²)와 ft² 출력(홈 QuickCalc는 US·5%, 계산기는 UK·10%로 결과가 다름), 철근 #3–#11 선택 + lb, 페인트 갤런·도포율, 모르타르 94 lb, 콘크리트 ft³ 출력, ★포대 계산기 원형(기둥 구멍), ★계단 디딤판·폭의 cm 입력, 굴착 네 면 경사, 펜스 체인링크 레일
@@ -129,6 +135,7 @@
 ### 원문 확인이 필요한 것 (◆ 2026-11-24 검증에서 미확인)
 
 - [ ] 2024 IRC R318.7.5.1(7¾″)·R318.7.5.2(10″)·R318.7.3(151″): codes.iccsafe.org 403, UpCodes에서 IRC 2024를 찾지 못함. 사이트가 여러 곳에서 인용하므로 **사용자가 브라우저로 ICC 원문을 열어 문구를 전달**해 주는 것이 가장 확실함
+- [ ] ACI PRC-211.1-22 Table A.7.1·5.3.4: 유료, 미리보기에는 목차만 있음(2026-12-23). 손비빔 가이드의 배합표·물시멘트비가 여기에 의존 → 원문을 볼 수 있으면 대조
 - [ ] 2024 IRC Table R402.2(콘크리트 최소 강도·공기연행 각주): ICC 403. 받으면 strength-grades 가이드에 수치 추가 검토
 - [x] (2026-11-30) BIA TN10(2009)의 현행 여부: BIA Tech Note INDEX Nov 2026에 "10 [Feb. 2009]"로 현행 표시
 - [ ] 실제 휴대폰·다른 브라우저 화면 (375는 Chrome 모바일 모드만 확인)

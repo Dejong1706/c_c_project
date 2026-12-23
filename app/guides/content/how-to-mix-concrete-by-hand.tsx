@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Breadcrumb, GuideTable, IntroText, NoteBox, link, listItem, paragraph, sectionHeading, td, th } from "./shared";
+import { Breadcrumb, GuideTable, IntroText, NoteBox, link, listItem, paragraph, sectionHeading, td, th, Source, Sources } from "./shared";
 
 const faqs = [
   {
@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "How much water do I add to an 80 lb bag of concrete?",
     answer:
-      "Quikrete's data sheet for its Concrete Mix calls for about 6 pints (3 quarts, 2.8 liters) of water per 80 lb bag to start, then more as needed until the mix is stiff and moldable. The final amount should be about 6 to 9 pints (2.8 to 4.3 litres) per 80 lb bag. Other brands and products differ — always follow the instructions printed on your bag.",
+      "Quikrete's data sheet for its Concrete Mix calls for about 6 pints (3 quarts, 2.8 liters) of water per 80 lb bag to start, then more as needed until the mix is stiff and moldable. The final amount should be about 6 to 9 pints (2.8 to 4.3 liters) per 80 lb bag. Other brands and products differ — always follow the instructions printed on your bag.",
   },
   {
     question: "How much water should I add to site-mixed concrete?",
@@ -55,7 +55,7 @@ const articleSchema = {
     "Step-by-step guide to mixing concrete by hand. Covers cement vs concrete vs mortar, ACI small-job mixtures, bagged premix yields, water per bag, safety, and curing.",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://buildcalczone.com/guides/how-to-mix-concrete-by-hand" },
   datePublished: "2026-06-12",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-23",
   author: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   publisher: { "@type": "Organization", name: "BuildCalc", url: "https://buildcalczone.com" },
   image: { "@type": "ImageObject", url: "https://buildcalczone.com/opengraph-image", width: 1200, height: 630 },
@@ -439,6 +439,20 @@ export default function HowToMixConcreteByHandGuide() {
             </p>
           </div>
         ))}
+        <Sources checked="23 December 2026">
+          <Source>
+            Quikrete, <em>Concrete Mix No. 1101</em> data sheet (revised October 2022): yields, mixing water, hand mixing, strength, curing and freezing protection, quikrete.com.
+          </Source>
+          <Source>
+            Quikrete, <em>Fast-Setting Concrete Mix No. 1004-50</em> data sheet (revised November 2025): set time, mixing water and the 20-minute placing limit.
+          </Source>
+          <Source>
+            Quikrete, <em>Safety Data Sheet C1, Concretes</em> (revision February 2023): hazards, protective equipment and first aid.
+          </Source>
+          <Source>
+            American Concrete Institute, ACI PRC-211.1-22, <em>Selecting Proportions for Normal-Density and High-Density Concrete — Guide</em>: Tables 5.3.4 and A.7.1. The full guide is sold by ACI. On this date only its free preview was opened, which confirms the edition and the section on mixtures for small jobs (A.7) but does not show the tables.
+          </Source>
+        </Sources>
       </article>
     </>
   );
