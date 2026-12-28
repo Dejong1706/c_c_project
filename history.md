@@ -18,6 +18,8 @@
 - 재개 후: 평일 하루 1개 방식 대신 **한 페이지의 수정은 모아서 한 번에** 하고, 같은 페이지를 며칠 간격으로 다시 고치지 않음. 제목은 데이터 근거가 있을 때만 변경
 - 2026-12-23 점검: sitemap 42개 주소 200, canonical 자기 주소, noindex 없음, robots.txt 전체 허용 → 색인 차단 문제 없음
 - 2026-12-24 점검: sitemap 42개 주소 200, robots.txt 전체 허용. 사이트 수정 없음
+- 2026-12-28 점검: sitemap 42개 주소 200, canonical 자기 주소, noindex 없음, http·www → 308, 없는 주소 404, ads.txt 200
+- 2026-12-28 Next.js 16.2.7 → 16.5.3 (eslint-config-next 포함, 콘텐츠 변경 없음): `npm audit` critical 1·high 2 → 0. 이 사이트는 Vercel 배포, 전부 정적이고 next/image·서버 액션·미들웨어를 쓰지 않아 실제 노출은 작았을 것으로 판단(권고별 개별 확인은 안 함). 확인: eslint·tsc·빌드 통과, 빌드 HTML 44개를 이전 버전과 비교해 공백 외 차이 없음(6개 페이지에서 태그·엔티티 옆 공백 처리만 달라짐. 모르타르 "ASTM C91) —"와 개인정보 "buildcalczone.com (the"의 빠졌던 띄어쓰기가 생김), sitemap·robots 동일, 42개 주소 × 3개 폭 자동 화면 점검 실패 0, 계산기 15개와 홈에 같은 값을 넣어 결과 동일. 미확인: Vercel 배포본, 이미지 전부를 눈으로 보지는 않음
 
 ### 2026-12-24 Bing Pages·Keywords CSV 분석 (재개 후 우선순위)
 
