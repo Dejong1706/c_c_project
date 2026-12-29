@@ -20,6 +20,8 @@
 - 2026-12-24 점검: sitemap 42개 주소 200, robots.txt 전체 허용. 사이트 수정 없음
 - 2026-12-28 점검: sitemap 42개 주소 200, canonical 자기 주소, noindex 없음, http·www → 308, 없는 주소 404, ads.txt 200
 - 2026-12-28 Next.js 16.2.7 → 16.5.3 (eslint-config-next 포함, 콘텐츠 변경 없음): `npm audit` critical 1·high 2 → 0. 이 사이트는 Vercel 배포, 전부 정적이고 next/image·서버 액션·미들웨어를 쓰지 않아 실제 노출은 작았을 것으로 판단(권고별 개별 확인은 안 함). 확인: eslint·tsc·빌드 통과, 빌드 HTML 44개를 이전 버전과 비교해 공백 외 차이 없음(6개 페이지에서 태그·엔티티 옆 공백 처리만 달라짐. 모르타르 "ASTM C91) —"와 개인정보 "buildcalczone.com (the"의 빠졌던 띄어쓰기가 생김), sitemap·robots 동일, 42개 주소 × 3개 폭 자동 화면 점검 실패 0, 계산기 15개와 홈에 같은 값을 넣어 결과 동일. 미확인: Vercel 배포본, 이미지 전부를 눈으로 보지는 않음
+- 2026-12-29 점검: sitemap 42개 주소 200, canonical 자기 주소, noindex 없음, robots.txt 전체 허용, http·www → 308, 없는 주소 404, ads.txt 200. 어제 미확인이던 Vercel 배포본: 42개 주소를 16.2.7 로컬 빌드와 비교해 본문 글자·title·description·JSON-LD 차이 없음(3개 페이지에서 공백만 다름, 16.5.3에서 생기는 띄어쓰기라 새 버전 배포로 판단). eslint·tsc 통과. 사이트 수정 없음. 미확인: 배포본에서 계산기 입력·화면
+- 2026-12-29 의존성: `pnpm audit` 30건(critical 1·high 22·moderate 7), `--prod`는 5건(high 3·moderate 2). 12-28의 "0"은 `npm audit` 결과이며 다시 재현하지 못함(npm lockfile 없음). 모두 eslint·postcss·browserslist 등 간접 의존성, 사이트는 전부 정적이라 방문자 노출은 작을 것으로 판단(권고별 개별 확인은 안 함). **처리**: `pnpm-lock.yaml`에서 해당 간접 의존성만 올림(cross-spawn 7.1.2, js-yaml 4.3.3, postcss 8.5.23·8.5.35, browserslist 4.30.0 등, package.json 변경 없음) → 30건에서 moderate 2건(critical·high 0). 남은 2건은 typescript-eslint가 쓰는 minimatch 10.x로, 수정판이 메이저 11이라 강제로 올리지 않음(개발용 eslint에만 쓰임, eslint 쪽 업데이트 후 재확인). 확인: eslint·tsc·빌드 통과, 빌드 HTML 등 50개와 CSS·JS 파일 이름이 업데이트 전과 동일, 홈·계산기·일부 가이드 20개 주소 × 3개 폭 자동 화면 점검 실패 0, 콘크리트 계산기 입력 1건 일치. 미확인: 화면 이미지는 눈으로 보지 않음
 
 ### 2026-12-24 Bing Pages·Keywords CSV 분석 (재개 후 우선순위)
 
