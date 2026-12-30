@@ -30,9 +30,9 @@
 ## 1단계. 코드 검증: 에러가 나지 않는가
 
 ```bash
-npx eslint . ; echo "eslint=$?"
-npx tsc --noEmit -p . ; echo "tsc=$?"
-npx next build ; echo "build=$?"
+pnpm exec eslint . ; echo "eslint=$?"
+pnpm exec tsc --noEmit -p . ; echo "tsc=$?"
+pnpm exec next build ; echo "build=$?"
 ```
 
 - 종료 코드를 직접 본다. `| tail`을 붙이면 빌드 실패가 가려지므로 로그는 파일로 저장한다.
@@ -44,7 +44,7 @@ npx next build ; echo "build=$?"
 
 ## 2단계. 화면 검증: 실제로 보이는가
 
-1. 빌드 결과를 `npx next start -p 3100`으로 띄운다(백그라운드). 끝나면 반드시 종료한다.
+1. 빌드 결과를 `pnpm exec next start -p 3100`으로 띄운다(백그라운드). 끝나면 반드시 종료한다.
 2. sitemap의 모든 경로가 200인지, 없는 경로가 404인지 `curl`로 확인한다.
 3. 범위에 든 페이지를 폭 1280, 500, 375에서 캡처하고, **이미지를 열어서 본다.** 스크립트는 localhost 외 접속을 모두 막는다(막지 않으면 로컬 검사가 실제 AdSense·GA에 기록될 수 있다). 다른 방법으로 로컬 화면을 열 때도 외부 접속을 막는다.
 

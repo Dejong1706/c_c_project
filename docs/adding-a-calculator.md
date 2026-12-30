@@ -135,8 +135,8 @@ export default function XxxCalculatorPage() {
 
 ## 5. 마지막 체크리스트
 
-- [ ] `npx tsc --noEmit -p .` 통과
-- [ ] `npx eslint <건드린 파일들>` 통과
+- [ ] `pnpm exec tsc --noEmit -p .` 통과
+- [ ] `pnpm exec eslint <건드린 파일들>` 통과
 - [ ] 빈 입력 상태에서 페이지 로드 시 500 안 나는지 확인 (`curl -s -o /dev/null -w "%{http_code}" http://localhost:3000/xxx-calculator`)
 - [ ] 사이드바, 홈 타일, `/sitemap.xml`에 새 경로가 보이는지 확인 (registry에서 자동으로 나옴)
 - [ ] `README.md`의 계산기 표와 개수 갱신

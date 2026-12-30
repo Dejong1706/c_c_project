@@ -1,5 +1,5 @@
 // Screen check for docs/verification.md (stages 2 and 4).
-// Needs `npx next start -p 3100` running. Every non-localhost host is blocked,
+// Needs `pnpm exec next start -p 3100` running. Every non-localhost host is blocked,
 // so no AdSense / Analytics request leaves the machine.
 //
 //   node scripts/verify-ui.mjs <outDir> home /fence-calculator ...

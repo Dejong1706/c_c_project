@@ -45,7 +45,7 @@
 ## 5. 작업 마무리 체크리스트
 
 1. 바꾼 페이지의 `lastModified`(`app/registry/guides.ts`·`calculators.ts`, sitemap이 읽음)를 갱신한다. 가이드는 본문 `articleSchema`의 `dateModified`도 같은 날짜로 맞춘다. 홈·`/guides`·개인정보 날짜는 `app/sitemap.ts`에 있다.
-2. `npx eslint .`, `npx tsc --noEmit -p .`를 실행하고, 큰 변경이면 `npx next build`까지 실행한다.
+2. `pnpm exec eslint .`, `pnpm exec tsc --noEmit -p .`를 실행하고, 큰 변경이면 `pnpm exec next build`까지 실행한다.
 3. `history.md`에 무엇을 고쳤는지, 쓴 출처, 남긴 백로그를 적는다.
 4. 커밋과 푸시 후 배포가 끝나면 바뀐 URL만 IndexNow로 제출한다. Git Bash에서는 `MSYS_NO_PATHCONV=1 npm run indexnow -- /path ...`로 실행하고 200 OK를 확인한다.
 5. 서브에이전트에 작업을 맡길 때는 이 문서의 규칙을 프롬프트에 그대로 전달한다.

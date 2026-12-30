@@ -143,8 +143,8 @@ export default function XxxGuide() {
 
 ## 4. 마지막 체크리스트
 
-- [ ] `npx tsc --noEmit -p .` 통과
-- [ ] `npx eslint app/guides/content/<slug>.tsx` 통과 (unescaped entities, 미사용 변수 확인)
+- [ ] `pnpm exec tsc --noEmit -p .` 통과
+- [ ] `pnpm exec eslint app/guides/content/<slug>.tsx` 통과 (unescaped entities, 미사용 변수 확인)
 - [ ] `Breadcrumb` 넣었는지, `shared.tsx` 스타일 썼는지 확인
 - [ ] `articleSchema`에 `mainEntityOfPage`·`datePublished`·`dateModified`·`author`·`publisher`·`image` 전부 있는지 확인 (`url`만 넣고 빠뜨린 가이드가 4개 있었음, 2026-10-28 보완)
 - [ ] `app/registry/guides.ts`와 `[slug]/page.tsx`의 `contentMap` 두 곳에 추가
